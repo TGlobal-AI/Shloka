@@ -1,0 +1,7329 @@
+{
+ "regions": [
+  {
+   "id": "andhra-pradesh",
+   "name": "Andhra Pradesh",
+   "kind": "state",
+   "zone": "south",
+   "deities": [
+    "vishnu",
+    "shiva",
+    "durga",
+    "rama"
+   ],
+   "localDeities": [
+    "Venkateswara",
+    "Mallikarjuna",
+    "Kanaka Durga",
+    "Narasimha (Simhachalam, Ahobilam)"
+   ],
+   "temples": [
+    "Sri Venkateswara Temple, Tirumala",
+    "Sri Bhramaramba Mallikarjuna Temple, Srisailam",
+    "Kanaka Durga Temple, Vijayawada",
+    "Srikalahasteeswara Temple, Srikalahasti",
+    "Varaha Lakshmi Narasimha Temple, Simhachalam"
+   ],
+   "festivals": [
+    "ugadi",
+    "vaikuntha-ekadashi",
+    "sharad-navratri",
+    "makar-sankranti",
+    "maha-shivaratri",
+    "ram-navami",
+    "varalakshmi-vratam",
+    "ganesh-chaturthi",
+    "diwali",
+    "kartik-purnima"
+   ],
+   "about": "Home of Tirumala, among the most visited shrines on earth. Vaishnava devotion to Venkateswara sits beside the Srisailam Jyotirlinga and Vijayawada's Kanaka Durga, the focus of Dasara."
+  },
+  {
+   "id": "arunachal-pradesh",
+   "name": "Arunachal Pradesh",
+   "kind": "state",
+   "zone": "northeast",
+   "deities": [
+    "shiva",
+    "durga",
+    "vishnu"
+   ],
+   "localDeities": [
+    "Parashurama",
+    "Malini (form of Durga)",
+    "Siddheswar Nath"
+   ],
+   "temples": [
+    "Parshuram Kund, Lohit",
+    "Malinithan, Likabali",
+    "Siddheswar Nath Temple, Ziro"
+   ],
+   "festivals": [
+    "makar-sankranti",
+    "maha-shivaratri",
+    "durga-puja",
+    "diwali",
+    "rongali-bihu"
+   ],
+   "about": "Largely home to indigenous faiths and Buddhism, Arunachal also holds Hindu pilgrim sites such as Parshuram Kund, where devotees bathe at Makar Sankranti, and the ancient Malinithan temple ruins."
+  },
+  {
+   "id": "assam",
+   "name": "Assam",
+   "kind": "state",
+   "zone": "northeast",
+   "deities": [
+    "durga",
+    "shiva",
+    "krishna",
+    "vishnu"
+   ],
+   "localDeities": [
+    "Kamakhya",
+    "Umananda (Shiva)",
+    "Krishna of the Ekasarana satras"
+   ],
+   "temples": [
+    "Kamakhya Temple, Guwahati",
+    "Umananda Temple, Guwahati",
+    "Navagraha Temple, Guwahati",
+    "Mahabhairav Temple, Tezpur"
+   ],
+   "festivals": [
+    "rongali-bihu",
+    "magh-bihu",
+    "ambubachi-mela",
+    "durga-puja",
+    "kali-puja",
+    "maha-shivaratri",
+    "krishna-janmashtami",
+    "diwali"
+   ],
+   "about": "A meeting of Shakta and Vaishnava streams: Kamakhya on Nilachal hill is a premier Shakti Peetha, while Sankardeva's satras keep Krishna bhakti alive in music and drama. The Bihus mark the farming year."
+  },
+  {
+   "id": "bihar",
+   "name": "Bihar",
+   "kind": "state",
+   "zone": "east",
+   "deities": [
+    "all",
+    "rama",
+    "vishnu",
+    "durga",
+    "shiva"
+   ],
+   "localDeities": [
+    "Surya and Chhathi Maiya",
+    "Sita (Janaki)",
+    "Vishnupad (Gaya)"
+   ],
+   "temples": [
+    "Vishnupad Temple, Gaya",
+    "Mahavir Mandir, Patna",
+    "Mundeshwari Temple, Kaimur",
+    "Punaura Dham, Sitamarhi",
+    "Thawe Bhawani Temple, Gopalganj"
+   ],
+   "festivals": [
+    "chhath-puja",
+    "holi",
+    "makar-sankranti",
+    "ram-navami",
+    "sharad-navratri",
+    "diwali",
+    "hartalika-teej",
+    "bhai-dooj"
+   ],
+   "about": "Chhath, the sun-worship vigil on riverbanks, defines Bihar's devotional year. Gaya draws pilgrims for ancestral rites at Vishnupad, and Sitamarhi is revered as the birthplace of Sita."
+  },
+  {
+   "id": "chhattisgarh",
+   "name": "Chhattisgarh",
+   "kind": "state",
+   "zone": "central",
+   "deities": [
+    "durga",
+    "rama",
+    "shiva"
+   ],
+   "localDeities": [
+    "Danteshwari",
+    "Mahamaya",
+    "Kaushalya Mata",
+    "Rajiv Lochan (Vishnu)"
+   ],
+   "temples": [
+    "Danteshwari Temple, Dantewada",
+    "Mahamaya Temple, Ratanpur",
+    "Bhoramdeo Temple, Kawardha",
+    "Rajiv Lochan Temple, Rajim",
+    "Mata Kaushalya Temple, Chandkhuri"
+   ],
+   "festivals": [
+    "sharad-navratri",
+    "dussehra",
+    "hartalika-teej",
+    "diwali",
+    "ram-navami",
+    "maha-shivaratri",
+    "chaitra-navratri"
+   ],
+   "about": "Revered as Rama's maternal home through Kaushalya, Chhattisgarh blends Vaishnava and tribal Devi worship; Bastar's Dussehra, devoted to Goddess Danteshwari, runs for many weeks."
+  },
+  {
+   "id": "goa",
+   "name": "Goa",
+   "kind": "state",
+   "zone": "west",
+   "deities": [
+    "shiva",
+    "durga",
+    "ganesha",
+    "krishna"
+   ],
+   "localDeities": [
+    "Mangesh (Shiva)",
+    "Shantadurga",
+    "Mahalasa Narayani",
+    "Ramnath"
+   ],
+   "temples": [
+    "Shri Mangueshi Temple, Mangeshi",
+    "Shri Shantadurga Temple, Kavlem",
+    "Shri Mahalasa Narayani Temple, Mardol",
+    "Shri Ramnath Temple, Ramnathi"
+   ],
+   "festivals": [
+    "ganesh-chaturthi",
+    "naraka-chaturdashi",
+    "diwali",
+    "holi",
+    "gudi-padwa",
+    "maha-shivaratri"
+   ],
+   "about": "Goa's temple heartland around Ponda keeps shrines with tall lamp towers (deepastambhas). Ganesh Chaturthi (Chovoth) is the biggest family festival, and Narakasura effigies burn at dawn before Diwali."
+  },
+  {
+   "id": "gujarat",
+   "name": "Gujarat",
+   "kind": "state",
+   "zone": "west",
+   "deities": [
+    "krishna",
+    "shiva",
+    "durga",
+    "ganesha"
+   ],
+   "localDeities": [
+    "Dwarkadhish",
+    "Somnath",
+    "Amba (Ambaji)",
+    "Bahuchar Mata",
+    "Shrinathji (Pushtimarg)"
+   ],
+   "temples": [
+    "Somnath Temple, Prabhas Patan",
+    "Dwarkadhish Temple, Dwarka",
+    "Ambaji Temple, Banaskantha",
+    "Kalika Mata Temple, Pavagadh",
+    "Swaminarayan Akshardham, Gandhinagar"
+   ],
+   "festivals": [
+    "sharad-navratri",
+    "diwali",
+    "govardhan-puja",
+    "makar-sankranti",
+    "krishna-janmashtami",
+    "holi",
+    "dhanteras",
+    "rath-yatra",
+    "maha-shivaratri"
+   ],
+   "about": "From Somnath, the first Jyotirlinga, to Krishna's Dwarka, Gujarat is rich in pilgrimage. Navratri garba for Amba Mata is its signature, and the Gujarati New Year begins the day after Diwali."
+  },
+  {
+   "id": "haryana",
+   "name": "Haryana",
+   "kind": "state",
+   "zone": "north",
+   "deities": [
+    "krishna",
+    "shiva",
+    "durga"
+   ],
+   "localDeities": [
+    "Mansa Devi",
+    "Sheetla Mata (Gurugram)"
+   ],
+   "temples": [
+    "Brahma Sarovar, Kurukshetra",
+    "Jyotisar, Kurukshetra",
+    "Mata Mansa Devi Temple, Panchkula",
+    "Sheetla Mata Mandir, Gurugram"
+   ],
+   "festivals": [
+    "hariyali-teej",
+    "gita-jayanti",
+    "holi",
+    "diwali",
+    "sharad-navratri",
+    "lohri",
+    "baisakhi",
+    "raksha-bandhan",
+    "karva-chauth"
+   ],
+   "about": "Kurukshetra, where tradition places the teaching of the Bhagavad Gita, makes Haryana central to Krishna devotion; Gita Jayanti draws crowds to Brahma Sarovar, and Teej swings mark the monsoon."
+  },
+  {
+   "id": "himachal-pradesh",
+   "name": "Himachal Pradesh",
+   "kind": "state",
+   "zone": "north",
+   "deities": [
+    "durga",
+    "shiva",
+    "rama"
+   ],
+   "localDeities": [
+    "Jwala Ji",
+    "Naina Devi",
+    "Chintpurni",
+    "Raghunath (Kullu)",
+    "Hidimba Devi",
+    "village devtas"
+   ],
+   "temples": [
+    "Jwalamukhi Temple, Kangra",
+    "Naina Devi Temple, Bilaspur",
+    "Chintpurni Temple, Una",
+    "Chamunda Devi Temple, Kangra",
+    "Hidimba Devi Temple, Manali"
+   ],
+   "festivals": [
+    "dussehra",
+    "maha-shivaratri",
+    "sharad-navratri",
+    "chaitra-navratri",
+    "lohri",
+    "diwali",
+    "makar-sankranti"
+   ],
+   "about": "Called Dev Bhoomi, Himachal's villages each keep a guardian devta. Shakti shrines dot Kangra, Kullu's Dussehra gathers deities around Raghunath, and Mandi holds a week-long Shivaratri fair."
+  },
+  {
+   "id": "jharkhand",
+   "name": "Jharkhand",
+   "kind": "state",
+   "zone": "east",
+   "deities": [
+    "shiva",
+    "durga",
+    "all"
+   ],
+   "localDeities": [
+    "Baidyanath",
+    "Chhinnamasta",
+    "Basukinath"
+   ],
+   "temples": [
+    "Baidyanath Dham, Deoghar",
+    "Chhinnamastika Temple, Rajrappa",
+    "Basukinath Temple, Dumka",
+    "Jagannath Temple, Ranchi",
+    "Pahari Mandir, Ranchi"
+   ],
+   "festivals": [
+    "maha-shivaratri",
+    "chhath-puja",
+    "durga-puja",
+    "sharad-navratri",
+    "diwali",
+    "kali-puja",
+    "holi",
+    "makar-sankranti"
+   ],
+   "about": "Deoghar's Baidyanath, one of the twelve Jyotirlingas, anchors the Shravan pilgrimage when kanwariyas carry Ganga water barefoot; Rajrappa's Chhinnamasta shrine draws Shakta devotees."
+  },
+  {
+   "id": "karnataka",
+   "name": "Karnataka",
+   "kind": "state",
+   "zone": "south",
+   "deities": [
+    "durga",
+    "krishna",
+    "shiva",
+    "ganesha",
+    "saraswati"
+   ],
+   "localDeities": [
+    "Chamundeshwari",
+    "Udupi Krishna",
+    "Kukke Subramanya",
+    "Manjunatha",
+    "Sharadamba"
+   ],
+   "temples": [
+    "Chamundeshwari Temple, Mysuru",
+    "Sri Krishna Matha, Udupi",
+    "Kukke Subramanya Temple",
+    "Sri Manjunatha Temple, Dharmasthala",
+    "Sharadamba Temple, Sringeri"
+   ],
+   "festivals": [
+    "mysuru-dasara",
+    "ugadi",
+    "ganesh-chaturthi",
+    "makar-sankranti",
+    "diwali",
+    "varalakshmi-vratam",
+    "maha-shivaratri",
+    "vaikuntha-ekadashi"
+   ],
+   "about": "Mysuru Dasara honours Chamundeshwari with royal pageantry; Udupi is a Madhva Vaishnava centre and Sringeri a seat of Adi Shankara's lineage. Ugadi opens the year with neem and jaggery."
+  },
+  {
+   "id": "kerala",
+   "name": "Kerala",
+   "kind": "state",
+   "zone": "south",
+   "deities": [
+    "vishnu",
+    "krishna",
+    "shiva",
+    "durga"
+   ],
+   "localDeities": [
+    "Ayyappa",
+    "Guruvayurappan",
+    "Padmanabhaswamy",
+    "Attukal Bhagavathy",
+    "Vadakkunnathan"
+   ],
+   "temples": [
+    "Sabarimala Ayyappa Temple",
+    "Guruvayur Sri Krishna Temple",
+    "Sree Padmanabhaswamy Temple, Thiruvananthapuram",
+    "Attukal Bhagavathy Temple, Thiruvananthapuram",
+    "Vadakkunnathan Temple, Thrissur"
+   ],
+   "festivals": [
+    "onam",
+    "vishu",
+    "makaravilakku",
+    "attukal-pongala",
+    "krishna-janmashtami",
+    "sharad-navratri",
+    "maha-shivaratri",
+    "karthigai-deepam",
+    "diwali"
+   ],
+   "about": "Kerala's temple culture of lamps, percussion and caparisoned elephants centres on Guruvayur, Padmanabhaswamy and the Sabarimala pilgrimage. Onam welcomes Mahabali and Vishu opens the year."
+  },
+  {
+   "id": "madhya-pradesh",
+   "name": "Madhya Pradesh",
+   "kind": "state",
+   "zone": "central",
+   "deities": [
+    "shiva",
+    "rama",
+    "durga",
+    "krishna"
+   ],
+   "localDeities": [
+    "Mahakaleshwar",
+    "Omkareshwar",
+    "Ram Raja (Orchha)",
+    "Sharda Mata (Maihar)"
+   ],
+   "temples": [
+    "Mahakaleshwar Jyotirlinga, Ujjain",
+    "Omkareshwar Jyotirlinga, Khandwa",
+    "Ram Raja Temple, Orchha",
+    "Kandariya Mahadeva Temple, Khajuraho",
+    "Sharda Mata Temple, Maihar"
+   ],
+   "festivals": [
+    "maha-shivaratri",
+    "nag-panchami",
+    "ram-navami",
+    "sharad-navratri",
+    "diwali",
+    "krishna-janmashtami",
+    "holi",
+    "hariyali-teej"
+   ],
+   "about": "With two Jyotirlingas, Mahakaleshwar in Ujjain and Omkareshwar on the Narmada, MP is a Shaiva stronghold; Orchha worships Rama as a reigning king, and Ujjain hosts the Simhastha Kumbh."
+  },
+  {
+   "id": "maharashtra",
+   "name": "Maharashtra",
+   "kind": "state",
+   "zone": "west",
+   "deities": [
+    "ganesha",
+    "vishnu",
+    "shiva",
+    "durga"
+   ],
+   "localDeities": [
+    "Vithoba (Vitthal)",
+    "Ashtavinayak",
+    "Mahalakshmi (Kolhapur)",
+    "Tulja Bhavani",
+    "Khandoba"
+   ],
+   "temples": [
+    "Siddhivinayak Temple, Mumbai",
+    "Vitthal-Rukmini Temple, Pandharpur",
+    "Trimbakeshwar Jyotirlinga, Nashik",
+    "Mahalakshmi Temple, Kolhapur",
+    "Grishneshwar Jyotirlinga, Ellora"
+   ],
+   "festivals": [
+    "ganesh-chaturthi",
+    "gudi-padwa",
+    "ashadhi-ekadashi",
+    "nashik-simhastha-kumbh",
+    "diwali",
+    "sharad-navratri",
+    "makar-sankranti",
+    "maha-shivaratri"
+   ],
+   "about": "Ganesh Chaturthi is Maharashtra's great public festival, and the Warkari walk to Vithoba at Pandharpur is a living bhakti tradition. Nashik-Trimbakeshwar hosts the Simhastha Kumbh's Amrit Snans in 2027."
+  },
+  {
+   "id": "manipur",
+   "name": "Manipur",
+   "kind": "state",
+   "zone": "northeast",
+   "deities": [
+    "krishna",
+    "vishnu"
+   ],
+   "localDeities": [
+    "Shree Govindajee",
+    "Radha-Krishna"
+   ],
+   "temples": [
+    "Shree Govindajee Temple, Imphal",
+    "ISKCON Temple, Imphal"
+   ],
+   "festivals": [
+    "rath-yatra",
+    "holi",
+    "krishna-janmashtami",
+    "kartik-purnima",
+    "durga-puja"
+   ],
+   "about": "Meitei Vaishnavism centres on Shree Govindajee in Imphal. Rath Yatra (Kang), Holi (Yaoshang) and the Raas Leela dance-drama, staged on autumn full moons, are its devotional high points."
+  },
+  {
+   "id": "meghalaya",
+   "name": "Meghalaya",
+   "kind": "state",
+   "zone": "northeast",
+   "deities": [
+    "durga",
+    "shiva"
+   ],
+   "localDeities": [
+    "Jayanti Devi (Nartiang)"
+   ],
+   "temples": [
+    "Nartiang Durga Temple, West Jaintia Hills",
+    "Mahadev Khola Dham, Shillong"
+   ],
+   "festivals": [
+    "durga-puja",
+    "diwali",
+    "maha-shivaratri",
+    "holi"
+   ],
+   "about": "A Christian-majority state with strong indigenous faiths; Hindu devotion is strongest at the Nartiang Durga Temple, linked to the old Jaintia kings and venerated by many as a Shakti Peetha."
+  },
+  {
+   "id": "mizoram",
+   "name": "Mizoram",
+   "kind": "state",
+   "zone": "northeast",
+   "deities": [
+    "all"
+   ],
+   "localDeities": [],
+   "temples": [],
+   "festivals": [
+    "diwali",
+    "durga-puja",
+    "holi"
+   ],
+   "about": "Overwhelmingly Christian, Mizoram has a small Hindu community, mostly families from other states, who mark Diwali, Durga Puja and Holi at modest local mandirs and community gatherings."
+  },
+  {
+   "id": "nagaland",
+   "name": "Nagaland",
+   "kind": "state",
+   "zone": "northeast",
+   "deities": [
+    "all"
+   ],
+   "localDeities": [],
+   "temples": [],
+   "festivals": [
+    "durga-puja",
+    "diwali",
+    "holi"
+   ],
+   "about": "Nagaland is largely Christian; its Hindu residents, concentrated in Dimapur's trading and service communities, celebrate Durga Puja, Diwali and Holi with community pandals and local temples."
+  },
+  {
+   "id": "odisha",
+   "name": "Odisha",
+   "kind": "state",
+   "zone": "east",
+   "deities": [
+    "krishna",
+    "vishnu",
+    "shiva",
+    "durga"
+   ],
+   "localDeities": [
+    "Jagannath, Balabhadra and Subhadra",
+    "Lingaraj",
+    "Samaleswari",
+    "Tarini",
+    "Biraja"
+   ],
+   "temples": [
+    "Jagannath Temple, Puri",
+    "Lingaraj Temple, Bhubaneswar",
+    "Samaleswari Temple, Sambalpur",
+    "Maa Tarini Temple, Ghatagaon",
+    "Biraja Temple, Jajpur"
+   ],
+   "festivals": [
+    "rath-yatra",
+    "durga-puja",
+    "nuakhai",
+    "kartik-purnima",
+    "maha-shivaratri",
+    "makar-sankranti",
+    "sharad-purnima",
+    "ganesh-chaturthi",
+    "mahalaya"
+   ],
+   "about": "Odisha's faith revolves around Jagannath of Puri, whose Rath Yatra draws millions. Bhubaneswar's Lingaraj is a great Shaiva temple, and Kartik Purnima's Boita Bandana recalls seafaring ancestors."
+  },
+  {
+   "id": "punjab",
+   "name": "Punjab",
+   "kind": "state",
+   "zone": "north",
+   "deities": [
+    "durga",
+    "rama",
+    "krishna",
+    "shiva"
+   ],
+   "localDeities": [
+    "Durgiana Mata",
+    "Valmiki (Ram Tirath)"
+   ],
+   "temples": [
+    "Durgiana Temple, Amritsar",
+    "Ram Tirath Temple, Amritsar",
+    "Devi Talab Mandir, Jalandhar",
+    "Kali Devi Temple, Patiala"
+   ],
+   "festivals": [
+    "lohri",
+    "baisakhi",
+    "dussehra",
+    "diwali",
+    "holi",
+    "sharad-navratri",
+    "karva-chauth",
+    "krishna-janmashtami"
+   ],
+   "about": "Punjab's Hindu traditions run alongside Sikh ones; Lohri bonfires and Baisakhi's harvest are shared by all, Amritsar's Durgiana Temple is the chief Hindu shrine, and Ram Tirath recalls Valmiki's ashram."
+  },
+  {
+   "id": "rajasthan",
+   "name": "Rajasthan",
+   "kind": "state",
+   "zone": "north",
+   "deities": [
+    "krishna",
+    "shiva",
+    "durga",
+    "hanuman"
+   ],
+   "localDeities": [
+    "Shrinathji",
+    "Khatu Shyam",
+    "Salasar Balaji",
+    "Karni Mata",
+    "Brahma (Pushkar)"
+   ],
+   "temples": [
+    "Shrinathji Temple, Nathdwara",
+    "Brahma Temple, Pushkar",
+    "Khatu Shyam Ji Temple, Sikar",
+    "Salasar Balaji Temple, Churu",
+    "Karni Mata Temple, Deshnoke"
+   ],
+   "festivals": [
+    "gangaur",
+    "hariyali-teej",
+    "diwali",
+    "holi",
+    "makar-sankranti",
+    "kartik-purnima",
+    "krishna-janmashtami",
+    "sharad-navratri",
+    "karva-chauth"
+   ],
+   "about": "Rajasthan's devotion is colourful and courtly: women's Gangaur and Teej honour Parvati, Nathdwara serves Shrinathji in the Pushtimarg style, and Pushkar's lake fills with pilgrims at Kartik Purnima."
+  },
+  {
+   "id": "sikkim",
+   "name": "Sikkim",
+   "kind": "state",
+   "zone": "northeast",
+   "deities": [
+    "shiva",
+    "durga"
+   ],
+   "localDeities": [
+    "Kirateshwar Mahadev"
+   ],
+   "temples": [
+    "Kirateshwar Mahadev Temple, Legship",
+    "Siddhesvara Dham (Char Dham), Namchi",
+    "Thakurbari Temple, Gangtok"
+   ],
+   "festivals": [
+    "sharad-navratri",
+    "dussehra",
+    "diwali",
+    "makar-sankranti",
+    "maha-shivaratri"
+   ],
+   "about": "Beside its Buddhist monasteries, Sikkim's Nepali Hindu community keeps Dashain (Navratri to Dussehra), Tihar (Diwali) and Maghe Sankranti; Namchi's Char Dham complex gathers India's great shrines in replica."
+  },
+  {
+   "id": "tamil-nadu",
+   "name": "Tamil Nadu",
+   "kind": "state",
+   "zone": "south",
+   "deities": [
+    "shiva",
+    "vishnu",
+    "durga",
+    "ganesha"
+   ],
+   "localDeities": [
+    "Murugan",
+    "Meenakshi-Sundareswarar",
+    "Nataraja",
+    "Ranganatha",
+    "Andal"
+   ],
+   "temples": [
+    "Meenakshi Amman Temple, Madurai",
+    "Brihadeeswarar Temple, Thanjavur",
+    "Ramanathaswamy Temple, Rameswaram",
+    "Arunachaleswarar Temple, Tiruvannamalai",
+    "Sri Ranganathaswamy Temple, Srirangam"
+   ],
+   "festivals": [
+    "pongal",
+    "puthandu",
+    "thaipusam",
+    "karthigai-deepam",
+    "skanda-sashti",
+    "vaikuntha-ekadashi",
+    "naraka-chaturdashi",
+    "ganesh-chaturthi",
+    "sharad-navratri",
+    "masi-magam"
+   ],
+   "about": "Tamil Nadu's towering gopurams house a living Shaiva and Vaishnava hymn tradition. Murugan festivals like Thaipusam, the Karthigai lamp at Tiruvannamalai and Pongal's harvest thanksgiving shape the year."
+  },
+  {
+   "id": "telangana",
+   "name": "Telangana",
+   "kind": "state",
+   "zone": "south",
+   "deities": [
+    "durga",
+    "rama",
+    "vishnu",
+    "shiva"
+   ],
+   "localDeities": [
+    "Mahankali (Bonalu)",
+    "Lakshmi Narasimha (Yadagirigutta)",
+    "Sita Ramachandra (Bhadrachalam)",
+    "Raja Rajeshwara (Vemulawada)"
+   ],
+   "temples": [
+    "Sri Lakshmi Narasimha Swamy Temple, Yadagirigutta",
+    "Sri Sita Ramachandra Swamy Temple, Bhadrachalam",
+    "Ujjaini Mahankali Temple, Secunderabad",
+    "Sri Raja Rajeshwara Temple, Vemulawada",
+    "Jagadamba Temple, Golconda"
+   ],
+   "festivals": [
+    "bathukamma",
+    "bonalu",
+    "ugadi",
+    "ram-navami",
+    "dussehra",
+    "makar-sankranti",
+    "ganesh-chaturthi",
+    "diwali",
+    "varalakshmi-vratam"
+   ],
+   "about": "Telangana's own festivals honour the Goddess: Bonalu offerings to Mahankali in Ashadha and Bathukamma flower towers before Dasara. Bhadrachalam's Rama Navami wedding rite is a state occasion."
+  },
+  {
+   "id": "tripura",
+   "name": "Tripura",
+   "kind": "state",
+   "zone": "northeast",
+   "deities": [
+    "durga",
+    "shiva"
+   ],
+   "localDeities": [
+    "Tripura Sundari",
+    "Chaturdasha Devata (Fourteen Deities)"
+   ],
+   "temples": [
+    "Tripura Sundari Temple, Udaipur",
+    "Chaturdasha Devata Temple, Old Agartala",
+    "Unakoti rock reliefs, Kailashahar",
+    "Bhubaneswari Temple, Udaipur"
+   ],
+   "festivals": [
+    "durga-puja",
+    "kali-puja",
+    "diwali",
+    "makar-sankranti",
+    "holi",
+    "mahalaya"
+   ],
+   "about": "Tripura blends Bengali Shakta worship with royal and tribal rites. Udaipur's Tripura Sundari is a Shakti Peetha with a famous Diwali fair, and Agartala honours fourteen deities at Kharchi Puja."
+  },
+  {
+   "id": "uttar-pradesh",
+   "name": "Uttar Pradesh",
+   "kind": "state",
+   "zone": "central",
+   "deities": [
+    "rama",
+    "krishna",
+    "shiva",
+    "durga",
+    "hanuman"
+   ],
+   "localDeities": [
+    "Kashi Vishwanath",
+    "Ram Lalla",
+    "Banke Bihari",
+    "Vindhyavasini"
+   ],
+   "temples": [
+    "Kashi Vishwanath Temple, Varanasi",
+    "Shri Ram Janmabhoomi Mandir, Ayodhya",
+    "Shri Krishna Janmasthan, Mathura",
+    "Banke Bihari Temple, Vrindavan",
+    "Vindhyavasini Temple, Mirzapur"
+   ],
+   "festivals": [
+    "diwali",
+    "holi",
+    "krishna-janmashtami",
+    "ram-navami",
+    "dev-deepawali",
+    "maha-shivaratri",
+    "chhath-puja",
+    "sharad-navratri",
+    "ganga-dussehra"
+   ],
+   "about": "UP holds Hinduism's great sacred geography: Kashi on the Ganga, Rama's Ayodhya and Krishna's Mathura-Vrindavan. Braj's Holi, Ayodhya's Diwali lamps and Varanasi's Dev Deepawali are world-famous."
+  },
+  {
+   "id": "uttarakhand",
+   "name": "Uttarakhand",
+   "kind": "state",
+   "zone": "central",
+   "deities": [
+    "shiva",
+    "vishnu",
+    "durga"
+   ],
+   "localDeities": [
+    "Kedarnath",
+    "Badrinarayan",
+    "Ganga (Gangotri)",
+    "Yamuna (Yamunotri)",
+    "Nanda Devi"
+   ],
+   "temples": [
+    "Kedarnath Temple",
+    "Badrinath Temple",
+    "Gangotri Temple",
+    "Yamunotri Temple",
+    "Har Ki Pauri, Haridwar"
+   ],
+   "festivals": [
+    "haridwar-ardh-kumbh",
+    "makar-sankranti",
+    "maha-shivaratri",
+    "ganga-dussehra",
+    "akshaya-tritiya",
+    "sharad-navratri",
+    "diwali",
+    "baisakhi"
+   ],
+   "about": "Called Dev Bhoomi, Uttarakhand holds the Char Dham shrines that open each spring and close for winter. Haridwar's evening Ganga aarti is iconic, and its Ardh Kumbh runs January to April 2027."
+  },
+  {
+   "id": "west-bengal",
+   "name": "West Bengal",
+   "kind": "state",
+   "zone": "east",
+   "deities": [
+    "durga",
+    "krishna",
+    "lakshmi",
+    "saraswati"
+   ],
+   "localDeities": [
+    "Kali",
+    "Jagaddhatri",
+    "Tara (Tarapith)",
+    "Chaitanya Mahaprabhu (Gaudiya Vaishnavism)"
+   ],
+   "temples": [
+    "Dakshineswar Kali Temple, Kolkata",
+    "Kalighat Kali Temple, Kolkata",
+    "Tarapith Temple, Birbhum",
+    "ISKCON Chandrodaya Mandir, Mayapur",
+    "Belur Math, Howrah"
+   ],
+   "festivals": [
+    "durga-puja",
+    "kali-puja",
+    "mahalaya",
+    "sharad-purnima",
+    "vasant-panchami",
+    "holi",
+    "rath-yatra",
+    "jagaddhatri-puja",
+    "makar-sankranti",
+    "bhai-dooj"
+   ],
+   "about": "Bengal is the heartland of Shakta worship: Durga Puja transforms Kolkata, Kali Puja lights Diwali night, and Lakshmi and Saraswati have their own days. Mayapur honours Chaitanya's Krishna bhakti."
+  },
+  {
+   "id": "andaman-nicobar",
+   "name": "Andaman and Nicobar Islands",
+   "kind": "ut",
+   "zone": "south",
+   "deities": [
+    "all",
+    "durga"
+   ],
+   "localDeities": [],
+   "temples": [],
+   "festivals": [
+    "durga-puja",
+    "diwali",
+    "pongal",
+    "holi"
+   ],
+   "about": "The islands' Hindu population descends largely from Bengali, Tamil, Telugu and Malayali settlers, so Durga Puja, Pongal and Diwali are all celebrated in Sri Vijaya Puram (Port Blair) and beyond."
+  },
+  {
+   "id": "chandigarh",
+   "name": "Chandigarh",
+   "kind": "ut",
+   "zone": "north",
+   "deities": [
+    "durga",
+    "krishna"
+   ],
+   "localDeities": [
+    "Chandi",
+    "Mansa Devi"
+   ],
+   "temples": [
+    "Chandi Mandir (Panchkula, near Chandigarh)",
+    "Mata Mansa Devi Temple, Panchkula",
+    "ISKCON Temple, Sector 36, Chandigarh"
+   ],
+   "festivals": [
+    "sharad-navratri",
+    "chaitra-navratri",
+    "lohri",
+    "diwali",
+    "dussehra",
+    "karva-chauth",
+    "krishna-janmashtami"
+   ],
+   "about": "The city takes its name from the goddess Chandi, whose hill shrine at Chandi Mandir lies just outside it; Navratri crowds fill nearby Mansa Devi, and Punjabi festivals like Lohri are shared citywide."
+  },
+  {
+   "id": "dadra-nagar-haveli-daman-diu",
+   "name": "Dadra and Nagar Haveli and Daman and Diu",
+   "kind": "ut",
+   "zone": "west",
+   "deities": [
+    "shiva",
+    "krishna",
+    "durga"
+   ],
+   "localDeities": [
+    "Gangeshwar Mahadev"
+   ],
+   "temples": [
+    "Gangeshwar Mahadev Temple, Fudam (Diu)",
+    "Bindrabin Temple, Silvassa"
+   ],
+   "festivals": [
+    "sharad-navratri",
+    "diwali",
+    "holi",
+    "makar-sankranti"
+   ],
+   "about": "Culturally close to Gujarat, this UT dances Navratri garba and celebrates Diwali as the New Year season; Diu's seaside Gangeshwar Mahadev, where waves wash five lingas, is its best-known shrine."
+  },
+  {
+   "id": "delhi",
+   "name": "Delhi",
+   "kind": "ut",
+   "zone": "north",
+   "deities": [
+    "krishna",
+    "durga",
+    "hanuman",
+    "rama",
+    "lakshmi"
+   ],
+   "localDeities": [
+    "Kalkaji",
+    "Jhandewali Mata"
+   ],
+   "temples": [
+    "Swaminarayan Akshardham",
+    "Laxminarayan Temple (Birla Mandir)",
+    "Kalkaji Mandir",
+    "Chhatarpur Mandir",
+    "ISKCON Sri Sri Radha Parthasarathi Mandir"
+   ],
+   "festivals": [
+    "diwali",
+    "dussehra",
+    "holi",
+    "karva-chauth",
+    "sharad-navratri",
+    "krishna-janmashtami",
+    "chhath-puja",
+    "raksha-bandhan"
+   ],
+   "about": "Delhi mirrors all of North India: Ramlila stages fill parks before Dussehra, Navratri crowds throng Kalkaji and Jhandewalan, Yamuna ghats host Chhath, and Akshardham draws visitors year-round."
+  },
+  {
+   "id": "jammu-kashmir",
+   "name": "Jammu and Kashmir",
+   "kind": "ut",
+   "zone": "north",
+   "deities": [
+    "durga",
+    "shiva"
+   ],
+   "localDeities": [
+    "Vaishno Devi",
+    "Amarnath (ice lingam)",
+    "Kheer Bhawani (Ragnya Devi)",
+    "Sharika Devi"
+   ],
+   "temples": [
+    "Mata Vaishno Devi Shrine, Katra",
+    "Amarnath Cave",
+    "Kheer Bhawani Temple, Tulmulla",
+    "Shankaracharya Temple, Srinagar",
+    "Raghunath Temple, Jammu"
+   ],
+   "festivals": [
+    "maha-shivaratri",
+    "sharad-navratri",
+    "chaitra-navratri",
+    "raksha-bandhan",
+    "diwali",
+    "lohri"
+   ],
+   "about": "Vaishno Devi's trek draws millions, especially at Navratri; the Amarnath pilgrimage traditionally culminates near Raksha Bandhan, and Kashmiri Pandits keep Shivaratri (Herath) as their chief festival."
+  },
+  {
+   "id": "ladakh",
+   "name": "Ladakh",
+   "kind": "ut",
+   "zone": "north",
+   "deities": [
+    "shiva",
+    "all"
+   ],
+   "localDeities": [
+    "Sindhu (the Indus)"
+   ],
+   "temples": [],
+   "festivals": [
+    "diwali",
+    "holi",
+    "maha-shivaratri"
+   ],
+   "about": "Predominantly Buddhist and Muslim, Ladakh has a small Hindu presence, largely service personnel; the Sindhu Darshan festival in June honours the Indus, and Diwali and Holi are marked locally."
+  },
+  {
+   "id": "lakshadweep",
+   "name": "Lakshadweep",
+   "kind": "ut",
+   "zone": "south",
+   "deities": [
+    "all"
+   ],
+   "localDeities": [],
+   "temples": [],
+   "festivals": [
+    "onam",
+    "vishu",
+    "diwali"
+   ],
+   "about": "Lakshadweep's people are overwhelmingly Muslim; its few Hindu residents, mostly officials and workers from Kerala, usually mark Onam, Vishu and Diwali at home or among colleagues."
+  },
+  {
+   "id": "puducherry",
+   "name": "Puducherry",
+   "kind": "ut",
+   "zone": "south",
+   "deities": [
+    "ganesha",
+    "vishnu",
+    "shiva"
+   ],
+   "localDeities": [
+    "Manakula Vinayagar",
+    "Saneeswaran (Thirunallar)"
+   ],
+   "temples": [
+    "Arulmigu Manakula Vinayagar Temple, Puducherry",
+    "Sri Varadaraja Perumal Temple, Puducherry",
+    "Thirunallar Saneeswaran Temple, Karaikal"
+   ],
+   "festivals": [
+    "pongal",
+    "masi-magam",
+    "ganesh-chaturthi",
+    "naraka-chaturdashi",
+    "karthigai-deepam",
+    "puthandu",
+    "skanda-sashti"
+   ],
+   "about": "Tamil in its devotional rhythm, Puducherry cherishes its Manakula Vinayagar temple; at Masi Magam deities from many shrines are carried to the sea for a ritual bath, and Karaikal's Thirunallar draws Shani devotees."
+  }
+ ],
+ "festivals": [
+  {
+   "id": "makar-sankranti",
+   "name": "Makar Sankranti",
+   "deity": "all",
+   "regions": [
+    "all"
+   ],
+   "tithi": "Solar: Makara Sankranti (Sun enters Capricorn)",
+   "dates": {
+    "2027": "2027-01-15",
+    "2028": "2028-01-15"
+   },
+   "story": "Marks the Sun's entry into Makara (Capricorn) and the start of Uttarayana, its northward course, held to be the auspicious half of the year. In the Mahabharata, Bhishma waits for Uttarayana before leaving his body. Tradition also tells of Surya visiting his son Shani, a picture of reconciliation.",
+   "rituals": "Dawn dips at Prayagraj, Haridwar and Gangasagar, prayers to Surya, sesame-jaggery sweets shared with 'eat sweet, speak sweet', kite-flying in Gujarat and Rajasthan, and gifts of grain and blankets. Odisha's calendar marks it on 14 Jan 2027.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/month/festivals-january.html?year=2027"
+  },
+  {
+   "id": "lohri",
+   "name": "Lohri",
+   "deity": "all",
+   "regions": [
+    "punjab",
+    "haryana",
+    "himachal-pradesh",
+    "delhi",
+    "jammu-kashmir",
+    "chandigarh"
+   ],
+   "tithi": "Solar: eve of Makara Sankranti",
+   "dates": {
+    "2027": "2027-01-14",
+    "2028": "2028-01-14"
+   },
+   "story": "A Punjabi winter festival on the eve of Makar Sankranti, giving thanks for the rabi crop and the turn toward longer days. Folk songs remember Dulla Bhatti, a local hero who protected young women, and the bonfire is honoured as Agni, the sacred fire that receives the harvest's first offerings.",
+   "rituals": "Families gather round an evening bonfire, circle it and toss in sesame, jaggery, popcorn, peanuts and rewri. Children go door to door singing for treats, and a baby's or newly married couple's first Lohri is celebrated with special joy.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/month/festivals-january.html?year=2027"
+  },
+  {
+   "id": "pongal",
+   "name": "Pongal (Thai Pongal)",
+   "deity": "all",
+   "regions": [
+    "tamil-nadu",
+    "puducherry",
+    "andaman-nicobar"
+   ],
+   "tithi": "Solar: Thai 1 (Makara Sankranti)",
+   "dates": {
+    "2027": "2027-01-15",
+    "2028": "2028-01-15"
+   },
+   "endDates": {
+    "2027": "2027-01-17",
+    "2028": "2028-01-17"
+   },
+   "story": "Tamil Nadu's harvest thanksgiving to the Sun, to nature and to cattle. 'Pongal' means to boil over: new rice cooked in milk is allowed to spill from the pot as a sign of plenty. One tradition says Shiva sent his bull Nandi to earth to help farmers, so the oxen who till the fields are honoured too.",
+   "rituals": "Bhogi (14 Jan) burns old things in a bonfire; on Thai Pongal sweet pongal is cooked outdoors and offered to Surya; Mattu Pongal (16 Jan) decorates and worships cattle; Kaanum Pongal (17 Jan) is for family outings. Homes wear kolam and sugarcane.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/pongal/thai-pongal-date-time.html?year=2027&geoname-id=1264527"
+  },
+  {
+   "id": "magh-bihu",
+   "name": "Magh Bihu (Bhogali Bihu)",
+   "deity": "all",
+   "regions": [
+    "assam"
+   ],
+   "tithi": "Solar: Magh 1 (Makara Sankranti)",
+   "dates": {
+    "2027": "2027-01-15",
+    "2028": "2028-01-16"
+   },
+   "story": "Assam's winter harvest festival, also called Bhogali Bihu, from 'bhog', enjoyment and feasting, after the year's grain is gathered. It closes the month of Pausha in the Assamese calendar. The fires lit at dawn are offerings to Agni, giving thanks for the harvest and asking for a good year ahead.",
+   "rituals": "On Uruka night (14 Jan) communities build huts of bamboo and thatch (bhelaghar), feast together and keep vigil. At dawn the meji bonfire is lit and pitha, laru and grain are offered; people pray, then share sweets and play traditional games.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/sankranti/magh-bihu/magh-bihu-date-time.html?year=2027"
+  },
+  {
+   "id": "makaravilakku",
+   "name": "Sabarimala Makaravilakku",
+   "deity": "shiva",
+   "regions": [
+    "kerala",
+    "tamil-nadu",
+    "karnataka",
+    "andhra-pradesh",
+    "telangana"
+   ],
+   "tithi": "Solar: Makara Sankranti (Makaram 1)",
+   "dates": {
+    "2027": "2027-01-15",
+    "2028": "2028-01-15"
+   },
+   "story": "The climax of the Sabarimala pilgrimage to Ayyappa, born, according to tradition, of Shiva and Mohini, Vishnu's enchantress form. On Makara Sankranti the sacred ornaments (Thiruvabharanam) arrive in procession from Pandalam to adorn the deity, and the Makaravilakku flame on Ponnambalamedu hill is revered as a divine darshan.",
+   "rituals": "Pilgrims keep a 41-day vow of celibacy, simple food and black or blue dress, carry the irumudi bundle up the hill chanting 'Swamiye Saranam Ayyappa' and gather for the evening deeparadhana. The season's Mandala Pooja falls on 27 Dec in 2026 and 2027.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/malayalam/calendar/malayalam-calendar.html?year=2027&geoname-id=1254163"
+  },
+  {
+   "id": "thaipusam",
+   "name": "Thaipusam",
+   "deity": "shiva",
+   "regions": [
+    "tamil-nadu",
+    "puducherry",
+    "kerala"
+   ],
+   "tithi": "Pusam nakshatra in the Tamil month of Thai (near Pausha Purnima)",
+   "dates": {
+    "2027": "2027-01-22",
+    "2028": "2028-02-09"
+   },
+   "story": "Celebrated when the Pusam star meets the full moon of the Tamil month of Thai. According to one tradition, on this day Parvati gave her son Murugan the divine spear (vel) with which he defeated the demon Surapadman, so the festival honours courage and the removal of inner obstacles.",
+   "rituals": "Devotees fast and carry kavadi, decorated arches borne on the shoulders, or pots of milk (paal kudam) to Murugan shrines such as Palani; some fulfil vows by piercing. Great crowds gather at Palani, Tiruchendur and Tamil communities worldwide.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/tamil/tamil-calendar.html?year=2027&geoname-id=1264527",
+   "countries": [
+    "IN",
+    "MY",
+    "SG",
+    "MU",
+    "ZA",
+    "LK"
+   ]
+  },
+  {
+   "id": "haridwar-ardh-kumbh",
+   "name": "Haridwar Ardh Kumbh Mela",
+   "deity": "all",
+   "regions": [
+    "uttarakhand"
+   ],
+   "tithi": "Makara Sankranti to Chaitra Purnima (Ardh Kumbh year at Haridwar)",
+   "dates": {
+    "2027": "2027-01-14"
+   },
+   "endDates": {
+    "2027": "2027-04-20"
+   },
+   "story": "Kumbh melas recall the churning of the ocean, when drops of amrit (nectar) are said to have fallen at Haridwar, Prayagraj, Ujjain and Nashik. Haridwar holds a full Kumbh every twelve years and an Ardh (half) Kumbh in between; the 2027 gathering on the Ganga is being organised on the scale of a full Kumbh.",
+   "rituals": "Ten bathing days run from Makar Sankranti (14 Jan) to Chaitra Purnima (20 Apr 2027). Amrit Snans, led by akhara processions at Har Ki Pauri, fall on 6 Mar (Maha Shivaratri), 8 Mar (Phalguna Amavasya) and 14 Apr (Mesha Sankranti).",
+   "verified": true,
+   "source": "https://www.theweek.in/wire-updates/national/2026/04/15/dates-announced-for-bathing-festivals-during-ardh-kumbh-mela-in-haridwar.html"
+  },
+  {
+   "id": "vasant-panchami",
+   "name": "Vasant Panchami (Saraswati Puja)",
+   "deity": "saraswati",
+   "regions": [
+    "all"
+   ],
+   "tithi": "Magha Shukla Panchami",
+   "dates": {
+    "2027": "2027-02-11",
+    "2028": "2028-01-31"
+   },
+   "story": "Heralds spring and honours Saraswati, goddess of knowledge, music and the arts, who according to tradition manifested on this day. Yellow, the colour of the ripening mustard fields, stands for the season's vitality, and some traditions also link the day to Kamadeva and spring's beauty.",
+   "rituals": "Students place books, pens and instruments before Saraswati for blessing, and small children write their first letters (Vidyarambha, Hate Khori). People wear yellow and offer yellow sweets. Bengal, Odisha and Assam hold Saraswati Puja in homes, schools and pandals.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/month/festivals-february.html?year=2027"
+  },
+  {
+   "id": "masi-magam",
+   "name": "Masi Magam",
+   "deity": "all",
+   "regions": [
+    "tamil-nadu",
+    "puducherry"
+   ],
+   "tithi": "Magha nakshatra in the Tamil month of Masi (around Magha Purnima)",
+   "dates": {
+    "2027": "2027-02-20",
+    "2028": "2028-03-10"
+   },
+   "story": "Falls on the Magha star in the Tamil month of Masi, usually at the full moon. According to tradition, the deities themselves come down to sacred waters on this day, and bathing alongside them washes away sin. Every twelve years Kumbakonam celebrates it as the great Mahamaham.",
+   "rituals": "Temple deities are carried in procession to the sea, rivers or temple tanks for a ritual immersion (theerthavari); in Puducherry many shrines meet on the beach. Devotees bathe, remember their ancestors and seek blessings at Shiva and Vishnu temples.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/tamil/tamil-calendar.html?year=2027&geoname-id=1264527"
+  },
+  {
+   "id": "attukal-pongala",
+   "name": "Attukal Pongala",
+   "deity": "durga",
+   "regions": [
+    "kerala"
+   ],
+   "tithi": "Pooram nakshatra in the Malayalam month of Kumbham",
+   "dates": {
+    "2027": "2027-02-22",
+    "2028": "2028-03-10"
+   },
+   "story": "Held at the Attukal Bhagavathy Temple in Thiruvananthapuram, often called the women's Sabarimala. The goddess is identified with Kannaki, heroine of the Tamil epic Silappatikaram, who is believed to have rested here; women offer pongala to her as the protecting Mother who grants wishes.",
+   "rituals": "Lakhs of women cook pongala of rice, jaggery and coconut in new clay pots on hearths lining the city's streets for kilometres. The fires are lit from the temple's sacred flame, and priests sprinkle holy water over the finished offerings.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/malayalam/calendar/malayalam-calendar.html?year=2027&geoname-id=1254163"
+  },
+  {
+   "id": "maha-shivaratri",
+   "name": "Maha Shivaratri",
+   "deity": "shiva",
+   "regions": [
+    "all"
+   ],
+   "tithi": "Phalguna Krishna Chaturdashi (Purnimanta) / Magha Krishna Chaturdashi (Amanta)",
+   "dates": {
+    "2027": "2027-03-06",
+    "2028": "2028-02-23"
+   },
+   "story": "The great night of Shiva. Accounts vary: it marks Shiva's marriage to Parvati, the night of his cosmic dance, or the appearance of the endless pillar of light (Lingodbhava) that humbled Brahma and Vishnu. The tale of a hunter who unknowingly offered bilva leaves all night shows the grace that sincere vigil earns.",
+   "rituals": "Devotees fast, stay awake through the four watches of the night and bathe the linga with water, milk and honey, offering bilva leaves while chanting 'Om Namah Shivaya'. Jyotirlinga shrines are thronged; Mandi and Kashmir (Herath) keep distinctive local rites.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/month/festivals-march.html?year=2027",
+   "countries": [
+    "MU",
+    "NP"
+   ]
+  },
+  {
+   "id": "holi",
+   "name": "Holi",
+   "deity": "krishna",
+   "regions": [
+    "all"
+   ],
+   "tithi": "Phalguna Purnima (Holika Dahan) and Chaitra Krishna Pratipada (Rangwali Holi)",
+   "dates": {
+    "2027": "2027-03-22",
+    "2028": "2028-03-11"
+   },
+   "story": "Celebrates devotion's triumph over arrogance: young Prahlada, devoted to Vishnu, came through unharmed when his aunt Holika tried to burn him, while she perished. In Braj, Holi also recalls Krishna playfully colouring Radha and the gopis, making it a festival of love, joy and renewal at winter's end.",
+   "rituals": "Holika Dahan bonfires burn on the full-moon evening (21 Mar 2027) with prayers and roasted grain; next morning people play with colours and water, share gujiya and thandai, and visit friends. Braj's Lathmar Holi, Bengal's Dol Jatra and Manipur's Yaoshang add local colour.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/month/festivals-march.html?year=2027",
+   "countries": [
+    "NP",
+    "FJ",
+    "TT",
+    "GY",
+    "SR"
+   ]
+  },
+  {
+   "id": "ugadi",
+   "name": "Ugadi",
+   "deity": "all",
+   "regions": [
+    "andhra-pradesh",
+    "telangana",
+    "karnataka"
+   ],
+   "tithi": "Chaitra Shukla Pratipada",
+   "dates": {
+    "2027": "2027-04-07",
+    "2028": "2028-03-27"
+   },
+   "story": "New Year's Day for Andhra Pradesh, Telangana and Karnataka; 'yuga-adi' means the start of an age. According to tradition, Brahma began creation on this day. The new year takes its name from the sixty-year samvatsara cycle, and the almanac's forecasts for the year are read aloud.",
+   "rituals": "Homes have oil baths, mango-leaf torans and rangoli; families taste Ugadi pachadi of neem flowers, jaggery, tamarind, chilli, salt and raw mango, accepting life's six flavours. Temples hold Panchanga Shravanam, the public reading of the new almanac.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/telugu/calendar/telugu-calendar.html?year=2027&geoname-id=1269843"
+  },
+  {
+   "id": "gudi-padwa",
+   "name": "Gudi Padwa",
+   "deity": "all",
+   "regions": [
+    "maharashtra",
+    "goa"
+   ],
+   "tithi": "Chaitra Shukla Pratipada",
+   "dates": {
+    "2027": "2027-04-07",
+    "2028": "2028-03-27"
+   },
+   "story": "The Marathi and Konkani New Year. Tradition links the day to Brahma's creation of the world and, in some accounts, to Rama's victorious return, so the raised gudi is a banner of victory and prosperity. The Shalivahana era is also reckoned from this day.",
+   "rituals": "A gudi, a bamboo staff topped with an inverted pot, bright cloth, neem and mango leaves and a sugar garland, is raised at the doorway. Families draw rangoli, eat a neem-jaggery paste and shrikhand-puri, and join new-year processions (shobha yatras) in new clothes.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/month/festivals-april.html?year=2027"
+  },
+  {
+   "id": "chaitra-navratri",
+   "name": "Chaitra Navratri",
+   "deity": "durga",
+   "regions": [
+    "all"
+   ],
+   "tithi": "Chaitra Shukla Pratipada to Navami",
+   "dates": {
+    "2027": "2027-04-07",
+    "2028": "2028-03-27"
+   },
+   "endDates": {
+    "2027": "2027-04-15",
+    "2028": "2028-04-03"
+   },
+   "story": "The spring Navratri honours the nine forms of Durga, from Shailaputri to Siddhidatri, over nine nights. It opens the lunar new year in North India and ends on Rama Navami, so it is also called Vasanta or Rama Navratri.",
+   "rituals": "Ghatasthapana installs a sacred pot with sprouting barley on the first day; devotees fast, recite the Durga Saptashati and visit Devi shrines such as Vaishno Devi. On Ashtami or Navami young girls are honoured as the goddess (Kanya Pujan).",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/navratri/chaitra-vasant-navratri-dates.html?year=2027"
+  },
+  {
+   "id": "gangaur",
+   "name": "Gangaur",
+   "deity": "shiva",
+   "regions": [
+    "rajasthan",
+    "madhya-pradesh",
+    "gujarat"
+   ],
+   "tithi": "Chaitra Shukla Tritiya",
+   "dates": {
+    "2027": "2027-04-09",
+    "2028": "2028-03-29"
+   },
+   "story": "'Gan' is Shiva and 'Gaur' is Gauri (Parvati). According to tradition, Parvati visits her parents' home and then returns with Shiva. Married women pray to her for marital happiness and unmarried girls for a good husband, remembering Parvati's long penance to win Shiva.",
+   "rituals": "From the day after Holi, women shape clay images of Gauri and Isar, carry water pots and sing Gangaur songs for about 18 days. On the final day decorated idols go out in processions, notably in Jaipur and Udaipur, and are immersed in lakes or wells.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/month/festivals-april.html?year=2027"
+  },
+  {
+   "id": "baisakhi",
+   "name": "Baisakhi (Vaisakhi)",
+   "deity": "all",
+   "regions": [
+    "punjab",
+    "haryana",
+    "himachal-pradesh",
+    "jammu-kashmir",
+    "chandigarh",
+    "delhi",
+    "uttarakhand"
+   ],
+   "tithi": "Solar: Mesha Sankranti",
+   "dates": {
+    "2027": "2027-04-14",
+    "2028": "2028-04-13"
+   },
+   "story": "Vaisakhi marks the solar new year and the rabi harvest in Punjab and the north. For Hindus it is a day of holy bathing and thanksgiving; for Sikhs it also commemorates the founding of the Khalsa in 1699. Haridwar's 2027 Ardh Kumbh holds an Amrit Snan on this day.",
+   "rituals": "Farmers give thanks as the wheat is cut; people bathe in rivers and sacred tanks, visit temples and gurdwaras, and celebrate with bhangra, gidda and village fairs. Many communities across India begin their solar new year on the same day.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/month/festivals-april.html?year=2027"
+  },
+  {
+   "id": "puthandu",
+   "name": "Puthandu (Tamil New Year)",
+   "deity": "all",
+   "regions": [
+    "tamil-nadu",
+    "puducherry"
+   ],
+   "tithi": "Solar: Chithirai 1 (Mesha Sankranti)",
+   "dates": {
+    "2027": "2027-04-14",
+    "2028": "2028-04-14"
+   },
+   "story": "The Tamil New Year on the first day of Chithirai, when the Sun enters Mesha. Tradition holds that Brahma began creation on this day. It is a time to begin afresh, to see auspicious things first, and to seek blessings for a prosperous year.",
+   "rituals": "Homes are cleaned and decorated with kolam; a tray of fruit, flowers, gold, a mirror and betel leaves is viewed first thing in the morning. Families wear new clothes, visit temples, cook mango pachadi of mixed flavours and hear the new almanac read.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/tamil/tamil-calendar.html?year=2027&geoname-id=1264527"
+  },
+  {
+   "id": "rongali-bihu",
+   "name": "Rongali Bihu (Bohag Bihu)",
+   "deity": "all",
+   "regions": [
+    "assam",
+    "arunachal-pradesh"
+   ],
+   "tithi": "Solar: Bohag 1 (day after Mesha Sankranti), preceded by Goru Bihu",
+   "dates": {
+    "2027": "2027-04-15"
+   },
+   "story": "Bohag (Rongali) Bihu is the Assamese New Year and spring festival, welcoming the sowing season with joy ('rong'). It opens with Goru Bihu on the last day of Chot (14 Apr 2027), honouring cattle, followed by Manuh Bihu on Bohag 1, when people seek elders' blessings and renew bonds.",
+   "rituals": "Cattle are bathed with turmeric and black gram and given new ropes; on Manuh Bihu people wear new clothes, gift handwoven gamosas and share pitha and laru. Husori singers go house to house, and Bihu dances to dhol and pepa fill the season.",
+   "verified": false,
+   "source": "https://www.officeholidays.com/holidays/india/assam/bohag-bihu"
+  },
+  {
+   "id": "vishu",
+   "name": "Vishu",
+   "deity": "krishna",
+   "regions": [
+    "kerala",
+    "lakshadweep"
+   ],
+   "tithi": "Solar: Medam 1 (Mesha Sankranti, Kerala reckoning)",
+   "dates": {
+    "2027": "2027-04-15",
+    "2028": "2028-04-14"
+   },
+   "story": "Kerala's New Year on the first day of Medam. The first sight of the morning, the Vishukkani, is believed to shape the year's fortune, so families arrange an auspicious display before an image of Krishna. Some traditions also link the day to Krishna's victory over Narakasura.",
+   "rituals": "Before dawn, eyes covered, each family member is led to see the kani: Krishna's image, golden konna flowers, rice, fruit, gold, a mirror and a lit lamp. Elders give vishukkaineetam (coins) to the young; firecrackers and a sadya feast follow.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/malayalam/calendar/malayalam-calendar.html?year=2027&geoname-id=1254163"
+  },
+  {
+   "id": "ram-navami",
+   "name": "Rama Navami",
+   "deity": "rama",
+   "regions": [
+    "all"
+   ],
+   "tithi": "Chaitra Shukla Navami",
+   "dates": {
+    "2027": "2027-04-15",
+    "2028": "2028-04-03"
+   },
+   "story": "Celebrates the birth of Rama, the seventh avatar of Vishnu, to King Dasharatha and Queen Kausalya in Ayodhya at midday on Chaitra Shukla Navami. Rama embodies dharma as ideal son, king and husband, and his birth closes the spring Navratri.",
+   "rituals": "Devotees fast, read or hear the Ramayana and celebrate at noon with a cradle ceremony and bhajans. Ayodhya draws vast crowds, Bhadrachalam performs the Sita-Rama Kalyanam, and many towns hold processions with tableaux of Rama, Sita, Lakshmana and Hanuman.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/month/festivals-april.html?year=2027"
+  },
+  {
+   "id": "hanuman-jayanti",
+   "name": "Hanuman Jayanti",
+   "deity": "hanuman",
+   "regions": [
+    "all"
+   ],
+   "tithi": "Chaitra Purnima (North India)",
+   "dates": {
+    "2027": "2027-04-20",
+    "2028": "2028-04-09"
+   },
+   "story": "Marks the birth of Hanuman, son of Anjana and Vayu the wind god, loved for his strength, devotion and humility in Rama's service. North India keeps it on Chaitra Purnima; Telugu regions observe it on 31 May 2027, and Tamil Nadu in Margazhi (7 Jan and 27 Dec 2027).",
+   "rituals": "Devotees visit Hanuman temples from early morning, offer sindoor, jasmine oil, garlands and laddus, recite the Hanuman Chalisa and Sundarkand, and fast. Processions and community feasts are common across North India.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/month/festivals-april.html?year=2027"
+  },
+  {
+   "id": "akshaya-tritiya",
+   "name": "Akshaya Tritiya",
+   "deity": "vishnu",
+   "regions": [
+    "all"
+   ],
+   "tithi": "Vaishakha Shukla Tritiya",
+   "dates": {
+    "2027": "2027-05-09",
+    "2028": "2028-04-27"
+   },
+   "story": "'Akshaya' means never diminishing; good deeds and ventures begun today are believed to bring lasting merit. Tradition links the day to Parashurama's birth, the start of the Treta Yuga, and Krishna's gift of the inexhaustible vessel to the Pandavas. Gangotri and Yamunotri traditionally reopen for pilgrims around this day.",
+   "rituals": "People worship Vishnu and Lakshmi, give water, grain and clothes in charity, and buy gold or start new ventures without seeking a separate muhurat. Weddings and housewarmings are popular, and Jains complete the year-long Varshitap fast.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/month/festivals-may.html?year=2027"
+  },
+  {
+   "id": "ganga-dussehra",
+   "name": "Ganga Dussehra",
+   "deity": "shiva",
+   "regions": [
+    "uttarakhand",
+    "uttar-pradesh",
+    "bihar",
+    "west-bengal"
+   ],
+   "tithi": "Jyeshtha Shukla Dashami",
+   "dates": {
+    "2027": "2027-06-13",
+    "2028": "2028-06-02"
+   },
+   "story": "Commemorates the Ganga's descent from heaven to earth, won by King Bhagiratha's penance so his ancestors could be freed. Shiva caught the mighty river in his matted locks to soften her fall. The 'ten' in the name refers to ten kinds of sin the holy bath is said to wash away.",
+   "rituals": "Pilgrims bathe in the Ganga at Haridwar, Rishikesh, Prayagraj and Varanasi, float flowers and lamps on the river and attend grand evening aartis. Giving ten kinds of items, such as fruit, fans or water pots, is customary in the summer heat.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/month/festivals-june.html?year=2027"
+  },
+  {
+   "id": "ambubachi-mela",
+   "name": "Ambubachi Mela",
+   "deity": "durga",
+   "regions": [
+    "assam"
+   ],
+   "tithi": "Solar: early Ashaadh (Sun in Mithuna, onset of monsoon)",
+   "dates": {},
+   "story": "Held at the Kamakhya Temple on Nilachal Hill, a Shakti Peetha where, according to tradition, part of Sati's body fell. The goddess is believed to undergo her yearly menstruation at this time, honouring the earth's fertility as the monsoon begins; it is also a major gathering of Tantric practitioners.",
+   "rituals": "The sanctum stays closed for about three days, and farming and digging pause in many Assamese homes. When it reopens after the goddess's ritual bath, devotees receive prasad including pieces of red cloth. The 2027 dates await the temple's announcement.",
+   "verified": false,
+   "source": ""
+  },
+  {
+   "id": "rath-yatra",
+   "name": "Jagannath Rath Yatra",
+   "deity": "krishna",
+   "regions": [
+    "odisha",
+    "west-bengal",
+    "manipur",
+    "gujarat"
+   ],
+   "tithi": "Ashadha Shukla Dwitiya",
+   "dates": {
+    "2027": "2027-07-05",
+    "2028": "2028-06-24"
+   },
+   "story": "Once a year Jagannath, with his brother Balabhadra and sister Subhadra, leaves the Puri temple to visit the Gundicha temple, said to be their aunt's home. The festival shows the Lord stepping out to meet every devotee, whatever their caste or creed. New chariots are built each year from sacred wood.",
+   "rituals": "The Gajapati king of Puri sweeps the chariots with a golden broom (Chhera Pahanra) before devotees haul them with thick ropes. About nine days later the Bahuda Yatra brings the deities home. Ahmedabad, Kolkata, Imphal and ISKCON centres hold their own yatras.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/month/festivals-july.html?year=2027"
+  },
+  {
+   "id": "bonalu",
+   "name": "Bonalu",
+   "deity": "durga",
+   "regions": [
+    "telangana"
+   ],
+   "tithi": "Ashadha month (series of Sundays and Thursdays)",
+   "dates": {},
+   "story": "Telangana's thanksgiving to Goddess Mahakali in the month of Ashadha; 'bonam' is a meal offered to the Mother. Popular accounts say the festival took its present form after an epidemic in 19th-century Hyderabad, when devotees vowed offerings to the goddess. She is also believed to visit her parental home at this time.",
+   "rituals": "Women carry decorated pots of rice, jaggery and curd on their heads to temples, with drums and Potharaju dancers leading. Celebrations open at Golconda's Jagadamba temple and move to Ujjaini Mahankali in Secunderabad and Lal Darwaza. 2027 dates are not yet official.",
+   "verified": false,
+   "source": ""
+  },
+  {
+   "id": "ashadhi-ekadashi",
+   "name": "Ashadhi Ekadashi (Devshayani)",
+   "deity": "vishnu",
+   "regions": [
+    "maharashtra",
+    "karnataka"
+   ],
+   "tithi": "Ashadha Shukla Ekadashi",
+   "dates": {
+    "2027": "2027-07-14",
+    "2028": "2028-07-02"
+   },
+   "story": "Devshayani Ekadashi, when Vishnu is believed to enter four months of yogic sleep on the serpent Shesha (Chaturmas). In Maharashtra it is the great day of Vithoba of Pandharpur, a form of Krishna who, according to tradition, still stands on the brick his devotee Pundalik offered him.",
+   "rituals": "Lakhs of Warkaris walk for weeks with the palkhis of the saints Dnyaneshwar and Tukaram, singing abhangas, to reach Pandharpur on this day. Devotees fast, bathe in the Chandrabhaga and seek darshan, and Chaturmas vows begin.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/month/festivals-july.html?year=2027"
+  },
+  {
+   "id": "guru-purnima",
+   "name": "Guru Purnima",
+   "deity": "all",
+   "regions": [
+    "all"
+   ],
+   "tithi": "Ashadha Purnima",
+   "dates": {
+    "2027": "2027-07-18",
+    "2028": "2028-07-06"
+   },
+   "story": "Honours the guru, the teacher who dispels darkness. It is also Vyasa Purnima, the birthday of Veda Vyasa, traditionally credited with arranging the Vedas and composing the Mahabharata. Yogic tradition holds that on this day Shiva, as Adiyogi, began teaching his first disciples.",
+   "rituals": "Disciples perform guru puja with flowers, fruit and words of gratitude; ashrams hold satsang, discourses and community meals. Students honour their teachers, and many begin Chaturmas observances.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/month/festivals-july.html?year=2027"
+  },
+  {
+   "id": "hariyali-teej",
+   "name": "Hariyali Teej",
+   "deity": "shiva",
+   "regions": [
+    "rajasthan",
+    "haryana",
+    "uttar-pradesh",
+    "madhya-pradesh",
+    "delhi",
+    "punjab"
+   ],
+   "tithi": "Shravana Shukla Tritiya",
+   "dates": {
+    "2027": "2027-08-04",
+    "2028": "2028-07-24"
+   },
+   "story": "Celebrates the reunion of Shiva and Parvati, who according to tradition won Shiva after a penance lasting 108 births. Falling in green, rain-washed Shravan, it honours married love and nature's renewal; 'hariyali' means greenery.",
+   "rituals": "Women dress in green, apply mehndi, swing on flower-decked jhoolas and sing Teej songs. Many fast for their husbands' well-being and worship Parvati, and women often visit their parents' homes. Jaipur holds a Teej Mata procession.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/month/festivals-august.html?year=2027"
+  },
+  {
+   "id": "nag-panchami",
+   "name": "Nag Panchami",
+   "deity": "shiva",
+   "regions": [
+    "all"
+   ],
+   "tithi": "Shravana Shukla Panchami",
+   "dates": {
+    "2027": "2027-08-06",
+    "2028": "2028-07-26"
+   },
+   "story": "A day to honour the serpent deities (nagas), guardians of water, fields and the underworld. Stories recall Krishna subduing the serpent Kaliya in the Yamuna and the cosmic serpents Shesha and Vasuki. Worship is believed to protect families from snakebite and bless the land with fertility.",
+   "rituals": "Devotees worship snake images drawn or moulded on walls, or visit anthills and naga shrines with milk, flowers and turmeric. Ujjain's Nagchandreshwar shrine opens only on this day. Gujarat and Bengal keep a Krishna-paksha date (22 Aug 2027).",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/month/festivals-august.html?year=2027"
+  },
+  {
+   "id": "varalakshmi-vratam",
+   "name": "Varalakshmi Vratam",
+   "deity": "lakshmi",
+   "regions": [
+    "andhra-pradesh",
+    "telangana",
+    "karnataka",
+    "tamil-nadu"
+   ],
+   "tithi": "Friday before Shravana Purnima",
+   "dates": {
+    "2027": "2027-08-13",
+    "2028": "2028-08-04"
+   },
+   "story": "A vow to Lakshmi as the giver of boons (vara). According to tradition, the devout Charumati performed it after the goddess appeared in her dream, and she and her town were blessed with prosperity; Shiva is said to have told Parvati of its merit. It falls on the Friday before Shravana Purnima.",
+   "rituals": "Married women dress a kalasha as the goddess with a coconut, jewellery and silk, perform puja, tie yellow sacred threads on their wrists and offer sweets. Neighbours are invited for haldi-kumkum and small gifts.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/telugu/calendar/telugu-calendar.html?year=2027&geoname-id=1269843"
+  },
+  {
+   "id": "raksha-bandhan",
+   "name": "Raksha Bandhan",
+   "deity": "all",
+   "regions": [
+    "all"
+   ],
+   "tithi": "Shravana Purnima",
+   "dates": {
+    "2027": "2027-08-17",
+    "2028": "2028-08-05"
+   },
+   "story": "Celebrates the protective bond between siblings. Tradition recalls Draupadi binding Krishna's bleeding finger and his vow to protect her, Indrani tying a thread for Indra's victory, and Lakshmi tying a rakhi on King Bali. On the same full moon, Vedic students renew their sacred thread (Upakarma).",
+   "rituals": "Sisters tie a rakhi on their brothers' wrists after aarti and tilak, praying for their well-being; brothers give gifts and promise protection, and families share sweets. Coastal Maharashtra keeps Narali Purnima, offering coconuts to the sea.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/month/festivals-august.html?year=2027"
+  },
+  {
+   "id": "nashik-simhastha-kumbh",
+   "name": "Nashik-Trimbakeshwar Simhastha Kumbh Mela",
+   "deity": "all",
+   "regions": [
+    "maharashtra"
+   ],
+   "tithi": "Jupiter in Simha; Amrit Snans on Shravana and Bhadrapada Amavasya and Bhadrapada Shukla Ekadashi/Dwadashi",
+   "dates": {
+    "2027": "2027-08-02"
+   },
+   "endDates": {
+    "2027": "2027-09-12"
+   },
+   "story": "One of the four Kumbh melas, held when Jupiter is in Simha (Leo). Tradition says drops of nectar from the churning of the ocean fell at Nashik on the Godavari and at Trimbakeshwar near the river's source. The Kumbh Parva opened with flag hoisting on 31 Oct 2026 and runs to 24 Jul 2028.",
+   "rituals": "Akhara sadhus lead the Amrit Snans on 2 Aug and 31 Aug 2027, with the final bath on 11 Sep at Ramkund, Nashik and 12 Sep at Trimbakeshwar. Pilgrims bathe, visit the Kalaram and Trimbakeshwar Jyotirlinga temples and hear discourses.",
+   "verified": true,
+   "source": "https://www.theweek.in/wire-updates/national/2025/06/01/bom14-mh-ld-kumbh-mela.html"
+  },
+  {
+   "id": "krishna-janmashtami",
+   "name": "Krishna Janmashtami",
+   "deity": "krishna",
+   "regions": [
+    "all"
+   ],
+   "tithi": "Bhadrapada Krishna Ashtami (Purnimanta) / Shravana Krishna Ashtami (Amanta)",
+   "dates": {
+    "2027": "2027-08-25",
+    "2028": "2028-08-13"
+   },
+   "story": "Celebrates Krishna's birth at midnight in Kamsa's prison in Mathura, to Devaki and Vasudeva. To save the child, Vasudeva carried him across the storm-swollen Yamuna to Gokul, where Yashoda and Nanda raised him. Krishna, the eighth avatar of Vishnu, later taught the Bhagavad Gita.",
+   "rituals": "Devotees fast until midnight, sing bhajans and bathe the infant Krishna's image at the hour of birth before rocking his cradle. Mathura and Vrindavan are thronged, and Maharashtra holds Dahi Handi next day. Kerala's Ashtami Rohini falls on 24 Aug 2027.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/month/festivals-august.html?year=2027"
+  },
+  {
+   "id": "hartalika-teej",
+   "name": "Hartalika Teej",
+   "deity": "shiva",
+   "regions": [
+    "bihar",
+    "jharkhand",
+    "uttar-pradesh",
+    "madhya-pradesh",
+    "rajasthan",
+    "chhattisgarh",
+    "maharashtra"
+   ],
+   "tithi": "Bhadrapada Shukla Tritiya",
+   "dates": {
+    "2027": "2027-09-03",
+    "2028": "2028-08-22"
+   },
+   "story": "According to tradition, Parvati's friends (aalika) carried her away (harat) to a forest so that she would not be married against her wish; there she worshipped a linga of sand until Shiva accepted her. The day celebrates her resolve and devotion.",
+   "rituals": "Women keep a strict fast, often without water, shape clay or sand images of Shiva and Parvati, and keep an all-night vigil with songs and the vrat katha. Karnataka keeps the same day as Gowri Habba.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/month/festivals-september.html?year=2027"
+  },
+  {
+   "id": "ganesh-chaturthi",
+   "name": "Ganesh Chaturthi",
+   "deity": "ganesha",
+   "regions": [
+    "all"
+   ],
+   "tithi": "Bhadrapada Shukla Chaturthi",
+   "dates": {
+    "2027": "2027-09-04",
+    "2028": "2028-08-23"
+   },
+   "endDates": {
+    "2027": "2027-09-14",
+    "2028": "2028-09-02"
+   },
+   "story": "Celebrates the birth of Ganesha. According to tradition, Parvati shaped him to guard her door; when Shiva, not knowing him, struck off the boy's head, he restored him with an elephant's head and decreed that he be worshipped before every undertaking. Lokmanya Tilak popularised the public festival in Maharashtra.",
+   "rituals": "Clay idols are installed in homes and pandals, offered modak, durva grass and red flowers, and worshipped for one and a half to ten days; looking at the moon that night is avoided. Idols are immersed in processions on Anant Chaturdashi (14 Sep 2027).",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/month/festivals-september.html?year=2027"
+  },
+  {
+   "id": "nuakhai",
+   "name": "Nuakhai",
+   "deity": "durga",
+   "regions": [
+    "odisha"
+   ],
+   "tithi": "Bhadrapada Shukla Panchami (lagna fixed by priests)",
+   "dates": {},
+   "story": "Western Odisha's festival of new food (nua: new, khai: eat). Families offer the season's first rice to the presiding goddess, above all Samaleswari of Sambalpur, before eating it themselves in thanks for the harvest. It usually falls the day after Ganesh Chaturthi.",
+   "rituals": "At a moment (lagna) fixed by priests, nabanna (new rice) is offered to the goddess and ancestors; families then eat together, elders bless the young and 'Nuakhai Juhar' greetings are exchanged. Dalkhai and other folk dances follow.",
+   "verified": false,
+   "source": ""
+  },
+  {
+   "id": "onam",
+   "name": "Onam (Thiruvonam)",
+   "deity": "vishnu",
+   "regions": [
+    "kerala",
+    "lakshadweep"
+   ],
+   "tithi": "Thiruvonam (Shravana) nakshatra in the Malayalam month of Chingam",
+   "dates": {
+    "2027": "2027-09-12",
+    "2028": "2028-09-01"
+   },
+   "story": "Kerala's great festival welcomes King Mahabali, a just and generous Asura ruler. According to tradition, Vishnu as the dwarf Vamana asked him for three paces of land, spanned the worlds in two steps and, with Bali's consent, placed the third on his head, sending him below but granting him a yearly visit to his people.",
+   "rituals": "Ten days from Atham build up to Thiruvonam: homes lay pookalam flower carpets, families share the onasadya on banana leaves, and there are snake-boat races, Pulikali tiger dances and rites at the Thrikkakara Vamana temple. New clothes (onakkodi) are worn.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/malayalam/calendar/malayalam-calendar.html?year=2027&geoname-id=1254163"
+  },
+  {
+   "id": "mahalaya",
+   "name": "Mahalaya",
+   "deity": "durga",
+   "regions": [
+    "west-bengal",
+    "odisha",
+    "assam",
+    "tripura"
+   ],
+   "tithi": "Mahalaya Amavasya (Sarva Pitru Amavasya), end of Pitru Paksha",
+   "dates": {
+    "2027": "2027-09-29",
+    "2028": "2028-09-18"
+   },
+   "story": "The new moon that ends Pitru Paksha, the fortnight for honouring ancestors, and in Bengal the dawn of Devi Paksha, when Durga is invoked to come to earth. According to tradition, the gods created Durga from their combined powers to defeat the buffalo demon Mahishasura.",
+   "rituals": "Before dawn, Bengali homes listen to the 'Mahishasura Mardini' radio recital of chants and songs. People offer tarpan of water and sesame to ancestors at river ghats, and artisans traditionally paint the eyes of the Durga images around this day.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/bengali/calendar/bengali-calendar.html?year=2027&geoname-id=1275004"
+  },
+  {
+   "id": "sharad-navratri",
+   "name": "Sharad Navratri",
+   "deity": "durga",
+   "regions": [
+    "all"
+   ],
+   "tithi": "Ashwin Shukla Pratipada to Navami",
+   "dates": {
+    "2027": "2027-09-30",
+    "2028": "2028-09-19"
+   },
+   "endDates": {
+    "2027": "2027-10-08",
+    "2028": "2028-09-26"
+   },
+   "story": "The autumn Navratri celebrates Durga's nine-night battle with Mahishasura and her victory on the tenth day, each night honouring one of the nine forms (Navadurga). In the Ramayana tradition, Rama is said to have worshipped the goddess before his decisive battle with Ravana.",
+   "rituals": "Ghatasthapana opens the festival; devotees fast, read the Devi Mahatmya and visit Devi shrines. Gujarat dances garba and dandiya, the South sets up golu doll displays, and Ashtami and Navami bring Kanya Pujan, Ayudha Puja and Saraswati Puja.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/navratri/ashwin-shardiya-navratri-dates.html?year=2027"
+  },
+  {
+   "id": "bathukamma",
+   "name": "Bathukamma (Saddula Bathukamma)",
+   "deity": "durga",
+   "regions": [
+    "telangana"
+   ],
+   "tithi": "Mahalaya Amavasya to Ashwin Shukla Ashtami (Saddula Bathukamma on Durgashtami)",
+   "dates": {
+    "2027": "2027-10-07",
+    "2028": "2028-09-26"
+   },
+   "story": "Telangana's flower festival honouring Goddess Gauri as Bathukamma, 'Mother, come alive'. One tradition tells of a girl born after great hardship who was named Bathukamma so she would live long. The festival celebrates women, life and the monsoon's flowers over nine days, ending on Durgashtami.",
+   "rituals": "Women stack seasonal flowers such as tangedu and gunugu in conical tiers, then circle them each evening singing and clapping. The festival begins on Mahalaya Amavasya and ends with Saddula Bathukamma, when the stacks are set afloat on lakes and maleeda is shared.",
+   "verified": false,
+   "source": "https://www.drikpanchang.com/telugu/calendar/telugu-calendar.html?year=2027&geoname-id=1269843"
+  },
+  {
+   "id": "durga-puja",
+   "name": "Durga Puja",
+   "deity": "durga",
+   "regions": [
+    "west-bengal",
+    "assam",
+    "tripura",
+    "odisha",
+    "bihar",
+    "jharkhand",
+    "meghalaya",
+    "manipur",
+    "arunachal-pradesh",
+    "mizoram",
+    "nagaland",
+    "andaman-nicobar",
+    "delhi"
+   ],
+   "tithi": "Ashwin Shukla Shashthi to Dashami (Kolkata)",
+   "dates": {
+    "2027": "2027-10-05",
+    "2028": "2028-09-24"
+   },
+   "endDates": {
+    "2027": "2027-10-10",
+    "2028": "2028-09-28"
+   },
+   "story": "Bengal's greatest festival celebrates Durga's victory over Mahishasura and her homecoming with her children Lakshmi, Saraswati, Ganesha and Kartik. Rama's out-of-season autumn worship of the goddess before his battle with Ravana (Akal Bodhon) is said to explain why it is held in autumn.",
+   "rituals": "From Shashthi to Dashami, artistic pandals hold the Bodhon, Navapatrika bath, Ashtami anjali and Sandhi Puja where Ashtami meets Navami, with dhunuchi dances and bhog. On Vijaya Dashami married women play Sindoor Khela before the immersion.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/navratri/durga-puja/durga-puja-calendar.html?geoname-id=1275004&year=2027"
+  },
+  {
+   "id": "dussehra",
+   "name": "Dussehra (Vijayadashami)",
+   "deity": "rama",
+   "regions": [
+    "all"
+   ],
+   "tithi": "Ashwin Shukla Dashami",
+   "dates": {
+    "2027": "2027-10-09",
+    "2028": "2028-09-27"
+   },
+   "story": "Vijayadashami celebrates the victory of good over evil: Rama's defeat of Ravana in Lanka and Durga's triumph over Mahishasura. The Pandavas are also said to have retrieved their weapons from a shami tree on this day at the end of their exile.",
+   "rituals": "Ramlila plays end with the burning of Ravana, Kumbhakarna and Meghnad effigies. People worship tools and weapons, exchange shami or apta leaves as 'gold', begin learning (Vidyarambham) and immerse Durga images. Kullu and Mysuru hold famous celebrations.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/month/festivals-october.html?year=2027"
+  },
+  {
+   "id": "mysuru-dasara",
+   "name": "Mysuru Dasara",
+   "deity": "durga",
+   "regions": [
+    "karnataka"
+   ],
+   "tithi": "Ashwin Shukla Dashami (Mysuru)",
+   "dates": {
+    "2027": "2027-10-10",
+    "2028": "2028-09-28"
+   },
+   "story": "Mysuru celebrates Goddess Chamundeshwari's slaying of Mahishasura, the demon whose name, tradition holds, gave the city its name. The Wodeyar kings revived the royal Dasara of the Vijayanagara empire in 1610, and it is now Karnataka's state festival (Nada Habba).",
+   "rituals": "Through Navratri the illuminated palace hosts the royal durbar and cultural programmes. On Vijayadashami the Jamboo Savari carries Chamundeshwari's image in a golden howdah on a decorated elephant to Bannimantap, followed by a torchlight parade.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/dasara/mysore/mysore-dasara-date-time.html?year=2027"
+  },
+  {
+   "id": "sharad-purnima",
+   "name": "Sharad Purnima (Kojagari Lakshmi Puja)",
+   "deity": "lakshmi",
+   "regions": [
+    "all"
+   ],
+   "tithi": "Ashwin Purnima",
+   "dates": {
+    "2027": "2027-10-14",
+    "2028": "2028-10-02"
+   },
+   "story": "The brightest full moon of the year, said to shower nectar through its rays. Tradition holds that Lakshmi roams the earth asking 'Ko jagarti?', who is awake, and blesses those keeping vigil. In Braj the night recalls Krishna's Maha Raas with the gopis.",
+   "rituals": "Kheer is left out in the moonlight overnight and eaten as prasad. Bengal, Odisha and Assam worship Lakshmi at home (Kojagari Lakshmi Puja; Kumar Purnima in Odisha) with alpana designs and night vigils, and many fast and pray to the Moon.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/month/festivals-october.html?year=2027"
+  },
+  {
+   "id": "karva-chauth",
+   "name": "Karva Chauth",
+   "deity": "shiva",
+   "regions": [
+    "delhi",
+    "punjab",
+    "haryana",
+    "rajasthan",
+    "uttar-pradesh",
+    "madhya-pradesh",
+    "himachal-pradesh",
+    "chandigarh",
+    "jammu-kashmir",
+    "uttarakhand"
+   ],
+   "tithi": "Kartika Krishna Chaturthi (Purnimanta)",
+   "dates": {
+    "2027": "2027-10-18",
+    "2028": "2028-10-07"
+   },
+   "story": "A fast kept by married women for their husbands' long life. A popular tale tells of Queen Veeravati, whose brothers tricked her into breaking her fast early; her husband fell gravely ill, and her renewed devotion, blessed by Parvati, restored him. The karva, an earthen pot, holds the water offering.",
+   "rituals": "Women eat sargi before dawn and fast without food or water. In the evening they dress in bridal finery, gather to hear the katha while passing puja thalis, then view the moon through a sieve, offer water and break the fast from their husbands' hands.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/month/festivals-october.html?year=2027"
+  },
+  {
+   "id": "dhanteras",
+   "name": "Dhanteras",
+   "deity": "lakshmi",
+   "regions": [
+    "all"
+   ],
+   "tithi": "Kartika Krishna Trayodashi (Purnimanta) / Ashwin Krishna Trayodashi (Amanta)",
+   "dates": {
+    "2027": "2027-10-27",
+    "2028": "2028-10-15"
+   },
+   "story": "Opens the Diwali festival. Tradition says Dhanvantari, physician of the gods, rose from the churning of the ocean carrying the pot of nectar on this day. The tale of King Hima's son, saved from death by his wife's night-long vigil with lamps and jewels, explains the lamp lit for Yama tonight.",
+   "rituals": "People buy gold, silver or new utensils as a sign of prosperity, worship Lakshmi and Kubera in the evening and light a south-facing lamp for Yama outside the home. Ayurvedic practitioners honour Dhanvantari, and homes are cleaned and decorated.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/month/festivals-october.html?year=2027"
+  },
+  {
+   "id": "naraka-chaturdashi",
+   "name": "Naraka Chaturdashi (Tamil Deepavali, Choti Diwali)",
+   "deity": "krishna",
+   "regions": [
+    "all"
+   ],
+   "tithi": "Kartika Krishna Chaturdashi (Purnimanta) / Ashwin Krishna Chaturdashi (Amanta)",
+   "dates": {
+    "2027": "2027-10-28",
+    "2028": "2028-10-17"
+   },
+   "story": "Celebrates Krishna's victory over Narakasura, a tyrant who had imprisoned thousands of women; according to tradition, Satyabhama fought at Krishna's side. Narakasura asked that his passing be marked with lights. In Tamil Nadu and much of the South this dawn is Deepavali itself.",
+   "rituals": "Families rise before dawn for an oil bath, wear new clothes, burst crackers and share sweets. Goa burns Narakasura effigies at daybreak; in the North it is Choti Diwali, with lamps lit for Yama and prayers to Hanuman.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/month/festivals-october.html?year=2027"
+  },
+  {
+   "id": "kali-puja",
+   "name": "Kali Puja",
+   "deity": "durga",
+   "regions": [
+    "west-bengal",
+    "assam",
+    "tripura",
+    "jharkhand"
+   ],
+   "tithi": "Kartika Amavasya, midnight (Ashwin Amavasya in the Bengali reckoning)",
+   "dates": {
+    "2027": "2027-10-28",
+    "2028": "2028-10-17"
+   },
+   "story": "On the new moon of Diwali, Bengal, Assam and Tripura worship Kali, the fierce Mother who destroys evil and ego. In the Devi Mahatmya she springs from Durga's brow to slay demons and drinks the blood of Raktabija to stop him multiplying. Dakshineswar was Ramakrishna's centre of Kali worship.",
+   "rituals": "Worship takes place around midnight with red hibiscus, lamps and sweets, and Tantric rites in some households. Homes and streets glow with lamps and candles, and pandals in Kolkata and Barasat display striking images. Bhai Phonta follows two days later.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/bengali/calendar/bengali-calendar.html?year=2027&geoname-id=1275004"
+  },
+  {
+   "id": "diwali",
+   "name": "Diwali (Lakshmi Puja)",
+   "deity": "lakshmi",
+   "regions": [
+    "all"
+   ],
+   "tithi": "Kartika Amavasya (Purnimanta) / Ashwin Amavasya (Amanta)",
+   "dates": {
+    "2027": "2027-10-29",
+    "2028": "2028-10-17"
+   },
+   "story": "The festival of lights. North India celebrates Rama's return to Ayodhya after defeating Ravana, when the citizens lit lamps to welcome him. It is also the night of Lakshmi, who is said to have emerged from the churning of the ocean; Jains mark Mahavira's nirvana.",
+   "rituals": "Homes are cleaned, lit with diyas and decorated with rangoli; families perform Lakshmi-Ganesha puja at the evening muhurat, share sweets and gifts and light fireworks. Traders open new account books (Chopda Puja), and Ayodhya's Deepotsav lights the Saryu ghats.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/month/festivals-october.html?year=2027"
+  },
+  {
+   "id": "govardhan-puja",
+   "name": "Govardhan Puja (Annakut)",
+   "deity": "krishna",
+   "regions": [
+    "all"
+   ],
+   "tithi": "Kartika Shukla Pratipada",
+   "dates": {
+    "2027": "2027-10-30",
+    "2028": "2028-10-18"
+   },
+   "story": "Commemorates Krishna lifting Govardhan Hill on his little finger for seven days to shelter the people and cattle of Braj from Indra's storms, after he urged them to honour the hill that fed them rather than Indra. It teaches humility and gratitude to nature.",
+   "rituals": "Devotees shape a Govardhan of cow dung or food, circle it and offer Annakut, a 'mountain' of many vegetarian dishes, in temples. Gujarat celebrates its New Year, and Maharashtra and Karnataka keep Bali Pratipada in honour of King Mahabali.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/month/festivals-october.html?year=2027"
+  },
+  {
+   "id": "bhai-dooj",
+   "name": "Bhai Dooj",
+   "deity": "all",
+   "regions": [
+    "all"
+   ],
+   "tithi": "Kartika Shukla Dwitiya",
+   "dates": {
+    "2027": "2027-10-31",
+    "2028": "2028-10-19"
+   },
+   "story": "Also called Yama Dwitiya. According to tradition, Yama, lord of death, visited his sister Yamuna on this day; she welcomed him with tilak and a meal, and he blessed every brother honoured by his sister that day with long life. Another account recalls Subhadra welcoming Krishna after his victory over Narakasura.",
+   "rituals": "Sisters apply tilak, perform aarti and pray for their brothers' long life, then serve a festive meal; brothers give gifts. It is Bhai Phonta in Bengal and Bhau Beej in Maharashtra, and Chitragupta Puja is held the same day.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/month/festivals-october.html?year=2027"
+  },
+  {
+   "id": "chhath-puja",
+   "name": "Chhath Puja",
+   "deity": "all",
+   "regions": [
+    "bihar",
+    "jharkhand",
+    "uttar-pradesh",
+    "delhi"
+   ],
+   "tithi": "Kartika Shukla Shashthi (evening arghya), ending at sunrise on Saptami",
+   "dates": {
+    "2026": "2026-11-15",
+    "2027": "2027-11-04",
+    "2028": "2028-10-23"
+   },
+   "endDates": {
+    "2026": "2026-11-16",
+    "2027": "2027-11-05",
+    "2028": "2028-10-24"
+   },
+   "story": "An ancient thanksgiving to Surya, the Sun, and Chhathi Maiya, revered as a protector of children. Tradition links it to Sita's worship after returning to Ayodhya, to Karna's devotion to the Sun and to Draupadi. It asks great purity and discipline of the vratis who keep it.",
+   "rituals": "Four days: Nahay Khay (ritual bath and simple meal), Kharna (fast broken with kheer), the evening arghya to the setting sun standing in water, and the dawn arghya to the rising sun, ending a 36-hour waterless fast. Offerings include thekua and fruit.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/chhath-puja/chhath-puja-date-time.html?year=2027"
+  },
+  {
+   "id": "skanda-sashti",
+   "name": "Skanda Sashti (Soora Samharam)",
+   "deity": "shiva",
+   "regions": [
+    "tamil-nadu",
+    "puducherry"
+   ],
+   "tithi": "Kartika (Aippasi) Shukla Shashthi",
+   "dates": {
+    "2026": "2026-11-15",
+    "2027": "2027-11-04",
+    "2028": "2028-10-23"
+   },
+   "story": "A six-day festival to Murugan (Skanda), son of Shiva and Parvati, celebrating his victory over the demon Surapadman. According to tradition, the defeated demon became a peacock and a rooster, Murugan's mount and banner. The final day re-enacts the battle as Soora Samharam.",
+   "rituals": "Devotees fast for six days, recite the Kanda Sashti Kavacham and crowd Murugan temples. Tiruchendur on the seashore stages a grand Soora Samharam at dusk, and the next day celebrates Murugan's wedding to Deivanai (Thirukalyanam).",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/tamil/tamil-calendar.html?year=2027&geoname-id=1264527"
+  },
+  {
+   "id": "jagaddhatri-puja",
+   "name": "Jagaddhatri Puja",
+   "deity": "durga",
+   "regions": [
+    "west-bengal"
+   ],
+   "tithi": "Kartika Shukla Navami",
+   "dates": {
+    "2026": "2026-11-19",
+    "2027": "2027-11-07",
+    "2028": "2028-10-26"
+   },
+   "story": "Worship of Jagaddhatri, 'holder of the world', a form of Durga seated on a lion above an elephant demon. A story drawn from the Kena Upanishad tells how she humbled the gods' pride by showing that all power was hers. The festival grew under Raja Krishnachandra of Krishnanagar in the 18th century.",
+   "rituals": "Chandannagar and Krishnanagar celebrate grandly with towering images, light displays and processions. The goddess is worshipped on Navami, in some places over four days from Saptami, with Durga Puja-style rites and immersion.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/bengali/calendar/bengali-calendar.html?year=2027&geoname-id=1275004"
+  },
+  {
+   "id": "dev-uthani-ekadashi",
+   "name": "Dev Uthani Ekadashi and Tulsi Vivah",
+   "deity": "vishnu",
+   "regions": [
+    "all"
+   ],
+   "tithi": "Kartika Shukla Ekadashi (Prabodhini)",
+   "dates": {
+    "2026": "2026-11-20",
+    "2027": "2027-11-10",
+    "2028": "2028-10-28"
+   },
+   "story": "Prabodhini Ekadashi, when Vishnu is believed to wake from his four-month cosmic sleep, ending Chaturmas and reopening the wedding season. It is followed by Tulsi Vivah, the symbolic marriage of the sacred tulsi plant (Vrinda) to Vishnu as Shaligram or Krishna.",
+   "rituals": "Devotees fast and wake the Lord with conch, bells and songs under sugarcane canopies. Tulsi Vivah is performed like a wedding with mandap, saree and garlands, on Ekadashi or the next day (21 Nov 2026; 11 Nov 2027).",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/month/festivals-november.html?year=2027"
+  },
+  {
+   "id": "kartik-purnima",
+   "name": "Kartik Purnima",
+   "deity": "all",
+   "regions": [
+    "all"
+   ],
+   "tithi": "Kartika Purnima",
+   "dates": {
+    "2026": "2026-11-24",
+    "2027": "2027-11-14",
+    "2028": "2028-11-02"
+   },
+   "story": "The holiest full moon of Kartika. According to tradition, Shiva destroyed the three demon cities of Tripurasura on this day (hence Tripuri Purnima), and Vishnu took his Matsya (fish) avatar. It closes the sacred month of lamps; for Sikhs it is also Guru Nanak's birth anniversary.",
+   "rituals": "Pilgrims bathe at dawn in rivers and at Pushkar Lake, float lamps and give charity. Odisha's Boita Bandana sets small boats sailing in memory of ancient traders, Manipur stages the Maha Raas Leela, and the Pushkar fair peaks.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/month/festivals-november.html?year=2027"
+  },
+  {
+   "id": "dev-deepawali",
+   "name": "Dev Deepawali",
+   "deity": "shiva",
+   "regions": [
+    "uttar-pradesh"
+   ],
+   "tithi": "Kartika Purnima (evening, pradosh kaal)",
+   "dates": {
+    "2026": "2026-11-24",
+    "2027": "2027-11-13",
+    "2028": "2028-11-01"
+   },
+   "story": "The 'Diwali of the gods' is Varanasi's celebration of Kartik Purnima, when the gods are said to descend to bathe in the Ganga and celebrate Shiva's victory over Tripurasura. Its date follows the evening full moon, so it can fall a day before Kartik Purnima's main bath, as in 2027.",
+   "rituals": "Lakhs of clay lamps line Kashi's ghats at dusk, followed by a grand Ganga aarti, boat processions and fireworks. Devotees bathe in the Ganga, float lamps and visit Kashi Vishwanath.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/month/festivals-november.html?year=2027"
+  },
+  {
+   "id": "karthigai-deepam",
+   "name": "Karthigai Deepam",
+   "deity": "shiva",
+   "regions": [
+    "tamil-nadu",
+    "puducherry",
+    "kerala"
+   ],
+   "tithi": "Krittika nakshatra in the Tamil month of Karthigai",
+   "dates": {
+    "2026": "2026-11-24",
+    "2027": "2027-12-11",
+    "2028": "2028-12-01"
+   },
+   "story": "Celebrated under the Krittika star in Karthigai, it recalls Shiva appearing as an endless column of fire at Arunachala to humble Brahma and Vishnu, who searched in vain for its top and base. Lamps are also lit for Murugan, raised by the six Krittika maidens.",
+   "rituals": "At dusk the Maha Deepam, a huge cauldron of ghee, is lit on Arunachala hill at Tiruvannamalai and seen for miles; homes across Tamil Nadu glow with rows of clay agal lamps. Devotees walk around the hill (girivalam) and make sweets like appam and pori.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/karthigai-deepam/karthigai-deepam-date-time.html?year=2027&geoname-id=1264527"
+  },
+  {
+   "id": "gita-jayanti",
+   "name": "Gita Jayanti",
+   "deity": "krishna",
+   "regions": [
+    "all"
+   ],
+   "tithi": "Margashirsha Shukla Ekadashi (Mokshada Ekadashi)",
+   "dates": {
+    "2026": "2026-12-20",
+    "2027": "2027-12-09",
+    "2028": "2028-11-27"
+   },
+   "story": "Marks the day, according to tradition, when Krishna spoke the Bhagavad Gita to Arjuna on the battlefield of Kurukshetra, teaching duty, devotion and selfless action. It coincides with Mokshada Ekadashi, an Ekadashi said to grant liberation.",
+   "rituals": "Devotees recite all eighteen chapters of the Gita, fast for Mokshada Ekadashi and attend discourses. Kurukshetra hosts the International Gita Mahotsav at Brahma Sarovar, and many temples hold Gita yajnas and readings.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/month/festivals-december.html?year=2027"
+  },
+  {
+   "id": "vaikuntha-ekadashi",
+   "name": "Vaikuntha Ekadashi",
+   "deity": "vishnu",
+   "regions": [
+    "tamil-nadu",
+    "andhra-pradesh",
+    "telangana",
+    "karnataka",
+    "kerala"
+   ],
+   "tithi": "Shukla Ekadashi in the solar month of Margazhi (Dhanu)",
+   "dates": {
+    "2026": "2026-12-20",
+    "2028": "2028-01-08",
+    "2028-2": "2028-12-27"
+   },
+   "story": "The Ekadashi of Margazhi, when the gates of Vaikuntha, Vishnu's abode, are believed to open. In one Vaishnava account, the demons Madhu and Kaitabha were granted entry to Vaikuntha by Vishnu's grace on this day, and devotees passing through the temple's 'gate of heaven' seek the same blessing.",
+   "rituals": "Devotees fast and keep night vigil, then pass through the Vaikuntha Dwaram (Paramapada Vasal) opened at dawn at Srirangam, Tirumala and other Vishnu temples. The Divya Prabandham and Vishnu Sahasranama are recited through the day.",
+   "verified": true,
+   "source": "https://www.drikpanchang.com/festivals/month/festivals-december.html?year=2026"
+  }
+ ],
+ "countries": [
+  {
+   "id": "IN",
+   "name": "India",
+   "dial": "+91"
+  },
+  {
+   "id": "NP",
+   "name": "Nepal",
+   "dial": "+977"
+  },
+  {
+   "id": "US",
+   "name": "United States",
+   "dial": "+1"
+  },
+  {
+   "id": "GB",
+   "name": "United Kingdom",
+   "dial": "+44"
+  },
+  {
+   "id": "CA",
+   "name": "Canada",
+   "dial": "+1"
+  },
+  {
+   "id": "AU",
+   "name": "Australia",
+   "dial": "+61"
+  },
+  {
+   "id": "NZ",
+   "name": "New Zealand",
+   "dial": "+64"
+  },
+  {
+   "id": "AE",
+   "name": "United Arab Emirates",
+   "dial": "+971"
+  },
+  {
+   "id": "SA",
+   "name": "Saudi Arabia",
+   "dial": "+966"
+  },
+  {
+   "id": "QA",
+   "name": "Qatar",
+   "dial": "+974"
+  },
+  {
+   "id": "KW",
+   "name": "Kuwait",
+   "dial": "+965"
+  },
+  {
+   "id": "OM",
+   "name": "Oman",
+   "dial": "+968"
+  },
+  {
+   "id": "BH",
+   "name": "Bahrain",
+   "dial": "+973"
+  },
+  {
+   "id": "SG",
+   "name": "Singapore",
+   "dial": "+65"
+  },
+  {
+   "id": "MY",
+   "name": "Malaysia",
+   "dial": "+60"
+  },
+  {
+   "id": "ID",
+   "name": "Indonesia",
+   "dial": "+62"
+  },
+  {
+   "id": "LK",
+   "name": "Sri Lanka",
+   "dial": "+94"
+  },
+  {
+   "id": "BD",
+   "name": "Bangladesh",
+   "dial": "+880"
+  },
+  {
+   "id": "MU",
+   "name": "Mauritius",
+   "dial": "+230"
+  },
+  {
+   "id": "FJ",
+   "name": "Fiji",
+   "dial": "+679"
+  },
+  {
+   "id": "TT",
+   "name": "Trinidad and Tobago",
+   "dial": "+1"
+  },
+  {
+   "id": "GY",
+   "name": "Guyana",
+   "dial": "+592"
+  },
+  {
+   "id": "SR",
+   "name": "Suriname",
+   "dial": "+597"
+  },
+  {
+   "id": "ZA",
+   "name": "South Africa",
+   "dial": "+27"
+  },
+  {
+   "id": "KE",
+   "name": "Kenya",
+   "dial": "+254"
+  },
+  {
+   "id": "DE",
+   "name": "Germany",
+   "dial": "+49"
+  },
+  {
+   "id": "NL",
+   "name": "Netherlands",
+   "dial": "+31"
+  },
+  {
+   "id": "IE",
+   "name": "Ireland",
+   "dial": "+353"
+  },
+  {
+   "id": "IT",
+   "name": "Italy",
+   "dial": "+39"
+  },
+  {
+   "id": "FR",
+   "name": "France",
+   "dial": "+33"
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-01",
+   "name": "Kalabhairav Jayanti",
+   "tithi": "Margashirsha, Krishna Ashtami"
+  },
+  {
+   "date": "2026-12-04",
+   "name": "Utpanna Ekadashi",
+   "tithi": "Margashirsha, Krishna Ekadashi"
+  },
+  {
+   "date": "2026-12-05",
+   "name": "Krishna Yogeshwara Dwadashi",
+   "tithi": "Margashirsha, Krishna Dwadashi"
+  },
+  {
+   "date": "2026-12-07",
+   "name": "Bala Jayanti",
+   "tithi": "Margashirsha, Krishna Chaturdashi"
+  },
+  {
+   "date": "2026-12-07",
+   "name": "Masik Shivaratri",
+   "tithi": "Margashirsha, Krishna Chaturdashi"
+  },
+  {
+   "date": "2026-12-08",
+   "name": "Margashirsha Amavasya",
+   "tithi": "Pausha, Krishna Amavasya"
+  },
+  {
+   "date": "2026-12-13",
+   "name": "Krichchhra Chaturthi",
+   "tithi": "Margashirsha, Shukla Chaturthi"
+  },
+  {
+   "date": "2026-12-14",
+   "name": "Vivah Panchami",
+   "tithi": "Margashirsha, Shukla Panchami"
+  },
+  {
+   "date": "2026-12-14",
+   "name": "Naga Panchami (Telugu)",
+   "tithi": "Margashirsha, Shukla Panchami"
+  },
+  {
+   "date": "2026-12-15",
+   "name": "Subrahmanya Sashti",
+   "tithi": "Margashirsha, Shukla Shashthi"
+  },
+  {
+   "date": "2026-12-15",
+   "name": "Champa Shashthi",
+   "tithi": "Margashirsha, Shukla Shashthi"
+  },
+  {
+   "date": "2026-12-15",
+   "name": "Skanda Sashti",
+   "tithi": "Margashirsha, Shukla Shashthi"
+  },
+  {
+   "date": "2026-12-16",
+   "name": "Dhanu Sankranti",
+   "tithi": "Vrishchika to Dhanu transit of Sun"
+  },
+  {
+   "date": "2026-12-17",
+   "name": "Masik Durgashtami",
+   "tithi": "Margashirsha, Shukla Ashtami"
+  },
+  {
+   "date": "2026-12-20",
+   "name": "Mokshada Ekadashi",
+   "tithi": "Margashirsha, Shukla Ekadashi"
+  },
+  {
+   "date": "2026-12-21",
+   "name": "Matsya Dwadashi",
+   "tithi": "Margashirsha, Shukla Dwadashi"
+  },
+  {
+   "date": "2026-12-21",
+   "name": "Soma Pradosh Vrat",
+   "tithi": "Margashirsha, Shukla Trayodashi"
+  },
+  {
+   "date": "2026-12-22",
+   "name": "Hanuman Jayanti (Kannada)",
+   "tithi": "Margashirsha, Shukla Trayodashi"
+  },
+  {
+   "date": "2026-12-23",
+   "name": "Dattatreya Jayanti",
+   "tithi": "Margashirsha, Shukla Purnima"
+  },
+  {
+   "date": "2026-12-23",
+   "name": "Annapurna Jayanti",
+   "tithi": "Margashirsha, Shukla Purnima"
+  },
+  {
+   "date": "2026-12-23",
+   "name": "Bhairavi Jayanti",
+   "tithi": "Margashirsha, Shukla Purnima"
+  },
+  {
+   "date": "2026-12-23",
+   "name": "Margashirsha Purnima",
+   "tithi": "Margashirsha, Shukla Purnima"
+  },
+  {
+   "date": "2026-12-24",
+   "name": "Pausha Begins (North)",
+   "tithi": "Pausha, Krishna Pratipada"
+  },
+  {
+   "date": "2026-12-24",
+   "name": "Arudra Darshan",
+   "tithi": "based on Tamil calendar"
+  },
+  {
+   "date": "2026-12-26",
+   "name": "Akhuratha Sankashti",
+   "tithi": "Pausha, Krishna Chaturthi"
+  },
+  {
+   "date": "2026-12-27",
+   "name": "Mandala Pooja",
+   "tithi": "based on Malayalam calendar"
+  },
+  {
+   "date": "2026-12-30",
+   "name": "Kalashtami",
+   "tithi": "Pausha, Krishna Ashtami"
+  },
+  {
+   "date": "2027-01-03",
+   "name": "Saphala Ekadashi",
+   "tithi": "Pausha, Krishna Ekadashi"
+  },
+  {
+   "date": "2027-01-04",
+   "name": "Krishna Matsya Dwadashi",
+   "tithi": "Pausha, Krishna Dwadashi"
+  },
+  {
+   "date": "2027-01-05",
+   "name": "Bhauma Pradosh Vrat",
+   "tithi": "Pausha, Krishna Trayodashi"
+  },
+  {
+   "date": "2027-01-05",
+   "name": "Masik Shivaratri",
+   "tithi": "Pausha, Krishna Chaturdashi"
+  },
+  {
+   "date": "2027-01-07",
+   "name": "Hanuman Jayanti (Tamil)",
+   "tithi": "Pausha, Krishna Amavasya"
+  },
+  {
+   "date": "2027-01-07",
+   "name": "Pausha Amavasya",
+   "tithi": "Magha, Krishna Amavasya"
+  },
+  {
+   "date": "2027-01-11",
+   "name": "Vighneshvara Chaturthi",
+   "tithi": "Pausha, Shukla Chaturthi"
+  },
+  {
+   "date": "2027-01-13",
+   "name": "Skanda Sashti",
+   "tithi": "Pausha, Shukla Shashthi"
+  },
+  {
+   "date": "2027-01-14",
+   "name": "Bhogi Pandigai",
+   "tithi": "based on Solar calendar"
+  },
+  {
+   "date": "2027-01-16",
+   "name": "Banada Ashtami",
+   "tithi": "Pausha, Shukla Ashtami"
+  },
+  {
+   "date": "2027-01-16",
+   "name": "Mattu Pongal",
+   "tithi": "based on Solar calendar"
+  },
+  {
+   "date": "2027-01-16",
+   "name": "Masik Durgashtami",
+   "tithi": "Pausha, Shukla Ashtami"
+  },
+  {
+   "date": "2027-01-18",
+   "name": "Pausha Putrada Ekadashi",
+   "tithi": "Pausha, Shukla Ekadashi"
+  },
+  {
+   "date": "2027-01-18",
+   "name": "Dharma Savarni Manvadi",
+   "tithi": "Pausha, Shukla Ekadashi"
+  },
+  {
+   "date": "2027-01-19",
+   "name": "Tailang Swami Jayanti",
+   "tithi": "Pausha, Shukla Ekadashi"
+  },
+  {
+   "date": "2027-01-19",
+   "name": "Vaishnava Pausha Putrada Ekadashi",
+   "tithi": "Pausha, Shukla Ekadashi"
+  },
+  {
+   "date": "2027-01-19",
+   "name": "Kurma Dwadashi",
+   "tithi": "Pausha, Shukla Dwadashi"
+  },
+  {
+   "date": "2027-01-20",
+   "name": "Budha Pradosh Vrat",
+   "tithi": "Pausha, Shukla Trayodashi"
+  },
+  {
+   "date": "2027-01-22",
+   "name": "Shakambhari Purnima",
+   "tithi": "Pausha, Shukla Purnima"
+  },
+  {
+   "date": "2027-01-22",
+   "name": "Pausha Purnima",
+   "tithi": "Pausha, Shukla Purnima"
+  },
+  {
+   "date": "2027-01-23",
+   "name": "Magha Begins (North)",
+   "tithi": "Magha, Krishna Pratipada"
+  },
+  {
+   "date": "2027-01-25",
+   "name": "Sakat Chauth",
+   "tithi": "Magha, Krishna Chaturthi"
+  },
+  {
+   "date": "2027-01-25",
+   "name": "Lambodara Sankashti",
+   "tithi": "Magha, Krishna Chaturthi"
+  },
+  {
+   "date": "2027-01-28",
+   "name": "Vivekananda Jayanti (Samvat)",
+   "tithi": "Magha, Krishna Saptami"
+  },
+  {
+   "date": "2027-01-29",
+   "name": "Kalashtami",
+   "tithi": "Magha, Krishna Ashtami"
+  },
+  {
+   "date": "2027-02-02",
+   "name": "Shattila Ekadashi",
+   "tithi": "Magha, Krishna Ekadashi"
+  },
+  {
+   "date": "2027-02-02",
+   "name": "Krishna Kurma Dwadashi",
+   "tithi": "Magha, Krishna Dwadashi"
+  },
+  {
+   "date": "2027-02-03",
+   "name": "Budha Pradosh Vrat",
+   "tithi": "Magha, Krishna Trayodashi"
+  },
+  {
+   "date": "2027-02-04",
+   "name": "Masik Shivaratri",
+   "tithi": "Magha, Krishna Chaturdashi"
+  },
+  {
+   "date": "2027-02-06",
+   "name": "Mauni Amavas",
+   "tithi": "Magha, Krishna Amavasya"
+  },
+  {
+   "date": "2027-02-06",
+   "name": "Thai Amavasai",
+   "tithi": "based on Tamil calendar"
+  },
+  {
+   "date": "2027-02-06",
+   "name": "Surya Grahan (Valayakara)",
+   "tithi": "occurs during Amavasya"
+  },
+  {
+   "date": "2027-02-06",
+   "name": "Magha Amavasya",
+   "tithi": "Phalguna, Krishna Amavasya"
+  },
+  {
+   "date": "2027-02-07",
+   "name": "Magha Navratri",
+   "tithi": "Magha, Shukla Pratipada"
+  },
+  {
+   "date": "2027-02-10",
+   "name": "Ganesha Jayanti",
+   "tithi": "Magha, Shukla Chaturthi"
+  },
+  {
+   "date": "2027-02-10",
+   "name": "Gauriganesha Chaturthi",
+   "tithi": "Magha, Shukla Chaturthi"
+  },
+  {
+   "date": "2027-02-12",
+   "name": "Skanda Sashti",
+   "tithi": "Magha, Shukla Shashthi"
+  },
+  {
+   "date": "2027-02-13",
+   "name": "Ratha Saptami",
+   "tithi": "Magha, Shukla Saptami"
+  },
+  {
+   "date": "2027-02-13",
+   "name": "Narmada Jayanti",
+   "tithi": "Magha, Shukla Saptami"
+  },
+  {
+   "date": "2027-02-13",
+   "name": "Kumbha Sankranti",
+   "tithi": "Makara to Kumbha transit of Sun"
+  },
+  {
+   "date": "2027-02-13",
+   "name": "Brahma Savarni Manvadi",
+   "tithi": "Magha, Shukla Saptami"
+  },
+  {
+   "date": "2027-02-14",
+   "name": "Bhishma Ashtami",
+   "tithi": "Magha, Shukla Ashtami"
+  },
+  {
+   "date": "2027-02-14",
+   "name": "Masik Durgashtami",
+   "tithi": "Magha, Shukla Ashtami"
+  },
+  {
+   "date": "2027-02-17",
+   "name": "Jaya Ekadashi",
+   "tithi": "Magha, Shukla Ekadashi"
+  },
+  {
+   "date": "2027-02-18",
+   "name": "Bhishma Dwadashi",
+   "tithi": "Magha, Shukla Dwadashi"
+  },
+  {
+   "date": "2027-02-18",
+   "name": "Guru Pradosh Vrat",
+   "tithi": "Magha, Shukla Trayodashi"
+  },
+  {
+   "date": "2027-02-20",
+   "name": "Guru Ravidas Jayanti",
+   "tithi": "Magha, Shukla Purnima"
+  },
+  {
+   "date": "2027-02-20",
+   "name": "Lalita Jayanti",
+   "tithi": "Magha, Shukla Purnima"
+  },
+  {
+   "date": "2027-02-20",
+   "name": "Magha Purnima",
+   "tithi": "Magha, Shukla Purnima"
+  },
+  {
+   "date": "2027-02-21",
+   "name": "Phalguna Begins (North)",
+   "tithi": "Phalguna, Krishna Pratipada"
+  },
+  {
+   "date": "2027-02-21",
+   "name": "Chandra Grahan (Upachchaya)",
+   "tithi": "occurs during Purnima"
+  },
+  {
+   "date": "2027-02-24",
+   "name": "Dwijapriya Sankashti",
+   "tithi": "Phalguna, Krishna Chaturthi"
+  },
+  {
+   "date": "2027-02-26",
+   "name": "Yashoda Jayanti",
+   "tithi": "Phalguna, Krishna Shashthi"
+  },
+  {
+   "date": "2027-02-27",
+   "name": "Shabari Jayanti",
+   "tithi": "Phalguna, Krishna Saptami"
+  },
+  {
+   "date": "2027-02-28",
+   "name": "Janaki Jayanti",
+   "tithi": "Phalguna, Krishna Ashtami"
+  },
+  {
+   "date": "2027-02-28",
+   "name": "Kalashtami",
+   "tithi": "Phalguna, Krishna Ashtami"
+  },
+  {
+   "date": "2027-03-02",
+   "name": "Maharishi Dayanand Saraswati Jayanti",
+   "tithi": "Phalguna, Krishna Dashami"
+  },
+  {
+   "date": "2027-03-04",
+   "name": "Vijaya Ekadashi",
+   "tithi": "Phalguna, Krishna Ekadashi"
+  },
+  {
+   "date": "2027-03-05",
+   "name": "Krishna Bhishma Dwadashi",
+   "tithi": "Phalguna, Krishna Dwadashi"
+  },
+  {
+   "date": "2027-03-05",
+   "name": "Shukra Pradosh Vrat",
+   "tithi": "Phalguna, Krishna Trayodashi"
+  },
+  {
+   "date": "2027-03-07",
+   "name": "Darsha Amavasya",
+   "tithi": "Phalguna, Krishna Amavasya"
+  },
+  {
+   "date": "2027-03-07",
+   "name": "Dwapara Yuga Diwas",
+   "tithi": "Phalguna, Krishna Amavasya"
+  },
+  {
+   "date": "2027-03-08",
+   "name": "Somavati Amavasya",
+   "tithi": "Phalguna, Krishna Amavasya"
+  },
+  {
+   "date": "2027-03-08",
+   "name": "Phalguna Amavasya",
+   "tithi": "Chaitra, Krishna Amavasya"
+  },
+  {
+   "date": "2027-03-10",
+   "name": "Phulera Dooj",
+   "tithi": "Phalguna, Shukla Dwitiya"
+  },
+  {
+   "date": "2027-03-10",
+   "name": "Ramakrishna Jayanti",
+   "tithi": "Phalguna, Shukla Dwitiya"
+  },
+  {
+   "date": "2027-03-12",
+   "name": "Dhundhiraja Chaturthi",
+   "tithi": "Phalguna, Shukla Chaturthi"
+  },
+  {
+   "date": "2027-03-13",
+   "name": "Skanda Sashti",
+   "tithi": "Phalguna, Shukla Shashthi"
+  },
+  {
+   "date": "2027-03-15",
+   "name": "Meena Sankranti",
+   "tithi": "Kumbha to Meena transit of Sun"
+  },
+  {
+   "date": "2027-03-15",
+   "name": "Karadaiyan Nombu",
+   "tithi": "based on Tamil calendar"
+  },
+  {
+   "date": "2027-03-16",
+   "name": "Masik Durgashtami",
+   "tithi": "Phalguna, Shukla Ashtami"
+  },
+  {
+   "date": "2027-03-18",
+   "name": "Amalaki Ekadashi",
+   "tithi": "Phalguna, Shukla Ekadashi"
+  },
+  {
+   "date": "2027-03-19",
+   "name": "Narasimha Dwadashi",
+   "tithi": "Phalguna, Shukla Dwadashi"
+  },
+  {
+   "date": "2027-03-20",
+   "name": "Shani Trayodashi",
+   "tithi": "Phalguna, Shukla Trayodashi"
+  },
+  {
+   "date": "2027-03-20",
+   "name": "Shani Pradosh Vrat",
+   "tithi": "Phalguna, Shukla Trayodashi"
+  },
+  {
+   "date": "2027-03-21",
+   "name": "Chhoti Holi",
+   "tithi": "Phalguna, Shukla Purnima"
+  },
+  {
+   "date": "2027-03-21",
+   "name": "Holika Dahan",
+   "tithi": "Phalguna, Shukla Purnima"
+  },
+  {
+   "date": "2027-03-22",
+   "name": "Vasanta Purnima",
+   "tithi": "Phalguna, Shukla Purnima"
+  },
+  {
+   "date": "2027-03-22",
+   "name": "Chaitanya Mahaprabhu Jayanti",
+   "tithi": "Phalguna, Shukla Purnima"
+  },
+  {
+   "date": "2027-03-22",
+   "name": "Dol Purnima",
+   "tithi": "Phalguna, Shukla Purnima"
+  },
+  {
+   "date": "2027-03-22",
+   "name": "Lakshmi Jayanti",
+   "tithi": "Phalguna, Shukla Purnima"
+  },
+  {
+   "date": "2027-03-22",
+   "name": "Panguni Uthiram",
+   "tithi": "Uthiram Nakshatram in Panguni month"
+  },
+  {
+   "date": "2027-03-22",
+   "name": "Phalguna Purnima",
+   "tithi": "Phalguna, Shukla Purnima"
+  },
+  {
+   "date": "2027-03-22",
+   "name": "Savarni Manvadi",
+   "tithi": "Phalguna, Shukla Purnima"
+  },
+  {
+   "date": "2027-03-23",
+   "name": "Chaitra Begins (North)",
+   "tithi": "Chaitra, Krishna Pratipada"
+  },
+  {
+   "date": "2027-03-24",
+   "name": "Bhai Dooj",
+   "tithi": "Chaitra, Krishna Dwitiya"
+  },
+  {
+   "date": "2027-03-24",
+   "name": "Bhratri Dwitiya",
+   "tithi": "Chaitra, Krishna Dwitiya"
+  },
+  {
+   "date": "2027-03-25",
+   "name": "Bhalachandra Sankashti",
+   "tithi": "Chaitra, Krishna Chaturthi"
+  },
+  {
+   "date": "2027-03-27",
+   "name": "Ranga Panchami",
+   "tithi": "Chaitra, Krishna Panchami"
+  },
+  {
+   "date": "2027-03-28",
+   "name": "Sheetala Saptami",
+   "tithi": "Chaitra, Krishna Saptami"
+  },
+  {
+   "date": "2027-03-29",
+   "name": "Kalashtami",
+   "tithi": "Chaitra, Krishna Ashtami"
+  },
+  {
+   "date": "2027-03-30",
+   "name": "Sheetala Ashtami",
+   "tithi": "Chaitra, Krishna Ashtami"
+  },
+  {
+   "date": "2027-03-30",
+   "name": "Basoda",
+   "tithi": "Chaitra, Krishna Ashtami"
+  },
+  {
+   "date": "2027-04-02",
+   "name": "Papamochani Ekadashi",
+   "tithi": "Chaitra, Krishna Ekadashi"
+  },
+  {
+   "date": "2027-04-02",
+   "name": "Krishna Narasimha Dwadashi",
+   "tithi": "Chaitra, Krishna Dwadashi"
+  },
+  {
+   "date": "2027-04-04",
+   "name": "Ravi Pradosh Vrat",
+   "tithi": "Chaitra, Krishna Trayodashi"
+  },
+  {
+   "date": "2027-04-05",
+   "name": "Masik Shivaratri",
+   "tithi": "Chaitra, Krishna Chaturdashi"
+  },
+  {
+   "date": "2027-04-06",
+   "name": "Chaitra Amavasya",
+   "tithi": "Vaishakha, Krishna Amavasya"
+  },
+  {
+   "date": "2027-04-07",
+   "name": "Nutan Varsh Prarambha",
+   "tithi": "Chaitra, Shukla Pratipada"
+  },
+  {
+   "date": "2027-04-08",
+   "name": "Jhulelal Jayanti",
+   "tithi": "Chaitra, Shukla Pratipada/Dwitiya"
+  },
+  {
+   "date": "2027-04-09",
+   "name": "Matsya Jayanti",
+   "tithi": "Chaitra, Shukla Tritiya"
+  },
+  {
+   "date": "2027-04-09",
+   "name": "Swayambhuva Manvadi",
+   "tithi": "Chaitra, Shukla Tritiya"
+  },
+  {
+   "date": "2027-04-10",
+   "name": "Vasudeva Chaturthi",
+   "tithi": "Chaitra, Shukla Chaturthi"
+  },
+  {
+   "date": "2027-04-11",
+   "name": "Lakshmi Panchami",
+   "tithi": "Chaitra, Shukla Panchami"
+  },
+  {
+   "date": "2027-04-12",
+   "name": "Yamuna Chhath",
+   "tithi": "Chaitra, Shukla Shashthi"
+  },
+  {
+   "date": "2027-04-12",
+   "name": "Skanda Sashti",
+   "tithi": "Chaitra, Shukla Shashthi"
+  },
+  {
+   "date": "2027-04-14",
+   "name": "Tara Jayanti",
+   "tithi": "Chaitra, Shukla Navami"
+  },
+  {
+   "date": "2027-04-14",
+   "name": "Ashoka Ashtami Vrat",
+   "tithi": "Chaitra, Shukla Ashtami"
+  },
+  {
+   "date": "2027-04-14",
+   "name": "Mesha Sankranti",
+   "tithi": "Meena to Mesha transit of Sun"
+  },
+  {
+   "date": "2027-04-14",
+   "name": "Solar New Year",
+   "tithi": "first day of Hindu Solar calendar"
+  },
+  {
+   "date": "2027-04-14",
+   "name": "Masik Durgashtami",
+   "tithi": "Chaitra, Shukla Ashtami"
+  },
+  {
+   "date": "2027-04-15",
+   "name": "Swaminarayan Jayanti",
+   "tithi": "Chaitra, Shukla Navami"
+  },
+  {
+   "date": "2027-04-15",
+   "name": "Pohela Boishakha",
+   "tithi": "first day of Bengali calendar"
+  },
+  {
+   "date": "2027-04-17",
+   "name": "Thrissur Pooram",
+   "tithi": "based on Malayalam calendar"
+  },
+  {
+   "date": "2027-04-17",
+   "name": "Kamada Ekadashi",
+   "tithi": "Chaitra, Shukla Ekadashi"
+  },
+  {
+   "date": "2027-04-17",
+   "name": "Vamana Dwadashi",
+   "tithi": "Chaitra, Shukla Dwadashi"
+  },
+  {
+   "date": "2027-04-18",
+   "name": "Ravi Pradosh Vrat",
+   "tithi": "Chaitra, Shukla Trayodashi"
+  },
+  {
+   "date": "2027-04-20",
+   "name": "Chitra Pournami",
+   "tithi": "based on Solar calendar"
+  },
+  {
+   "date": "2027-04-20",
+   "name": "Chaitra Purnima",
+   "tithi": "Chaitra, Shukla Purnima"
+  },
+  {
+   "date": "2027-04-20",
+   "name": "Swarochisha Manvadi",
+   "tithi": "Chaitra, Shukla Purnima"
+  },
+  {
+   "date": "2027-04-21",
+   "name": "Vaishakha Begins (North)",
+   "tithi": "Vaishakha, Krishna Pratipada"
+  },
+  {
+   "date": "2027-04-24",
+   "name": "Vikata Sankashti",
+   "tithi": "Vaishakha, Krishna Chaturthi"
+  },
+  {
+   "date": "2027-04-28",
+   "name": "Kalashtami",
+   "tithi": "Vaishakha, Krishna Ashtami"
+  },
+  {
+   "date": "2027-05-02",
+   "name": "Vallabhacharya Jayanti",
+   "tithi": "Vaishakha, Krishna Ekadashi"
+  },
+  {
+   "date": "2027-05-02",
+   "name": "Varuthini Ekadashi",
+   "tithi": "Vaishakha, Krishna Ekadashi"
+  },
+  {
+   "date": "2027-05-03",
+   "name": "Krishna Vamana Dwadashi",
+   "tithi": "Vaishakha, Krishna Dwadashi"
+  },
+  {
+   "date": "2027-05-03",
+   "name": "Soma Pradosh Vrat",
+   "tithi": "Vaishakha, Krishna Trayodashi"
+  },
+  {
+   "date": "2027-05-04",
+   "name": "Kubjika Jayanti",
+   "tithi": "Vaishakha, Krishna Trayodashi"
+  },
+  {
+   "date": "2027-05-04",
+   "name": "Agni Nakshatram Begins",
+   "tithi": "based on Solar calendar"
+  },
+  {
+   "date": "2027-05-04",
+   "name": "Masik Shivaratri",
+   "tithi": "Vaishakha, Krishna Chaturdashi"
+  },
+  {
+   "date": "2027-05-06",
+   "name": "Vaishakha Amavasya",
+   "tithi": "Jyeshtha, Krishna Amavasya"
+  },
+  {
+   "date": "2027-05-07",
+   "name": "Parashara Rishi Jayanti",
+   "tithi": "Vaishakha, Shukla Pratipada"
+  },
+  {
+   "date": "2027-05-08",
+   "name": "Parashurama Jayanti",
+   "tithi": "Vaishakha, Shukla Tritiya"
+  },
+  {
+   "date": "2027-05-09",
+   "name": "Matangi Jayanti",
+   "tithi": "Vaishakha, Shukla Tritiya"
+  },
+  {
+   "date": "2027-05-09",
+   "name": "Sankarshana Chaturthi",
+   "tithi": "Vaishakha, Shukla Chaturthi"
+  },
+  {
+   "date": "2027-05-09",
+   "name": "Treta Yuga Diwas",
+   "tithi": "Vaishakha, Shukla Tritiya"
+  },
+  {
+   "date": "2027-05-10",
+   "name": "Shankaracharya Jayanti",
+   "tithi": "Vaishakha, Shukla Panchami"
+  },
+  {
+   "date": "2027-05-10",
+   "name": "Surdas Jayanti",
+   "tithi": "Vaishakha, Shukla Panchami"
+  },
+  {
+   "date": "2027-05-10",
+   "name": "Ramanuja Jayanti",
+   "tithi": "based on Solar calendar"
+  },
+  {
+   "date": "2027-05-11",
+   "name": "Skanda Sashti",
+   "tithi": "Vaishakha, Shukla Shashthi"
+  },
+  {
+   "date": "2027-05-12",
+   "name": "Ganga Saptami",
+   "tithi": "Vaishakha, Shukla Saptami"
+  },
+  {
+   "date": "2027-05-13",
+   "name": "Bagalamukhi Jayanti",
+   "tithi": "Vaishakha, Shukla Ashtami"
+  },
+  {
+   "date": "2027-05-13",
+   "name": "Masik Durgashtami",
+   "tithi": "Vaishakha, Shukla Ashtami"
+  },
+  {
+   "date": "2027-05-14",
+   "name": "Sita Navami",
+   "tithi": "Vaishakha, Shukla Navami"
+  },
+  {
+   "date": "2027-05-15",
+   "name": "Vrishabha Sankranti",
+   "tithi": "Mesha to Vrishabha transit of Sun"
+  },
+  {
+   "date": "2027-05-16",
+   "name": "Siddhilakshmi Jayanti",
+   "tithi": "Vaishakha, Shukla Ekadashi"
+  },
+  {
+   "date": "2027-05-16",
+   "name": "Mohini Ekadashi",
+   "tithi": "Vaishakha, Shukla Ekadashi"
+  },
+  {
+   "date": "2027-05-16",
+   "name": "Parashurama Dwadashi",
+   "tithi": "Vaishakha, Shukla Dwadashi"
+  },
+  {
+   "date": "2027-05-17",
+   "name": "Soma Pradosh Vrat",
+   "tithi": "Vaishakha, Shukla Trayodashi"
+  },
+  {
+   "date": "2027-05-18",
+   "name": "Narasimha Jayanti",
+   "tithi": "Vaishakha, Shukla Chaturdashi"
+  },
+  {
+   "date": "2027-05-18",
+   "name": "Chhinnamasta Jayanti",
+   "tithi": "Vaishakha, Shukla Chaturdashi"
+  },
+  {
+   "date": "2027-05-19",
+   "name": "Kurma Jayanti",
+   "tithi": "Vaishakha, Shukla Purnima"
+  },
+  {
+   "date": "2027-05-20",
+   "name": "Buddha Purnima",
+   "tithi": "Vaishakha, Shukla Purnima"
+  },
+  {
+   "date": "2027-05-20",
+   "name": "Chandika Jayanti",
+   "tithi": "Vaishakha, Shukla Purnima"
+  },
+  {
+   "date": "2027-05-20",
+   "name": "Vaikasi Visakam",
+   "tithi": "Vrishabha Masam, Vishakha Nakshatra"
+  },
+  {
+   "date": "2027-05-20",
+   "name": "Vaishakha Purnima",
+   "tithi": "Vaishakha, Shukla Purnima"
+  },
+  {
+   "date": "2027-05-21",
+   "name": "Narada Jayanti",
+   "tithi": "Jyeshtha, Krishna Pratipada"
+  },
+  {
+   "date": "2027-05-21",
+   "name": "Jyeshtha Begins (North)",
+   "tithi": "Jyeshtha, Krishna Pratipada"
+  },
+  {
+   "date": "2027-05-23",
+   "name": "Ekadanta Sankashti",
+   "tithi": "Jyeshtha, Krishna Chaturthi"
+  },
+  {
+   "date": "2027-05-28",
+   "name": "Kalashtami",
+   "tithi": "Jyeshtha, Krishna Ashtami"
+  },
+  {
+   "date": "2027-05-29",
+   "name": "Agni Nakshatram Ends",
+   "tithi": "based on Solar calendar"
+  },
+  {
+   "date": "2027-05-31",
+   "name": "Hanuman Jayanti (Telugu)",
+   "tithi": "Jyeshtha, Krishna Dashami"
+  },
+  {
+   "date": "2027-06-01",
+   "name": "Apara Ekadashi",
+   "tithi": "Jyeshtha, Krishna Ekadashi"
+  },
+  {
+   "date": "2027-06-01",
+   "name": "Krishna Parashurama Dwadashi",
+   "tithi": "Jyeshtha, Krishna Dwadashi"
+  },
+  {
+   "date": "2027-06-02",
+   "name": "Budha Pradosh Vrat",
+   "tithi": "Jyeshtha, Krishna Trayodashi"
+  },
+  {
+   "date": "2027-06-03",
+   "name": "Masik Shivaratri",
+   "tithi": "Jyeshtha, Krishna Chaturdashi"
+  },
+  {
+   "date": "2027-06-04",
+   "name": "Vat Savitri Vrat",
+   "tithi": "Jyeshtha, Krishna Amavasya"
+  },
+  {
+   "date": "2027-06-04",
+   "name": "Shani Jayanti",
+   "tithi": "Jyeshtha, Krishna Amavasya"
+  },
+  {
+   "date": "2027-06-04",
+   "name": "Jyeshtha Amavasya",
+   "tithi": "Ashadha, Krishna Amavasya"
+  },
+  {
+   "date": "2027-06-08",
+   "name": "Pradyumna Chaturthi",
+   "tithi": "Jyeshtha, Shukla Chaturthi"
+  },
+  {
+   "date": "2027-06-09",
+   "name": "Skanda Sashti",
+   "tithi": "Jyeshtha, Shukla Shashthi"
+  },
+  {
+   "date": "2027-06-10",
+   "name": "Jamai Shashti",
+   "tithi": "Jyeshtha, Shukla Shashthi"
+  },
+  {
+   "date": "2027-06-11",
+   "name": "Dhumavati Jayanti",
+   "tithi": "Jyeshtha, Shukla Ashtami"
+  },
+  {
+   "date": "2027-06-11",
+   "name": "Masik Durgashtami",
+   "tithi": "Jyeshtha, Shukla Ashtami"
+  },
+  {
+   "date": "2027-06-12",
+   "name": "Mahesh Navami",
+   "tithi": "Jyeshtha, Shukla Navami"
+  },
+  {
+   "date": "2027-06-14",
+   "name": "Gayatri Jayanti",
+   "tithi": "Jyeshtha, Shukla Ekadashi"
+  },
+  {
+   "date": "2027-06-14",
+   "name": "Nirjala Ekadashi",
+   "tithi": "Jyeshtha, Shukla Ekadashi"
+  },
+  {
+   "date": "2027-06-15",
+   "name": "Mithuna Sankranti",
+   "tithi": "Vrishabha to Mithuna transit of Sun"
+  },
+  {
+   "date": "2027-06-15",
+   "name": "Ramalakshmana Dwadashi",
+   "tithi": "Jyeshtha, Shukla Dwadashi"
+  },
+  {
+   "date": "2027-06-16",
+   "name": "Budha Pradosh Vrat",
+   "tithi": "Jyeshtha, Shukla Trayodashi"
+  },
+  {
+   "date": "2027-06-18",
+   "name": "Vat Purnima Vrat",
+   "tithi": "Jyeshtha, Shukla Purnima"
+  },
+  {
+   "date": "2027-06-18",
+   "name": "Kabirdas Jayanti",
+   "tithi": "Jyeshtha, Shukla Purnima"
+  },
+  {
+   "date": "2027-06-18",
+   "name": "Batuka Bhairavi Jayanti",
+   "tithi": "Jyeshtha, Shukla Purnima"
+  },
+  {
+   "date": "2027-06-18",
+   "name": "Jyeshtha Purnima",
+   "tithi": "Jyeshtha, Shukla Purnima"
+  },
+  {
+   "date": "2027-06-18",
+   "name": "Vaivaswata Manvadi",
+   "tithi": "Jyeshtha, Shukla Purnima"
+  },
+  {
+   "date": "2027-06-20",
+   "name": "Ashadha Begins (North)",
+   "tithi": "Ashadha, Krishna Pratipada"
+  },
+  {
+   "date": "2027-06-22",
+   "name": "Krishnapingala Sankashti",
+   "tithi": "Ashadha, Krishna Chaturthi"
+  },
+  {
+   "date": "2027-06-27",
+   "name": "Kalashtami",
+   "tithi": "Ashadha, Krishna Ashtami"
+  },
+  {
+   "date": "2027-06-30",
+   "name": "Yogini Ekadashi",
+   "tithi": "Ashadha, Krishna Ekadashi"
+  },
+  {
+   "date": "2027-07-01",
+   "name": "Krishna Ramalakshmana Dwadashi",
+   "tithi": "Ashadha, Krishna Dwadashi"
+  },
+  {
+   "date": "2027-07-01",
+   "name": "Guru Pradosh Vrat",
+   "tithi": "Ashadha, Krishna Trayodashi"
+  },
+  {
+   "date": "2027-07-02",
+   "name": "Masik Shivaratri",
+   "tithi": "Ashadha, Krishna Chaturdashi"
+  },
+  {
+   "date": "2027-07-03",
+   "name": "Darsha Amavasya",
+   "tithi": "Ashadha, Krishna Amavasya"
+  },
+  {
+   "date": "2027-07-04",
+   "name": "Ashadha Navratri",
+   "tithi": "Ashadha, Shukla Pratipada"
+  },
+  {
+   "date": "2027-07-04",
+   "name": "Ashadha Amavasya",
+   "tithi": "Shravana, Krishna Amavasya"
+  },
+  {
+   "date": "2027-07-07",
+   "name": "Aniruddha Chaturthi",
+   "tithi": "Ashadha, Shukla Chaturthi"
+  },
+  {
+   "date": "2027-07-08",
+   "name": "Skanda Sashti",
+   "tithi": "Ashadha, Shukla Shashthi"
+  },
+  {
+   "date": "2027-07-11",
+   "name": "Parvati Jayanti",
+   "tithi": "Ashadha, Shukla Ashtami"
+  },
+  {
+   "date": "2027-07-11",
+   "name": "Masik Durgashtami",
+   "tithi": "Ashadha, Shukla Ashtami"
+  },
+  {
+   "date": "2027-07-12",
+   "name": "Bhadali Navami",
+   "tithi": "Ashadha, Shukla Navami"
+  },
+  {
+   "date": "2027-07-13",
+   "name": "Asha Dashami Vrat",
+   "tithi": "Ashadha, Shukla Dashami"
+  },
+  {
+   "date": "2027-07-13",
+   "name": "Raivata Manvadi",
+   "tithi": "Ashadha, Shukla Dashami"
+  },
+  {
+   "date": "2027-07-14",
+   "name": "Gauri Vrat Begins",
+   "tithi": "Ashadha, Shukla Dwadashi"
+  },
+  {
+   "date": "2027-07-14",
+   "name": "Vasudeva Dwadashi",
+   "tithi": "Ashadha, Shukla Dwadashi"
+  },
+  {
+   "date": "2027-07-15",
+   "name": "Guru Pradosh Vrat",
+   "tithi": "Ashadha, Shukla Trayodashi"
+  },
+  {
+   "date": "2027-07-16",
+   "name": "Jayaparvati Vrat Begins",
+   "tithi": "Ashadha, Shukla Trayodashi"
+  },
+  {
+   "date": "2027-07-17",
+   "name": "Kokila Vrat",
+   "tithi": "Ashadha, Shukla Purnima"
+  },
+  {
+   "date": "2027-07-17",
+   "name": "Karka Sankranti",
+   "tithi": "Mithuna to Karka transit of Sun"
+  },
+  {
+   "date": "2027-07-18",
+   "name": "Gauri Vrat Ends",
+   "tithi": "Ashadha, Shukla Purnima"
+  },
+  {
+   "date": "2027-07-18",
+   "name": "Dakshinamurti Jayanti",
+   "tithi": "Ashadha, Shukla Purnima"
+  },
+  {
+   "date": "2027-07-18",
+   "name": "Ashadha Purnima",
+   "tithi": "Ashadha, Shukla Purnima"
+  },
+  {
+   "date": "2027-07-18",
+   "name": "Chakshusha Manvadi",
+   "tithi": "Ashadha, Shukla Purnima"
+  },
+  {
+   "date": "2027-07-19",
+   "name": "Shravana Begins (North)",
+   "tithi": "Shravana, Krishna Pratipada"
+  },
+  {
+   "date": "2027-07-19",
+   "name": "First Shravan Somwar Vrat",
+   "tithi": "First Monday in Shravana"
+  },
+  {
+   "date": "2027-07-20",
+   "name": "First Mangala Gauri Vrat",
+   "tithi": "First Tuesday in Shravana"
+  },
+  {
+   "date": "2027-07-21",
+   "name": "Jayaparvati Vrat Ends",
+   "tithi": "Shravana, Krishna Tritiya"
+  },
+  {
+   "date": "2027-07-22",
+   "name": "Gajanana Sankashti",
+   "tithi": "Shravana, Krishna Chaturthi"
+  },
+  {
+   "date": "2027-07-26",
+   "name": "Second Shravan Somwar Vrat",
+   "tithi": "Second Monday in Shravana"
+  },
+  {
+   "date": "2027-07-26",
+   "name": "Kalashtami",
+   "tithi": "Shravana, Krishna Ashtami"
+  },
+  {
+   "date": "2027-07-27",
+   "name": "Second Mangala Gauri Vrat",
+   "tithi": "Second Tuesday in Shravana"
+  },
+  {
+   "date": "2027-07-29",
+   "name": "Kamika Ekadashi",
+   "tithi": "Shravana, Krishna Ekadashi"
+  },
+  {
+   "date": "2027-07-30",
+   "name": "Vaishnava Kamika Ekadashi",
+   "tithi": "Shravana, Krishna Ekadashi"
+  },
+  {
+   "date": "2027-07-30",
+   "name": "Krishna Vasudeva Dwadashi",
+   "tithi": "Shravana, Krishna Dwadashi"
+  },
+  {
+   "date": "2027-07-31",
+   "name": "Shani Trayodashi",
+   "tithi": "Shravana, Krishna Trayodashi"
+  },
+  {
+   "date": "2027-07-31",
+   "name": "Sawan Shivaratri",
+   "tithi": "Shravana, Krishna Chaturdashi"
+  },
+  {
+   "date": "2027-07-31",
+   "name": "Shani Pradosh Vrat",
+   "tithi": "Shravana, Krishna Trayodashi"
+  },
+  {
+   "date": "2027-08-02",
+   "name": "Somavati Amavasya",
+   "tithi": "Shravana, Krishna Amavasya"
+  },
+  {
+   "date": "2027-08-02",
+   "name": "Hariyali Amavasya",
+   "tithi": "Shravana, Krishna Amavasya"
+  },
+  {
+   "date": "2027-08-02",
+   "name": "Third Shravan Somwar Vrat",
+   "tithi": "Third Monday in Shravana"
+  },
+  {
+   "date": "2027-08-02",
+   "name": "Aadi Amavasai",
+   "tithi": "based on Tamil calendar"
+  },
+  {
+   "date": "2027-08-02",
+   "name": "Surya Grahan (Purna)",
+   "tithi": "occurs during Amavasya"
+  },
+  {
+   "date": "2027-08-02",
+   "name": "Shravana Amavasya",
+   "tithi": "Bhadrapada, Krishna Amavasya"
+  },
+  {
+   "date": "2027-08-03",
+   "name": "Third Mangala Gauri Vrat",
+   "tithi": "Third Tuesday in Shravana"
+  },
+  {
+   "date": "2027-08-03",
+   "name": "Aadi Perukku",
+   "tithi": "18th day of Tamil Aadi Masam"
+  },
+  {
+   "date": "2027-08-05",
+   "name": "Andal Jayanthi",
+   "tithi": "based on Tamil calendar"
+  },
+  {
+   "date": "2027-08-05",
+   "name": "Durva Ganapati Chaturthi",
+   "tithi": "Shravana, Shukla Chaturthi"
+  },
+  {
+   "date": "2027-08-06",
+   "name": "Yajurveda Upakarma"
+  },
+  {
+   "date": "2027-08-07",
+   "name": "Kalki Jayanti",
+   "tithi": "Shravana, Shukla Shashthi"
+  },
+  {
+   "date": "2027-08-07",
+   "name": "Gayatri Japam"
+  },
+  {
+   "date": "2027-08-07",
+   "name": "Skanda Sashti",
+   "tithi": "Shravana, Shukla Shashthi"
+  },
+  {
+   "date": "2027-08-08",
+   "name": "Bhanu Saptami",
+   "tithi": "Shravana, Shukla Saptami"
+  },
+  {
+   "date": "2027-08-08",
+   "name": "Tulsidas Jayanti",
+   "tithi": "Shravana, Shukla Saptami"
+  },
+  {
+   "date": "2027-08-09",
+   "name": "Fourth Shravan Somwar Vrat",
+   "tithi": "Fourth Monday in Shravana"
+  },
+  {
+   "date": "2027-08-09",
+   "name": "Masik Durgashtami",
+   "tithi": "Shravana, Shukla Ashtami"
+  },
+  {
+   "date": "2027-08-10",
+   "name": "Fourth Mangala Gauri Vrat",
+   "tithi": "Fourth Tuesday in Shravana"
+  },
+  {
+   "date": "2027-08-12",
+   "name": "Shravana Putrada Ekadashi",
+   "tithi": "Shravana, Shukla Ekadashi"
+  },
+  {
+   "date": "2027-08-13",
+   "name": "Damodara Dwadashi",
+   "tithi": "Shravana, Shukla Dwadashi"
+  },
+  {
+   "date": "2027-08-14",
+   "name": "Shani Trayodashi",
+   "tithi": "Shravana, Shukla Trayodashi"
+  },
+  {
+   "date": "2027-08-14",
+   "name": "Shani Pradosh Vrat",
+   "tithi": "Shravana, Shukla Trayodashi"
+  },
+  {
+   "date": "2027-08-16",
+   "name": "Fifth Shravan Somwar Vrat",
+   "tithi": "Fifth Monday in Shravana"
+  },
+  {
+   "date": "2027-08-16",
+   "name": "Rigveda Upakarma"
+  },
+  {
+   "date": "2027-08-16",
+   "name": "Hayagriva Jayanti",
+   "tithi": "Shravana, Shukla Purnima"
+  },
+  {
+   "date": "2027-08-16",
+   "name": "Shravana Purnima Vrat",
+   "tithi": "Shravana, Shukla Purnima"
+  },
+  {
+   "date": "2027-08-17",
+   "name": "Gayatri Jayanti",
+   "tithi": "Shravana, Shukla Purnima"
+  },
+  {
+   "date": "2027-08-17",
+   "name": "Fifth Mangala Gauri Vrat",
+   "tithi": "Fifth Tuesday in Shravana"
+  },
+  {
+   "date": "2027-08-17",
+   "name": "Narali Purnima",
+   "tithi": "Shravana, Shukla Purnima"
+  },
+  {
+   "date": "2027-08-17",
+   "name": "Simha Sankranti",
+   "tithi": "Karka to Simha transit of Sun"
+  },
+  {
+   "date": "2027-08-17",
+   "name": "Chandra Grahan (Upachchaya)",
+   "tithi": "occurs during Purnima"
+  },
+  {
+   "date": "2027-08-17",
+   "name": "Shravana Purnima",
+   "tithi": "Shravana, Shukla Purnima"
+  },
+  {
+   "date": "2027-08-18",
+   "name": "Bhadrapada Begins (North)",
+   "tithi": "Bhadrapada, Krishna Pratipada"
+  },
+  {
+   "date": "2027-08-18",
+   "name": "Malayalam New Year",
+   "tithi": "first day of Chingam Masam"
+  },
+  {
+   "date": "2027-08-20",
+   "name": "Kajari Teej",
+   "tithi": "Bhadrapada, Krishna Tritiya"
+  },
+  {
+   "date": "2027-08-20",
+   "name": "Maha Sangada Hara Chathurti",
+   "tithi": "Bhadrapada, Krishna Chaturthi"
+  },
+  {
+   "date": "2027-08-20",
+   "name": "Heramba Sankashti",
+   "tithi": "Bhadrapada, Krishna Chaturthi"
+  },
+  {
+   "date": "2027-08-21",
+   "name": "Bahula Chaturthi",
+   "tithi": "Bhadrapada, Krishna Chaturthi"
+  },
+  {
+   "date": "2027-08-22",
+   "name": "Nag Pancham",
+   "tithi": "Bhadrapada, Krishna Panchami"
+  },
+  {
+   "date": "2027-08-23",
+   "name": "Hala Shashthi",
+   "tithi": "Bhadrapada, Krishna Shashthi"
+  },
+  {
+   "date": "2027-08-23",
+   "name": "Randhan Chhath",
+   "tithi": "Bhadrapada, Krishna Shashthi"
+  },
+  {
+   "date": "2027-08-24",
+   "name": "Shitala Satam",
+   "tithi": "Bhadrapada, Krishna Saptami"
+  },
+  {
+   "date": "2027-08-24",
+   "name": "Kali Jayanti",
+   "tithi": "Bhadrapada, Krishna Ashtami"
+  },
+  {
+   "date": "2027-08-24",
+   "name": "Vindhyavasini Jayanti",
+   "tithi": "Bhadrapada, Krishna Ashtami"
+  },
+  {
+   "date": "2027-08-24",
+   "name": "Ashtami Rohini",
+   "tithi": "based on Solar calendar"
+  },
+  {
+   "date": "2027-08-24",
+   "name": "Kalashtami",
+   "tithi": "Bhadrapada, Krishna Ashtami"
+  },
+  {
+   "date": "2027-08-24",
+   "name": "Indra Savarni Manvadi",
+   "tithi": "Bhadrapada, Krishna Ashtami"
+  },
+  {
+   "date": "2027-08-26",
+   "name": "Dahi Handi",
+   "tithi": "Bhadrapada, Krishna Navami"
+  },
+  {
+   "date": "2027-08-26",
+   "name": "Shri Goga Navami",
+   "tithi": "Bhadrapada, Krishna Navami"
+  },
+  {
+   "date": "2027-08-28",
+   "name": "Bachha Baras Dwadashi",
+   "tithi": "Bhadrapada, Krishna Dwadashi"
+  },
+  {
+   "date": "2027-08-28",
+   "name": "Aja Ekadashi",
+   "tithi": "Bhadrapada, Krishna Ekadashi"
+  },
+  {
+   "date": "2027-08-28",
+   "name": "Krishna Damodara Dwadashi",
+   "tithi": "Bhadrapada, Krishna Dwadashi"
+  },
+  {
+   "date": "2027-08-29",
+   "name": "Ravi Pradosh Vrat",
+   "tithi": "Bhadrapada, Krishna Trayodashi"
+  },
+  {
+   "date": "2027-08-30",
+   "name": "Masik Shivaratri",
+   "tithi": "Bhadrapada, Krishna Chaturdashi"
+  },
+  {
+   "date": "2027-08-31",
+   "name": "Pithori Amavasya",
+   "tithi": "Bhadrapada, Krishna Amavasya"
+  },
+  {
+   "date": "2027-08-31",
+   "name": "Pola",
+   "tithi": "Bhadrapada, Krishna Amavasya"
+  },
+  {
+   "date": "2027-08-31",
+   "name": "Vrishabhotsava",
+   "tithi": "Bhadrapada, Krishna Amavasya"
+  },
+  {
+   "date": "2027-08-31",
+   "name": "Bhadrapada Amavasya",
+   "tithi": "Ashwina, Krishna Amavasya"
+  },
+  {
+   "date": "2027-08-31",
+   "name": "Daiva Savarni Manvadi",
+   "tithi": "Bhadrapada, Krishna Amavasya"
+  },
+  {
+   "date": "2027-09-03",
+   "name": "Varaha Jayanti",
+   "tithi": "Bhadrapada, Shukla Tritiya"
+  },
+  {
+   "date": "2027-09-03",
+   "name": "Samaveda Upakarma"
+  },
+  {
+   "date": "2027-09-03",
+   "name": "Gowri Habba",
+   "tithi": "Bhadrapada, Shukla Tritiya"
+  },
+  {
+   "date": "2027-09-03",
+   "name": "Rudra Savarni Manvadi",
+   "tithi": "Bhadrapada, Shukla Tritiya"
+  },
+  {
+   "date": "2027-09-04",
+   "name": "Rishi Panchami",
+   "tithi": "Bhadrapada, Shukla Panchami"
+  },
+  {
+   "date": "2027-09-04",
+   "name": "Kerala Vinayaka Chaturthi",
+   "tithi": "Chingam, Shukla Chaturthi"
+  },
+  {
+   "date": "2027-09-04",
+   "name": "Agastya Arghya",
+   "tithi": "based on Astronomy calculations"
+  },
+  {
+   "date": "2027-09-04",
+   "name": "Siddhivinayaka Chaturthi",
+   "tithi": "Bhadrapada, Shukla Chaturthi"
+  },
+  {
+   "date": "2027-09-05",
+   "name": "Skanda Sashti",
+   "tithi": "Bhadrapada, Shukla Shashthi"
+  },
+  {
+   "date": "2027-09-06",
+   "name": "Balarama Jayanti",
+   "tithi": "Bhadrapada, Shukla Shashthi"
+  },
+  {
+   "date": "2027-09-07",
+   "name": "Lalita Saptami",
+   "tithi": "Bhadrapada, Shukla Saptami"
+  },
+  {
+   "date": "2027-09-07",
+   "name": "Durva Ashtami",
+   "tithi": "Bhadrapada, Shukla Ashtami"
+  },
+  {
+   "date": "2027-09-07",
+   "name": "Jyeshtha Gauri Avahana"
+  },
+  {
+   "date": "2027-09-08",
+   "name": "Radha Ashtami",
+   "tithi": "Bhadrapada, Shukla Ashtami"
+  },
+  {
+   "date": "2027-09-08",
+   "name": "Mahalakshmi Vrat Begins",
+   "tithi": "Bhadrapada, Shukla Ashtami"
+  },
+  {
+   "date": "2027-09-08",
+   "name": "Jyeshtha Gauri Puja"
+  },
+  {
+   "date": "2027-09-08",
+   "name": "Dadhichi Jayanti",
+   "tithi": "Bhadrapada, Shukla Ashtami"
+  },
+  {
+   "date": "2027-09-08",
+   "name": "Masik Durgashtami",
+   "tithi": "Bhadrapada, Shukla Ashtami"
+  },
+  {
+   "date": "2027-09-09",
+   "name": "Jyeshtha Gauri Visarjana"
+  },
+  {
+   "date": "2027-09-09",
+   "name": "Dashavatara Vrat",
+   "tithi": "Bhadrapada, Shukla Dashami"
+  },
+  {
+   "date": "2027-09-11",
+   "name": "Parsva Ekadashi",
+   "tithi": "Bhadrapada, Shukla Ekadashi"
+  },
+  {
+   "date": "2027-09-12",
+   "name": "Vamana Jayanti",
+   "tithi": "Bhadrapada, Shukla Dwadashi"
+  },
+  {
+   "date": "2027-09-12",
+   "name": "Bhuvaneshvari Jayanti",
+   "tithi": "Bhadrapada, Shukla Dwadashi"
+  },
+  {
+   "date": "2027-09-12",
+   "name": "Kalki Dwadashi",
+   "tithi": "Bhadrapada, Shukla Dwadashi"
+  },
+  {
+   "date": "2027-09-13",
+   "name": "Soma Pradosh Vrat",
+   "tithi": "Bhadrapada, Shukla Trayodashi"
+  },
+  {
+   "date": "2027-09-14",
+   "name": "Ganesh Visarjan",
+   "tithi": "Bhadrapada, Shukla Chaturdashi"
+  },
+  {
+   "date": "2027-09-14",
+   "name": "Anant Chaturdashi",
+   "tithi": "Bhadrapada, Shukla Chaturdashi"
+  },
+  {
+   "date": "2027-09-15",
+   "name": "Purnima Shraddha",
+   "tithi": "Bhadrapada, Shukla Purnima"
+  },
+  {
+   "date": "2027-09-15",
+   "name": "Bhadrapada Purnima",
+   "tithi": "Bhadrapada, Shukla Purnima"
+  },
+  {
+   "date": "2027-09-16",
+   "name": "Pitrupaksha Begins",
+   "tithi": "Ashwina, Krishna Pratipada"
+  },
+  {
+   "date": "2027-09-16",
+   "name": "Pratipada Shraddha",
+   "tithi": "Ashwina, Krishna Pratipada"
+  },
+  {
+   "date": "2027-09-16",
+   "name": "Ashwina Begins (North)",
+   "tithi": "Ashwina, Krishna Pratipada"
+  },
+  {
+   "date": "2027-09-17",
+   "name": "Dwitiya Shraddha",
+   "tithi": "Ashwina, Krishna Dwitiya"
+  },
+  {
+   "date": "2027-09-17",
+   "name": "Vishwakarma Puja",
+   "tithi": "on Kanya Sankranti day"
+  },
+  {
+   "date": "2027-09-17",
+   "name": "Kanya Sankranti",
+   "tithi": "Simha to Kanya transit of Sun"
+  },
+  {
+   "date": "2027-09-18",
+   "name": "Tritiya Shraddha",
+   "tithi": "Ashwina, Krishna Tritiya"
+  },
+  {
+   "date": "2027-09-19",
+   "name": "Chaturthi Shraddha",
+   "tithi": "Ashwina, Krishna Chaturthi"
+  },
+  {
+   "date": "2027-09-19",
+   "name": "Vighnaraja Sankashti",
+   "tithi": "Ashwina, Krishna Chaturthi"
+  },
+  {
+   "date": "2027-09-20",
+   "name": "Panchami Shraddha",
+   "tithi": "Ashwina, Krishna Panchami"
+  },
+  {
+   "date": "2027-09-20",
+   "name": "Maha Bharani",
+   "tithi": "Ashwina, Bharani Nakshatra"
+  },
+  {
+   "date": "2027-09-21",
+   "name": "Shashthi Shraddha",
+   "tithi": "Ashwina, Krishna Shashthi"
+  },
+  {
+   "date": "2027-09-22",
+   "name": "Saptami Shraddha",
+   "tithi": "Ashwina, Krishna Saptami"
+  },
+  {
+   "date": "2027-09-23",
+   "name": "Ashtami Shraddha",
+   "tithi": "Ashwina, Krishna Ashtami"
+  },
+  {
+   "date": "2027-09-23",
+   "name": "Mahalakshmi Vrat Ends",
+   "tithi": "Ashwina, Krishna Ashtami"
+  },
+  {
+   "date": "2027-09-23",
+   "name": "Jivitputrika Vrat",
+   "tithi": "Ashwina, Krishna Ashtami"
+  },
+  {
+   "date": "2027-09-23",
+   "name": "Kalashtami",
+   "tithi": "Ashwina, Krishna Ashtami"
+  },
+  {
+   "date": "2027-09-24",
+   "name": "Navami Shraddha",
+   "tithi": "Ashwina, Krishna Navami"
+  },
+  {
+   "date": "2027-09-25",
+   "name": "Dashami Shraddha",
+   "tithi": "Ashwina, Krishna Dashami"
+  },
+  {
+   "date": "2027-09-26",
+   "name": "Ekadashi Shraddha",
+   "tithi": "Ashwina, Krishna Ekadashi"
+  },
+  {
+   "date": "2027-09-26",
+   "name": "Indira Ekadashi",
+   "tithi": "Ashwina, Krishna Ekadashi"
+  },
+  {
+   "date": "2027-09-27",
+   "name": "Dwadashi Shraddha",
+   "tithi": "Ashwina, Krishna Dwadashi"
+  },
+  {
+   "date": "2027-09-27",
+   "name": "Magha Shraddha",
+   "tithi": "Ashwina, Magha Nakshatra"
+  },
+  {
+   "date": "2027-09-27",
+   "name": "Krishna Kalki Dwadashi",
+   "tithi": "Ashwina, Krishna Dwadashi"
+  },
+  {
+   "date": "2027-09-27",
+   "name": "Soma Pradosh Vrat",
+   "tithi": "Ashwina, Krishna Trayodashi"
+  },
+  {
+   "date": "2027-09-28",
+   "name": "Trayodashi Shraddha",
+   "tithi": "Ashwina, Krishna Trayodashi"
+  },
+  {
+   "date": "2027-09-28",
+   "name": "Chaturdashi Shraddha",
+   "tithi": "Ashwina, Krishna Chaturdashi"
+  },
+  {
+   "date": "2027-09-28",
+   "name": "Masik Shivaratri",
+   "tithi": "Ashwina, Krishna Chaturdashi"
+  },
+  {
+   "date": "2027-09-28",
+   "name": "Kali Yuga Diwas",
+   "tithi": "Ashwina, Krishna Trayodashi"
+  },
+  {
+   "date": "2027-09-30",
+   "name": "Maharaja Agrasen Jayanti",
+   "tithi": "Ashwina, Shukla Pratipada"
+  },
+  {
+   "date": "2027-09-30",
+   "name": "Ashwina Amavasya",
+   "tithi": "Kartika, Krishna Amavasya"
+  },
+  {
+   "date": "2027-10-03",
+   "name": "Kapardisha Chaturthi",
+   "tithi": "Ashwina, Shukla Chaturthi"
+  },
+  {
+   "date": "2027-10-04",
+   "name": "Upang Lalita Vrat",
+   "tithi": "Ashwina, Shukla Panchami"
+  },
+  {
+   "date": "2027-10-05",
+   "name": "Bilva Nimantran",
+   "tithi": "Ashwina, Shukla Shashthi"
+  },
+  {
+   "date": "2027-10-05",
+   "name": "Akal Bodhon",
+   "tithi": "Ashwina, Shukla Shashthi"
+  },
+  {
+   "date": "2027-10-05",
+   "name": "Skanda Sashti",
+   "tithi": "Ashwina, Shukla Shashthi"
+  },
+  {
+   "date": "2027-10-06",
+   "name": "Saraswati Avahan",
+   "tithi": "Ashwina, Mula Nakshatra"
+  },
+  {
+   "date": "2027-10-06",
+   "name": "Navpatrika Puja",
+   "tithi": "Ashwina, Shukla Saptami"
+  },
+  {
+   "date": "2027-10-07",
+   "name": "Saraswati Puja",
+   "tithi": "Ashwina, Purva Ashadha Nakshatra"
+  },
+  {
+   "date": "2027-10-07",
+   "name": "Durga Ashtami",
+   "tithi": "Ashwina, Shukla Ashtami"
+  },
+  {
+   "date": "2027-10-08",
+   "name": "Sandhi Puja",
+   "tithi": "Ashwina, Shukla Ashtami"
+  },
+  {
+   "date": "2027-10-08",
+   "name": "Maha Navami",
+   "tithi": "Ashwina, Shukla Navami"
+  },
+  {
+   "date": "2027-10-08",
+   "name": "Saraswati Balidan",
+   "tithi": "Ashwina, Uttara Ashadha Nakshatra"
+  },
+  {
+   "date": "2027-10-09",
+   "name": "Saraswati Visarjan",
+   "tithi": "Ashwina, Shravana Nakshatra"
+  },
+  {
+   "date": "2027-10-09",
+   "name": "Ayudha Puja",
+   "tithi": "Ashwina, Shukla Navami"
+  },
+  {
+   "date": "2027-10-09",
+   "name": "Durga Balidan",
+   "tithi": "Ashwina, Shukla Navami"
+  },
+  {
+   "date": "2027-10-09",
+   "name": "Bengal Maha Navami",
+   "tithi": "Ashwina, Shukla Navami"
+  },
+  {
+   "date": "2027-10-09",
+   "name": "South Saraswati Puja",
+   "tithi": "Ashwina, Shukla Navami"
+  },
+  {
+   "date": "2027-10-09",
+   "name": "Aparajita Jayanti",
+   "tithi": "Ashwina, Shukla Dashami"
+  },
+  {
+   "date": "2027-10-09",
+   "name": "Daksha Savarni Manvadi",
+   "tithi": "Ashwina, Shukla Navami"
+  },
+  {
+   "date": "2027-10-10",
+   "name": "Durga Visarjan",
+   "tithi": "Ashwina, Shukla Dashami"
+  },
+  {
+   "date": "2027-10-10",
+   "name": "Bengal Vijayadashami",
+   "tithi": "Ashwina, Shukla Dashami"
+  },
+  {
+   "date": "2027-10-10",
+   "name": "Vidyarambham Day",
+   "tithi": "Ashwina, Shukla Dashami"
+  },
+  {
+   "date": "2027-10-10",
+   "name": "Madhvacharya Jayanti",
+   "tithi": "Ashwina, Shukla Dashami"
+  },
+  {
+   "date": "2027-10-10",
+   "name": "Kashi Bharat Milap",
+   "tithi": "next day of Dussehra"
+  },
+  {
+   "date": "2027-10-11",
+   "name": "Papankusha Ekadashi",
+   "tithi": "Ashwina, Shukla Ekadashi"
+  },
+  {
+   "date": "2027-10-11",
+   "name": "Padmanabha Dwadashi",
+   "tithi": "Ashwina, Shukla Dwadashi"
+  },
+  {
+   "date": "2027-10-12",
+   "name": "Bhauma Pradosh Vrat",
+   "tithi": "Ashwina, Shukla Trayodashi"
+  },
+  {
+   "date": "2027-10-15",
+   "name": "Valmiki Jayanti",
+   "tithi": "Ashwina, Shukla Purnima"
+  },
+  {
+   "date": "2027-10-15",
+   "name": "Meerabai Jayanti",
+   "tithi": "Ashwina, Shukla Purnima"
+  },
+  {
+   "date": "2027-10-15",
+   "name": "Ashwina Purnima",
+   "tithi": "Ashwina, Shukla Purnima"
+  },
+  {
+   "date": "2027-10-16",
+   "name": "Kartika Begins (North)",
+   "tithi": "Kartika, Krishna Pratipada"
+  },
+  {
+   "date": "2027-10-18",
+   "name": "Atla Tadde",
+   "tithi": "Kartika, Krishna Tritiya"
+  },
+  {
+   "date": "2027-10-18",
+   "name": "Tula Sankranti",
+   "tithi": "Kanya to Tula transit of Sun"
+  },
+  {
+   "date": "2027-10-18",
+   "name": "Vakratunda Sankashti",
+   "tithi": "Kartika, Krishna Chaturthi"
+  },
+  {
+   "date": "2027-10-22",
+   "name": "Ahoi Ashtami",
+   "tithi": "Kartika, Krishna Ashtami"
+  },
+  {
+   "date": "2027-10-22",
+   "name": "Radha Kunda Snan",
+   "tithi": "Kartika, Krishna Ashtami"
+  },
+  {
+   "date": "2027-10-22",
+   "name": "Kalashtami",
+   "tithi": "Kartika, Krishna Ashtami"
+  },
+  {
+   "date": "2027-10-25",
+   "name": "Rama Ekadashi",
+   "tithi": "Kartika, Krishna Ekadashi"
+  },
+  {
+   "date": "2027-10-26",
+   "name": "Govatsa Dwadashi",
+   "tithi": "Kartika, Krishna Dwadashi"
+  },
+  {
+   "date": "2027-10-26",
+   "name": "Vaishnava Rama Ekadashi",
+   "tithi": "Kartika, Krishna Ekadashi"
+  },
+  {
+   "date": "2027-10-26",
+   "name": "Krishna Padmanabha Dwadashi",
+   "tithi": "Kartika, Krishna Dwadashi"
+  },
+  {
+   "date": "2027-10-27",
+   "name": "Yama Deepam",
+   "tithi": "Kartika, Krishna Trayodashi"
+  },
+  {
+   "date": "2027-10-27",
+   "name": "Kali Chaudas",
+   "tithi": "Kartika, Krishna Chaturdashi"
+  },
+  {
+   "date": "2027-10-27",
+   "name": "Hanuman Puja",
+   "tithi": "Kartika, Krishna Chaturdashi"
+  },
+  {
+   "date": "2027-10-27",
+   "name": "Yama Panchaka Begins"
+  },
+  {
+   "date": "2027-10-27",
+   "name": "Budha Pradosh Vrat",
+   "tithi": "Kartika, Krishna Trayodashi"
+  },
+  {
+   "date": "2027-10-27",
+   "name": "Masik Shivaratri",
+   "tithi": "Kartika, Krishna Chaturdashi"
+  },
+  {
+   "date": "2027-10-29",
+   "name": "Kedar Gauri Vrat",
+   "tithi": "Kartika, Krishna Amavasya"
+  },
+  {
+   "date": "2027-10-29",
+   "name": "Chopda Puja",
+   "tithi": "Kartika, Krishna Amavasya"
+  },
+  {
+   "date": "2027-10-29",
+   "name": "Sharda Puja",
+   "tithi": "Kartika, Krishna Amavasya"
+  },
+  {
+   "date": "2027-10-29",
+   "name": "Kamala Jayanti",
+   "tithi": "Kartika, Krishna Amavasya"
+  },
+  {
+   "date": "2027-10-29",
+   "name": "Kartika Amavasya",
+   "tithi": "Margashirsha, Krishna Amavasya"
+  },
+  {
+   "date": "2027-10-30",
+   "name": "Bali Pratipada",
+   "tithi": "Kartika, Shukla Pratipada"
+  },
+  {
+   "date": "2027-10-30",
+   "name": "Dyuta Krida",
+   "tithi": "Kartika, Shukla Pratipada"
+  },
+  {
+   "date": "2027-10-30",
+   "name": "Gujarati New Year",
+   "tithi": "Kartika, Shukla Pratipada"
+  },
+  {
+   "date": "2027-10-31",
+   "name": "Chitragupta Puja",
+   "tithi": "Kartika, Shukla Dwitiya"
+  },
+  {
+   "date": "2027-11-02",
+   "name": "Nagula Chavithi",
+   "tithi": "Kartika, Shukla Chaturthi"
+  },
+  {
+   "date": "2027-11-02",
+   "name": "Labh Chaturthi",
+   "tithi": "Kartika, Shukla Chaturthi"
+  },
+  {
+   "date": "2027-11-03",
+   "name": "Labh Panchami",
+   "tithi": "Kartika, Shukla Panchami"
+  },
+  {
+   "date": "2027-11-05",
+   "name": "Jalaram Bapa Jayanti",
+   "tithi": "Kartika, Shukla Saptami"
+  },
+  {
+   "date": "2027-11-06",
+   "name": "Gopashtami",
+   "tithi": "Kartika, Shukla Ashtami"
+  },
+  {
+   "date": "2027-11-06",
+   "name": "Masik Durgashtami",
+   "tithi": "Kartika, Shukla Ashtami"
+  },
+  {
+   "date": "2027-11-07",
+   "name": "Akshaya Navami",
+   "tithi": "Kartika, Shukla Navami"
+  },
+  {
+   "date": "2027-11-07",
+   "name": "Sata Yuga Diwas",
+   "tithi": "Kartika, Shukla Navami"
+  },
+  {
+   "date": "2027-11-08",
+   "name": "Kansa Vadh",
+   "tithi": "Kartika, Shukla Dashami"
+  },
+  {
+   "date": "2027-11-10",
+   "name": "Bhishma Panchak Begins",
+   "tithi": "Kartika, Shukla Ekadashi"
+  },
+  {
+   "date": "2027-11-10",
+   "name": "Yogeshwara Dwadashi",
+   "tithi": "Kartika, Shukla Dwadashi"
+  },
+  {
+   "date": "2027-11-11",
+   "name": "Tulasi Vivah",
+   "tithi": "Kartika, Shukla Dwadashi"
+  },
+  {
+   "date": "2027-11-11",
+   "name": "Guru Pradosh Vrat",
+   "tithi": "Kartika, Shukla Trayodashi"
+  },
+  {
+   "date": "2027-11-11",
+   "name": "Tamasa Manvadi",
+   "tithi": "Kartika, Shukla Dwadashi"
+  },
+  {
+   "date": "2027-11-12",
+   "name": "Vaikuntha Chaturdashi",
+   "tithi": "Kartika, Shukla Chaturdashi"
+  },
+  {
+   "date": "2027-11-12",
+   "name": "Vishweshwara Vrat",
+   "tithi": "Kartika, Shukla Chaturdashi"
+  },
+  {
+   "date": "2027-11-13",
+   "name": "Manikarnika Snan",
+   "tithi": "Kartika, Shukla Chaturdashi"
+  },
+  {
+   "date": "2027-11-13",
+   "name": "Kartika Purnima Vrat",
+   "tithi": "Kartika, Shukla Purnima"
+  },
+  {
+   "date": "2027-11-14",
+   "name": "Bhishma Panchak Ends",
+   "tithi": "Kartika, Shukla Purnima"
+  },
+  {
+   "date": "2027-11-14",
+   "name": "Pushkara Snana",
+   "tithi": "Kartika, Shukla Purnima"
+  },
+  {
+   "date": "2027-11-14",
+   "name": "Uttama Manvadi",
+   "tithi": "Kartika, Shukla Purnima"
+  },
+  {
+   "date": "2027-11-15",
+   "name": "Margashirsha Begins (North)",
+   "tithi": "Margashirsha, Krishna Pratipada"
+  },
+  {
+   "date": "2027-11-17",
+   "name": "Vrishchika Sankranti",
+   "tithi": "Tula to Vrishchika transit of Sun"
+  },
+  {
+   "date": "2027-11-17",
+   "name": "Mandala Pooja Begins",
+   "tithi": "based on Malayalam calendar"
+  },
+  {
+   "date": "2027-11-17",
+   "name": "Ganadhipa Sankashti",
+   "tithi": "Margashirsha, Krishna Chaturthi"
+  },
+  {
+   "date": "2027-11-20",
+   "name": "Kalabhairav Jayanti",
+   "tithi": "Margashirsha, Krishna Ashtami"
+  },
+  {
+   "date": "2027-11-24",
+   "name": "Utpanna Ekadashi",
+   "tithi": "Margashirsha, Krishna Ekadashi"
+  },
+  {
+   "date": "2027-11-24",
+   "name": "Krishna Yogeshwara Dwadashi",
+   "tithi": "Margashirsha, Krishna Dwadashi"
+  },
+  {
+   "date": "2027-11-25",
+   "name": "Guru Pradosh Vrat",
+   "tithi": "Margashirsha, Krishna Trayodashi"
+  },
+  {
+   "date": "2027-11-26",
+   "name": "Masik Shivaratri",
+   "tithi": "Margashirsha, Krishna Chaturdashi"
+  },
+  {
+   "date": "2027-11-27",
+   "name": "Bala Jayanti",
+   "tithi": "Margashirsha, Krishna Chaturdashi"
+  },
+  {
+   "date": "2027-11-27",
+   "name": "Darsha Amavasya",
+   "tithi": "Margashirsha, Krishna Amavasya"
+  },
+  {
+   "date": "2027-11-28",
+   "name": "Margashirsha Amavasya",
+   "tithi": "Pausha, Krishna Amavasya"
+  },
+  {
+   "date": "2027-12-02",
+   "name": "Krichchhra Chaturthi",
+   "tithi": "Margashirsha, Shukla Chaturthi"
+  },
+  {
+   "date": "2027-12-03",
+   "name": "Vivah Panchami",
+   "tithi": "Margashirsha, Shukla Panchami"
+  },
+  {
+   "date": "2027-12-03",
+   "name": "Subrahmanya Sashti",
+   "tithi": "Margashirsha, Shukla Shashthi"
+  },
+  {
+   "date": "2027-12-03",
+   "name": "Naga Panchami (Telugu)",
+   "tithi": "Margashirsha, Shukla Panchami"
+  },
+  {
+   "date": "2027-12-03",
+   "name": "Skanda Sashti",
+   "tithi": "Margashirsha, Shukla Shashthi"
+  },
+  {
+   "date": "2027-12-04",
+   "name": "Champa Shashthi",
+   "tithi": "Margashirsha, Shukla Shashthi"
+  },
+  {
+   "date": "2027-12-05",
+   "name": "Bhanu Saptami",
+   "tithi": "Margashirsha, Shukla Saptami"
+  },
+  {
+   "date": "2027-12-06",
+   "name": "Masik Durgashtami",
+   "tithi": "Margashirsha, Shukla Ashtami"
+  },
+  {
+   "date": "2027-12-09",
+   "name": "Guruvayur Ekadashi",
+   "tithi": "based on Solar calendar"
+  },
+  {
+   "date": "2027-12-09",
+   "name": "Mokshada Ekadashi",
+   "tithi": "Margashirsha, Shukla Ekadashi"
+  },
+  {
+   "date": "2027-12-10",
+   "name": "Matsya Dwadashi",
+   "tithi": "Margashirsha, Shukla Dwadashi"
+  },
+  {
+   "date": "2027-12-11",
+   "name": "Shani Trayodashi",
+   "tithi": "Margashirsha, Shukla Trayodashi"
+  },
+  {
+   "date": "2027-12-11",
+   "name": "Hanuman Jayanti (Kannada)",
+   "tithi": "Margashirsha, Shukla Trayodashi"
+  },
+  {
+   "date": "2027-12-11",
+   "name": "Shani Pradosh Vrat",
+   "tithi": "Margashirsha, Shukla Trayodashi"
+  },
+  {
+   "date": "2027-12-13",
+   "name": "Dattatreya Jayanti",
+   "tithi": "Margashirsha, Shukla Purnima"
+  },
+  {
+   "date": "2027-12-13",
+   "name": "Annapurna Jayanti",
+   "tithi": "Margashirsha, Shukla Purnima"
+  },
+  {
+   "date": "2027-12-13",
+   "name": "Bhairavi Jayanti",
+   "tithi": "Margashirsha, Shukla Purnima"
+  },
+  {
+   "date": "2027-12-13",
+   "name": "Margashirsha Purnima",
+   "tithi": "Margashirsha, Shukla Purnima"
+  },
+  {
+   "date": "2027-12-14",
+   "name": "Pausha Begins (North)",
+   "tithi": "Pausha, Krishna Pratipada"
+  },
+  {
+   "date": "2027-12-16",
+   "name": "Dhanu Sankranti",
+   "tithi": "Vrishchika to Dhanu transit of Sun"
+  },
+  {
+   "date": "2027-12-16",
+   "name": "Akhuratha Sankashti",
+   "tithi": "Pausha, Krishna Chaturthi"
+  },
+  {
+   "date": "2027-12-19",
+   "name": "Bhanu Saptami",
+   "tithi": "Pausha, Krishna Saptami"
+  },
+  {
+   "date": "2027-12-20",
+   "name": "Kalashtami",
+   "tithi": "Pausha, Krishna Ashtami"
+  },
+  {
+   "date": "2027-12-23",
+   "name": "Saphala Ekadashi",
+   "tithi": "Pausha, Krishna Ekadashi"
+  },
+  {
+   "date": "2027-12-24",
+   "name": "Krishna Matsya Dwadashi",
+   "tithi": "Pausha, Krishna Dwadashi"
+  },
+  {
+   "date": "2027-12-25",
+   "name": "Shani Trayodashi",
+   "tithi": "Pausha, Krishna Trayodashi"
+  },
+  {
+   "date": "2027-12-25",
+   "name": "Shani Pradosh Vrat",
+   "tithi": "Pausha, Krishna Trayodashi"
+  },
+  {
+   "date": "2027-12-25",
+   "name": "Masik Shivaratri",
+   "tithi": "Pausha, Krishna Chaturdashi"
+  },
+  {
+   "date": "2027-12-27",
+   "name": "Somavati Amavasya",
+   "tithi": "Pausha, Krishna Amavasya"
+  },
+  {
+   "date": "2027-12-27",
+   "name": "Hanuman Jayanti (Tamil)",
+   "tithi": "Pausha, Krishna Amavasya"
+  },
+  {
+   "date": "2027-12-27",
+   "name": "Mandala Pooja",
+   "tithi": "based on Malayalam calendar"
+  },
+  {
+   "date": "2027-12-27",
+   "name": "Pausha Amavasya",
+   "tithi": "Magha, Krishna Amavasya"
+  },
+  {
+   "date": "2027-12-31",
+   "name": "Vighneshvara Chaturthi",
+   "tithi": "Pausha, Shukla Chaturthi"
+  },
+  {
+   "date": "2028-01-02",
+   "name": "Skanda Sashti",
+   "tithi": "Pausha, Shukla Shashthi"
+  },
+  {
+   "date": "2028-01-05",
+   "name": "Banada Ashtami",
+   "tithi": "Pausha, Shukla Ashtami"
+  },
+  {
+   "date": "2028-01-05",
+   "name": "Masik Durgashtami",
+   "tithi": "Pausha, Shukla Ashtami"
+  },
+  {
+   "date": "2028-01-08",
+   "name": "Tailang Swami Jayanti",
+   "tithi": "Pausha, Shukla Ekadashi"
+  },
+  {
+   "date": "2028-01-08",
+   "name": "Pausha Putrada Ekadashi",
+   "tithi": "Pausha, Shukla Ekadashi"
+  },
+  {
+   "date": "2028-01-08",
+   "name": "Dharma Savarni Manvadi",
+   "tithi": "Pausha, Shukla Ekadashi"
+  },
+  {
+   "date": "2028-01-09",
+   "name": "Kurma Dwadashi",
+   "tithi": "Pausha, Shukla Dwadashi"
+  },
+  {
+   "date": "2028-01-09",
+   "name": "Ravi Pradosh Vrat",
+   "tithi": "Pausha, Shukla Trayodashi"
+  },
+  {
+   "date": "2028-01-11",
+   "name": "Arudra Darshan",
+   "tithi": "based on Tamil calendar"
+  },
+  {
+   "date": "2028-01-11",
+   "name": "Pausha Purnima Vrat",
+   "tithi": "Pausha, Shukla Purnima"
+  },
+  {
+   "date": "2028-01-12",
+   "name": "Shakambhari Purnima",
+   "tithi": "Pausha, Shukla Purnima"
+  },
+  {
+   "date": "2028-01-12",
+   "name": "Chandra Grahan (Anshika)",
+   "tithi": "occurs during Purnima"
+  },
+  {
+   "date": "2028-01-12",
+   "name": "Pausha Purnima",
+   "tithi": "Pausha, Shukla Purnima"
+  },
+  {
+   "date": "2028-01-13",
+   "name": "Magha Begins (North)",
+   "tithi": "Magha, Krishna Pratipada"
+  },
+  {
+   "date": "2028-01-14",
+   "name": "Bhogi Pandigai",
+   "tithi": "based on Solar calendar"
+  },
+  {
+   "date": "2028-01-15",
+   "name": "Sakat Chauth",
+   "tithi": "Magha, Krishna Chaturthi"
+  },
+  {
+   "date": "2028-01-15",
+   "name": "Lambodara Sankashti",
+   "tithi": "Magha, Krishna Chaturthi"
+  },
+  {
+   "date": "2028-01-16",
+   "name": "Mattu Pongal",
+   "tithi": "based on Solar calendar"
+  },
+  {
+   "date": "2028-01-18",
+   "name": "Vivekananda Jayanti (Samvat)",
+   "tithi": "Magha, Krishna Saptami"
+  },
+  {
+   "date": "2028-01-18",
+   "name": "Kalashtami",
+   "tithi": "Magha, Krishna Ashtami"
+  },
+  {
+   "date": "2028-01-22",
+   "name": "Shattila Ekadashi",
+   "tithi": "Magha, Krishna Ekadashi"
+  },
+  {
+   "date": "2028-01-22",
+   "name": "Krishna Kurma Dwadashi",
+   "tithi": "Magha, Krishna Dwadashi"
+  },
+  {
+   "date": "2028-01-23",
+   "name": "Ravi Pradosh Vrat",
+   "tithi": "Magha, Krishna Trayodashi"
+  },
+  {
+   "date": "2028-01-24",
+   "name": "Masik Shivaratri",
+   "tithi": "Magha, Krishna Chaturdashi"
+  },
+  {
+   "date": "2028-01-26",
+   "name": "Mauni Amavas",
+   "tithi": "Magha, Krishna Amavasya"
+  },
+  {
+   "date": "2028-01-26",
+   "name": "Thai Amavasai",
+   "tithi": "based on Tamil calendar"
+  },
+  {
+   "date": "2028-01-26",
+   "name": "Surya Grahan (Valayakara)",
+   "tithi": "occurs during Amavasya"
+  },
+  {
+   "date": "2028-01-26",
+   "name": "Magha Amavasya",
+   "tithi": "Phalguna, Krishna Amavasya"
+  },
+  {
+   "date": "2028-01-27",
+   "name": "Magha Navratri",
+   "tithi": "Magha, Shukla Pratipada"
+  },
+  {
+   "date": "2028-01-30",
+   "name": "Ganesha Jayanti",
+   "tithi": "Magha, Shukla Chaturthi"
+  },
+  {
+   "date": "2028-01-30",
+   "name": "Gauriganesha Chaturthi",
+   "tithi": "Magha, Shukla Chaturthi"
+  },
+  {
+   "date": "2028-02-01",
+   "name": "Skanda Sashti",
+   "tithi": "Magha, Shukla Shashthi"
+  },
+  {
+   "date": "2028-02-03",
+   "name": "Ratha Saptami",
+   "tithi": "Magha, Shukla Saptami"
+  },
+  {
+   "date": "2028-02-03",
+   "name": "Bhishma Ashtami",
+   "tithi": "Magha, Shukla Ashtami"
+  },
+  {
+   "date": "2028-02-03",
+   "name": "Narmada Jayanti",
+   "tithi": "Magha, Shukla Saptami"
+  },
+  {
+   "date": "2028-02-03",
+   "name": "Brahma Savarni Manvadi",
+   "tithi": "Magha, Shukla Saptami"
+  },
+  {
+   "date": "2028-02-04",
+   "name": "Masik Durgashtami",
+   "tithi": "Magha, Shukla Ashtami"
+  },
+  {
+   "date": "2028-02-06",
+   "name": "Jaya Ekadashi",
+   "tithi": "Magha, Shukla Ekadashi"
+  },
+  {
+   "date": "2028-02-07",
+   "name": "Vaishnava Jaya Ekadashi",
+   "tithi": "Magha, Shukla Ekadashi"
+  },
+  {
+   "date": "2028-02-07",
+   "name": "Bhishma Dwadashi",
+   "tithi": "Magha, Shukla Dwadashi"
+  },
+  {
+   "date": "2028-02-08",
+   "name": "Bhauma Pradosh Vrat",
+   "tithi": "Magha, Shukla Trayodashi"
+  },
+  {
+   "date": "2028-02-10",
+   "name": "Guru Ravidas Jayanti",
+   "tithi": "Magha, Shukla Purnima"
+  },
+  {
+   "date": "2028-02-10",
+   "name": "Lalita Jayanti",
+   "tithi": "Magha, Shukla Purnima"
+  },
+  {
+   "date": "2028-02-10",
+   "name": "Magha Purnima",
+   "tithi": "Magha, Shukla Purnima"
+  },
+  {
+   "date": "2028-02-11",
+   "name": "Phalguna Begins (North)",
+   "tithi": "Phalguna, Krishna Pratipada"
+  },
+  {
+   "date": "2028-02-13",
+   "name": "Kumbha Sankranti",
+   "tithi": "Makara to Kumbha transit of Sun"
+  },
+  {
+   "date": "2028-02-13",
+   "name": "Dwijapriya Sankashti",
+   "tithi": "Phalguna, Krishna Chaturthi"
+  },
+  {
+   "date": "2028-02-15",
+   "name": "Yashoda Jayanti",
+   "tithi": "Phalguna, Krishna Shashthi"
+  },
+  {
+   "date": "2028-02-16",
+   "name": "Shabari Jayanti",
+   "tithi": "Phalguna, Krishna Saptami"
+  },
+  {
+   "date": "2028-02-17",
+   "name": "Janaki Jayanti",
+   "tithi": "Phalguna, Krishna Ashtami"
+  },
+  {
+   "date": "2028-02-17",
+   "name": "Kalashtami",
+   "tithi": "Phalguna, Krishna Ashtami"
+  },
+  {
+   "date": "2028-02-19",
+   "name": "Maharishi Dayanand Saraswati Jayanti",
+   "tithi": "Phalguna, Krishna Dashami"
+  },
+  {
+   "date": "2028-02-20",
+   "name": "Vijaya Ekadashi",
+   "tithi": "Phalguna, Krishna Ekadashi"
+  },
+  {
+   "date": "2028-02-21",
+   "name": "Vaishnava Vijaya Ekadashi",
+   "tithi": "Phalguna, Krishna Ekadashi"
+  },
+  {
+   "date": "2028-02-21",
+   "name": "Krishna Bhishma Dwadashi",
+   "tithi": "Phalguna, Krishna Dwadashi"
+  },
+  {
+   "date": "2028-02-22",
+   "name": "Bhauma Pradosh Vrat",
+   "tithi": "Phalguna, Krishna Trayodashi"
+  },
+  {
+   "date": "2028-02-24",
+   "name": "Darsha Amavasya",
+   "tithi": "Phalguna, Krishna Amavasya"
+  },
+  {
+   "date": "2028-02-24",
+   "name": "Dwapara Yuga Diwas",
+   "tithi": "Phalguna, Krishna Amavasya"
+  },
+  {
+   "date": "2028-02-25",
+   "name": "Phalguna Amavasya",
+   "tithi": "Chaitra, Krishna Amavasya"
+  },
+  {
+   "date": "2028-02-27",
+   "name": "Phulera Dooj",
+   "tithi": "Phalguna, Shukla Dwitiya"
+  },
+  {
+   "date": "2028-02-27",
+   "name": "Ramakrishna Jayanti",
+   "tithi": "Phalguna, Shukla Dwitiya"
+  },
+  {
+   "date": "2028-02-29",
+   "name": "Dhundhiraja Chaturthi",
+   "tithi": "Phalguna, Shukla Chaturthi"
+  },
+  {
+   "date": "2028-03-02",
+   "name": "Skanda Sashti",
+   "tithi": "Phalguna, Shukla Shashthi"
+  },
+  {
+   "date": "2028-03-04",
+   "name": "Masik Durgashtami",
+   "tithi": "Phalguna, Shukla Ashtami"
+  },
+  {
+   "date": "2028-03-07",
+   "name": "Amalaki Ekadashi",
+   "tithi": "Phalguna, Shukla Ekadashi"
+  },
+  {
+   "date": "2028-03-08",
+   "name": "Narasimha Dwadashi",
+   "tithi": "Phalguna, Shukla Dwadashi"
+  },
+  {
+   "date": "2028-03-08",
+   "name": "Budha Pradosh Vrat",
+   "tithi": "Phalguna, Shukla Trayodashi"
+  },
+  {
+   "date": "2028-03-10",
+   "name": "Chhoti Holi",
+   "tithi": "Phalguna, Shukla Purnima"
+  },
+  {
+   "date": "2028-03-10",
+   "name": "Holika Dahan",
+   "tithi": "Phalguna, Shukla Purnima"
+  },
+  {
+   "date": "2028-03-10",
+   "name": "Vasanta Purnima",
+   "tithi": "Phalguna, Shukla Purnima"
+  },
+  {
+   "date": "2028-03-10",
+   "name": "Chaitanya Mahaprabhu Jayanti",
+   "tithi": "Phalguna, Shukla Purnima"
+  },
+  {
+   "date": "2028-03-10",
+   "name": "Dol Purnima",
+   "tithi": "Phalguna, Shukla Purnima"
+  },
+  {
+   "date": "2028-03-10",
+   "name": "Lakshmi Jayanti",
+   "tithi": "Phalguna, Shukla Purnima"
+  },
+  {
+   "date": "2028-03-10",
+   "name": "Phalguna Purnima",
+   "tithi": "Phalguna, Shukla Purnima"
+  },
+  {
+   "date": "2028-03-10",
+   "name": "Savarni Manvadi",
+   "tithi": "Phalguna, Shukla Purnima"
+  },
+  {
+   "date": "2028-03-11",
+   "name": "Chaitra Begins (North)",
+   "tithi": "Chaitra, Krishna Pratipada"
+  },
+  {
+   "date": "2028-03-12",
+   "name": "Bhai Dooj",
+   "tithi": "Chaitra, Krishna Dwitiya"
+  },
+  {
+   "date": "2028-03-12",
+   "name": "Bhratri Dwitiya",
+   "tithi": "Chaitra, Krishna Dwitiya"
+  },
+  {
+   "date": "2028-03-13",
+   "name": "Bhalachandra Sankashti",
+   "tithi": "Chaitra, Krishna Chaturthi"
+  },
+  {
+   "date": "2028-03-14",
+   "name": "Meena Sankranti",
+   "tithi": "Kumbha to Meena transit of Sun"
+  },
+  {
+   "date": "2028-03-14",
+   "name": "Karadaiyan Nombu",
+   "tithi": "based on Tamil calendar"
+  },
+  {
+   "date": "2028-03-15",
+   "name": "Ranga Panchami",
+   "tithi": "Chaitra, Krishna Panchami"
+  },
+  {
+   "date": "2028-03-16",
+   "name": "Sheetala Saptami",
+   "tithi": "Chaitra, Krishna Saptami"
+  },
+  {
+   "date": "2028-03-17",
+   "name": "Sheetala Ashtami",
+   "tithi": "Chaitra, Krishna Ashtami"
+  },
+  {
+   "date": "2028-03-17",
+   "name": "Basoda",
+   "tithi": "Chaitra, Krishna Ashtami"
+  },
+  {
+   "date": "2028-03-17",
+   "name": "Kalashtami",
+   "tithi": "Chaitra, Krishna Ashtami"
+  },
+  {
+   "date": "2028-03-21",
+   "name": "Papamochani Ekadashi",
+   "tithi": "Chaitra, Krishna Ekadashi"
+  },
+  {
+   "date": "2028-03-21",
+   "name": "Krishna Narasimha Dwadashi",
+   "tithi": "Chaitra, Krishna Dwadashi"
+  },
+  {
+   "date": "2028-03-23",
+   "name": "Guru Pradosh Vrat",
+   "tithi": "Chaitra, Krishna Trayodashi"
+  },
+  {
+   "date": "2028-03-24",
+   "name": "Masik Shivaratri",
+   "tithi": "Chaitra, Krishna Chaturdashi"
+  },
+  {
+   "date": "2028-03-25",
+   "name": "Darsha Amavasya",
+   "tithi": "Chaitra, Krishna Amavasya"
+  },
+  {
+   "date": "2028-03-26",
+   "name": "Chaitra Amavasya",
+   "tithi": "Vaishakha, Krishna Amavasya"
+  },
+  {
+   "date": "2028-03-27",
+   "name": "Nutan Varsh Prarambha",
+   "tithi": "Chaitra, Shukla Pratipada"
+  },
+  {
+   "date": "2028-03-27",
+   "name": "Jhulelal Jayanti",
+   "tithi": "Chaitra, Shukla Pratipada/Dwitiya"
+  },
+  {
+   "date": "2028-03-28",
+   "name": "Matsya Jayanti",
+   "tithi": "Chaitra, Shukla Tritiya"
+  },
+  {
+   "date": "2028-03-28",
+   "name": "Swayambhuva Manvadi",
+   "tithi": "Chaitra, Shukla Tritiya"
+  },
+  {
+   "date": "2028-03-30",
+   "name": "Lakshmi Panchami",
+   "tithi": "Chaitra, Shukla Panchami"
+  },
+  {
+   "date": "2028-03-30",
+   "name": "Vasudeva Chaturthi",
+   "tithi": "Chaitra, Shukla Chaturthi"
+  },
+  {
+   "date": "2028-03-31",
+   "name": "Skanda Sashti",
+   "tithi": "Chaitra, Shukla Shashthi"
+  },
+  {
+   "date": "2028-04-01",
+   "name": "Yamuna Chhath",
+   "tithi": "Chaitra, Shukla Shashthi"
+  },
+  {
+   "date": "2028-04-02",
+   "name": "Bhanu Saptami",
+   "tithi": "Chaitra, Shukla Saptami"
+  },
+  {
+   "date": "2028-04-03",
+   "name": "Tara Jayanti",
+   "tithi": "Chaitra, Shukla Navami"
+  },
+  {
+   "date": "2028-04-03",
+   "name": "Ashoka Ashtami Vrat",
+   "tithi": "Chaitra, Shukla Ashtami"
+  },
+  {
+   "date": "2028-04-03",
+   "name": "Masik Durgashtami",
+   "tithi": "Chaitra, Shukla Ashtami"
+  },
+  {
+   "date": "2028-04-04",
+   "name": "Rama Navami (ISKCON)",
+   "tithi": "Chaitra, Shukla Navami"
+  },
+  {
+   "date": "2028-04-04",
+   "name": "Swaminarayan Jayanti",
+   "tithi": "Chaitra, Shukla Navami"
+  },
+  {
+   "date": "2028-04-05",
+   "name": "Kamada Ekadashi",
+   "tithi": "Chaitra, Shukla Ekadashi"
+  },
+  {
+   "date": "2028-04-06",
+   "name": "Vaishnava Kamada Ekadashi",
+   "tithi": "Chaitra, Shukla Ekadashi"
+  },
+  {
+   "date": "2028-04-06",
+   "name": "Vamana Dwadashi",
+   "tithi": "Chaitra, Shukla Dwadashi"
+  },
+  {
+   "date": "2028-04-07",
+   "name": "Shukra Pradosh Vrat",
+   "tithi": "Chaitra, Shukla Trayodashi"
+  },
+  {
+   "date": "2028-04-08",
+   "name": "Panguni Uthiram",
+   "tithi": "Uthiram Nakshatram in Panguni month"
+  },
+  {
+   "date": "2028-04-09",
+   "name": "Chaitra Purnima",
+   "tithi": "Chaitra, Shukla Purnima"
+  },
+  {
+   "date": "2028-04-09",
+   "name": "Swarochisha Manvadi",
+   "tithi": "Chaitra, Shukla Purnima"
+  },
+  {
+   "date": "2028-04-10",
+   "name": "Vaishakha Begins (North)",
+   "tithi": "Vaishakha, Krishna Pratipada"
+  },
+  {
+   "date": "2028-04-12",
+   "name": "Vikata Sankashti",
+   "tithi": "Vaishakha, Krishna Chaturthi"
+  },
+  {
+   "date": "2028-04-13",
+   "name": "Mesha Sankranti",
+   "tithi": "Meena to Mesha transit of Sun"
+  },
+  {
+   "date": "2028-04-13",
+   "name": "Solar New Year",
+   "tithi": "first day of Hindu Solar calendar"
+  },
+  {
+   "date": "2028-04-14",
+   "name": "Pohela Boishakha",
+   "tithi": "first day of Bengali calendar"
+  },
+  {
+   "date": "2028-04-16",
+   "name": "Bhanu Saptami",
+   "tithi": "Vaishakha, Krishna Saptami"
+  },
+  {
+   "date": "2028-04-16",
+   "name": "Kalashtami",
+   "tithi": "Vaishakha, Krishna Ashtami"
+  },
+  {
+   "date": "2028-04-20",
+   "name": "Vallabhacharya Jayanti",
+   "tithi": "Vaishakha, Krishna Ekadashi"
+  },
+  {
+   "date": "2028-04-20",
+   "name": "Varuthini Ekadashi",
+   "tithi": "Vaishakha, Krishna Ekadashi"
+  },
+  {
+   "date": "2028-04-21",
+   "name": "Krishna Vamana Dwadashi",
+   "tithi": "Vaishakha, Krishna Dwadashi"
+  },
+  {
+   "date": "2028-04-22",
+   "name": "Shani Trayodashi",
+   "tithi": "Vaishakha, Krishna Trayodashi"
+  },
+  {
+   "date": "2028-04-22",
+   "name": "Kubjika Jayanti",
+   "tithi": "Vaishakha, Krishna Trayodashi"
+  },
+  {
+   "date": "2028-04-22",
+   "name": "Shani Pradosh Vrat",
+   "tithi": "Vaishakha, Krishna Trayodashi"
+  },
+  {
+   "date": "2028-04-22",
+   "name": "Masik Shivaratri",
+   "tithi": "Vaishakha, Krishna Chaturdashi"
+  },
+  {
+   "date": "2028-04-24",
+   "name": "Somavati Amavasya",
+   "tithi": "Vaishakha, Krishna Amavasya"
+  },
+  {
+   "date": "2028-04-24",
+   "name": "Vaishakha Amavasya",
+   "tithi": "Jyeshtha, Krishna Amavasya"
+  },
+  {
+   "date": "2028-04-25",
+   "name": "Parashara Rishi Jayanti",
+   "tithi": "Vaishakha, Shukla Pratipada"
+  },
+  {
+   "date": "2028-04-27",
+   "name": "Parashurama Jayanti",
+   "tithi": "Vaishakha, Shukla Tritiya"
+  },
+  {
+   "date": "2028-04-27",
+   "name": "Matangi Jayanti",
+   "tithi": "Vaishakha, Shukla Tritiya"
+  },
+  {
+   "date": "2028-04-27",
+   "name": "Treta Yuga Diwas",
+   "tithi": "Vaishakha, Shukla Tritiya"
+  },
+  {
+   "date": "2028-04-28",
+   "name": "Sankarshana Chaturthi",
+   "tithi": "Vaishakha, Shukla Chaturthi"
+  },
+  {
+   "date": "2028-04-29",
+   "name": "Shankaracharya Jayanti",
+   "tithi": "Vaishakha, Shukla Panchami"
+  },
+  {
+   "date": "2028-04-29",
+   "name": "Surdas Jayanti",
+   "tithi": "Vaishakha, Shukla Panchami"
+  },
+  {
+   "date": "2028-04-30",
+   "name": "Ramanuja Jayanti",
+   "tithi": "based on Solar calendar"
+  },
+  {
+   "date": "2028-04-30",
+   "name": "Skanda Sashti",
+   "tithi": "Vaishakha, Shukla Shashthi"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Ganga Saptami",
+   "tithi": "Vaishakha, Shukla Saptami"
+  },
+  {
+   "date": "2028-05-02",
+   "name": "Bagalamukhi Jayanti",
+   "tithi": "Vaishakha, Shukla Ashtami"
+  },
+  {
+   "date": "2028-05-02",
+   "name": "Masik Durgashtami",
+   "tithi": "Vaishakha, Shukla Ashtami"
+  },
+  {
+   "date": "2028-05-03",
+   "name": "Sita Navami",
+   "tithi": "Vaishakha, Shukla Navami"
+  },
+  {
+   "date": "2028-05-04",
+   "name": "Agni Nakshatram Begins",
+   "tithi": "based on Solar calendar"
+  },
+  {
+   "date": "2028-05-04",
+   "name": "Thrissur Pooram",
+   "tithi": "based on Malayalam calendar"
+  },
+  {
+   "date": "2028-05-05",
+   "name": "Siddhilakshmi Jayanti",
+   "tithi": "Vaishakha, Shukla Ekadashi"
+  },
+  {
+   "date": "2028-05-05",
+   "name": "Mohini Ekadashi",
+   "tithi": "Vaishakha, Shukla Ekadashi"
+  },
+  {
+   "date": "2028-05-05",
+   "name": "Parashurama Dwadashi",
+   "tithi": "Vaishakha, Shukla Dwadashi"
+  },
+  {
+   "date": "2028-05-06",
+   "name": "Shani Trayodashi",
+   "tithi": "Vaishakha, Shukla Trayodashi"
+  },
+  {
+   "date": "2028-05-06",
+   "name": "Shani Pradosh Vrat",
+   "tithi": "Vaishakha, Shukla Trayodashi"
+  },
+  {
+   "date": "2028-05-07",
+   "name": "Narasimha Jayanti",
+   "tithi": "Vaishakha, Shukla Chaturdashi"
+  },
+  {
+   "date": "2028-05-07",
+   "name": "Chhinnamasta Jayanti",
+   "tithi": "Vaishakha, Shukla Chaturdashi"
+  },
+  {
+   "date": "2028-05-08",
+   "name": "Kurma Jayanti",
+   "tithi": "Vaishakha, Shukla Purnima"
+  },
+  {
+   "date": "2028-05-08",
+   "name": "Buddha Purnima",
+   "tithi": "Vaishakha, Shukla Purnima"
+  },
+  {
+   "date": "2028-05-08",
+   "name": "Chandika Jayanti",
+   "tithi": "Vaishakha, Shukla Purnima"
+  },
+  {
+   "date": "2028-05-08",
+   "name": "Chitra Pournami",
+   "tithi": "based on Solar calendar"
+  },
+  {
+   "date": "2028-05-08",
+   "name": "Vaishakha Purnima",
+   "tithi": "Vaishakha, Shukla Purnima"
+  },
+  {
+   "date": "2028-05-09",
+   "name": "Narada Jayanti",
+   "tithi": "Jyeshtha, Krishna Pratipada"
+  },
+  {
+   "date": "2028-05-09",
+   "name": "Jyeshtha Begins (North)",
+   "tithi": "Jyeshtha, Krishna Pratipada"
+  },
+  {
+   "date": "2028-05-11",
+   "name": "Ekadanta Sankashti",
+   "tithi": "Jyeshtha, Krishna Chaturthi"
+  },
+  {
+   "date": "2028-05-14",
+   "name": "Vrishabha Sankranti",
+   "tithi": "Mesha to Vrishabha transit of Sun"
+  },
+  {
+   "date": "2028-05-16",
+   "name": "Kalashtami",
+   "tithi": "Jyeshtha, Krishna Ashtami"
+  },
+  {
+   "date": "2028-05-19",
+   "name": "Hanuman Jayanti (Telugu)",
+   "tithi": "Jyeshtha, Krishna Dashami"
+  },
+  {
+   "date": "2028-05-20",
+   "name": "Apara Ekadashi",
+   "tithi": "Jyeshtha, Krishna Ekadashi"
+  },
+  {
+   "date": "2028-05-20",
+   "name": "Krishna Parashurama Dwadashi",
+   "tithi": "Jyeshtha, Krishna Dwadashi"
+  },
+  {
+   "date": "2028-05-21",
+   "name": "Ravi Pradosh Vrat",
+   "tithi": "Jyeshtha, Krishna Trayodashi"
+  },
+  {
+   "date": "2028-05-22",
+   "name": "Masik Shivaratri",
+   "tithi": "Jyeshtha, Krishna Chaturdashi"
+  },
+  {
+   "date": "2028-05-23",
+   "name": "Darsha Amavasya",
+   "tithi": "Jyeshtha, Krishna Amavasya"
+  },
+  {
+   "date": "2028-05-24",
+   "name": "Vat Savitri Vrat",
+   "tithi": "Jyeshtha, Krishna Amavasya"
+  },
+  {
+   "date": "2028-05-24",
+   "name": "Shani Jayanti",
+   "tithi": "Jyeshtha, Krishna Amavasya"
+  },
+  {
+   "date": "2028-05-24",
+   "name": "Jyeshtha Amavasya",
+   "tithi": "Ashadha, Krishna Amavasya"
+  },
+  {
+   "date": "2028-05-27",
+   "name": "Pradyumna Chaturthi",
+   "tithi": "Jyeshtha, Shukla Chaturthi"
+  },
+  {
+   "date": "2028-05-28",
+   "name": "Agni Nakshatram Ends",
+   "tithi": "based on Solar calendar"
+  },
+  {
+   "date": "2028-05-29",
+   "name": "Jamai Shashti",
+   "tithi": "Jyeshtha, Shukla Shashthi"
+  },
+  {
+   "date": "2028-05-29",
+   "name": "Skanda Sashti",
+   "tithi": "Jyeshtha, Shukla Shashthi"
+  },
+  {
+   "date": "2028-05-31",
+   "name": "Dhumavati Jayanti",
+   "tithi": "Jyeshtha, Shukla Ashtami"
+  },
+  {
+   "date": "2028-05-31",
+   "name": "Masik Durgashtami",
+   "tithi": "Jyeshtha, Shukla Ashtami"
+  },
+  {
+   "date": "2028-06-01",
+   "name": "Mahesh Navami",
+   "tithi": "Jyeshtha, Shukla Navami"
+  },
+  {
+   "date": "2028-06-03",
+   "name": "Gayatri Jayanti",
+   "tithi": "Jyeshtha, Shukla Ekadashi"
+  },
+  {
+   "date": "2028-06-03",
+   "name": "Nirjala Ekadashi",
+   "tithi": "Jyeshtha, Shukla Ekadashi"
+  },
+  {
+   "date": "2028-06-04",
+   "name": "Ramalakshmana Dwadashi",
+   "tithi": "Jyeshtha, Shukla Dwadashi"
+  },
+  {
+   "date": "2028-06-04",
+   "name": "Ravi Pradosh Vrat",
+   "tithi": "Jyeshtha, Shukla Trayodashi"
+  },
+  {
+   "date": "2028-06-05",
+   "name": "Vaikasi Visakam",
+   "tithi": "Vrishabha Masam, Vishakha Nakshatra"
+  },
+  {
+   "date": "2028-06-06",
+   "name": "Vat Purnima Vrat",
+   "tithi": "Jyeshtha, Shukla Purnima"
+  },
+  {
+   "date": "2028-06-06",
+   "name": "Jyeshtha Purnima Vrat",
+   "tithi": "Jyeshtha, Shukla Purnima"
+  },
+  {
+   "date": "2028-06-07",
+   "name": "Kabirdas Jayanti",
+   "tithi": "Jyeshtha, Shukla Purnima"
+  },
+  {
+   "date": "2028-06-07",
+   "name": "Batuka Bhairavi Jayanti",
+   "tithi": "Jyeshtha, Shukla Purnima"
+  },
+  {
+   "date": "2028-06-07",
+   "name": "Jyeshtha Purnima",
+   "tithi": "Jyeshtha, Shukla Purnima"
+  },
+  {
+   "date": "2028-06-07",
+   "name": "Vaivaswata Manvadi",
+   "tithi": "Jyeshtha, Shukla Purnima"
+  },
+  {
+   "date": "2028-06-08",
+   "name": "Ashadha Begins (North)",
+   "tithi": "Ashadha, Krishna Pratipada"
+  },
+  {
+   "date": "2028-06-10",
+   "name": "Krishnapingala Sankashti",
+   "tithi": "Ashadha, Krishna Chaturthi"
+  },
+  {
+   "date": "2028-06-15",
+   "name": "Mithuna Sankranti",
+   "tithi": "Vrishabha to Mithuna transit of Sun"
+  },
+  {
+   "date": "2028-06-15",
+   "name": "Kalashtami",
+   "tithi": "Ashadha, Krishna Ashtami"
+  },
+  {
+   "date": "2028-06-18",
+   "name": "Yogini Ekadashi",
+   "tithi": "Ashadha, Krishna Ekadashi"
+  },
+  {
+   "date": "2028-06-19",
+   "name": "Krishna Ramalakshmana Dwadashi",
+   "tithi": "Ashadha, Krishna Dwadashi"
+  },
+  {
+   "date": "2028-06-20",
+   "name": "Bhauma Pradosh Vrat",
+   "tithi": "Ashadha, Krishna Trayodashi"
+  },
+  {
+   "date": "2028-06-21",
+   "name": "Masik Shivaratri",
+   "tithi": "Ashadha, Krishna Chaturdashi"
+  },
+  {
+   "date": "2028-06-22",
+   "name": "Ashadha Amavasya",
+   "tithi": "Shravana, Krishna Amavasya"
+  },
+  {
+   "date": "2028-06-23",
+   "name": "Ashadha Navratri",
+   "tithi": "Ashadha, Shukla Pratipada"
+  },
+  {
+   "date": "2028-06-26",
+   "name": "Aniruddha Chaturthi",
+   "tithi": "Ashadha, Shukla Chaturthi"
+  },
+  {
+   "date": "2028-06-27",
+   "name": "Skanda Sashti",
+   "tithi": "Ashadha, Shukla Shashthi"
+  },
+  {
+   "date": "2028-06-29",
+   "name": "Parvati Jayanti",
+   "tithi": "Ashadha, Shukla Ashtami"
+  },
+  {
+   "date": "2028-06-29",
+   "name": "Masik Durgashtami",
+   "tithi": "Ashadha, Shukla Ashtami"
+  },
+  {
+   "date": "2028-06-30",
+   "name": "Bhadali Navami",
+   "tithi": "Ashadha, Shukla Navami"
+  },
+  {
+   "date": "2028-07-01",
+   "name": "Asha Dashami Vrat",
+   "tithi": "Ashadha, Shukla Dashami"
+  },
+  {
+   "date": "2028-07-01",
+   "name": "Raivata Manvadi",
+   "tithi": "Ashadha, Shukla Dashami"
+  },
+  {
+   "date": "2028-07-02",
+   "name": "Gauri Vrat Begins",
+   "tithi": "Ashadha, Shukla Dwadashi"
+  },
+  {
+   "date": "2028-07-03",
+   "name": "Vasudeva Dwadashi",
+   "tithi": "Ashadha, Shukla Dwadashi"
+  },
+  {
+   "date": "2028-07-04",
+   "name": "Jayaparvati Vrat Begins",
+   "tithi": "Ashadha, Shukla Trayodashi"
+  },
+  {
+   "date": "2028-07-04",
+   "name": "Bhauma Pradosh Vrat",
+   "tithi": "Ashadha, Shukla Trayodashi"
+  },
+  {
+   "date": "2028-07-06",
+   "name": "Kokila Vrat",
+   "tithi": "Ashadha, Shukla Purnima"
+  },
+  {
+   "date": "2028-07-06",
+   "name": "Gauri Vrat Ends",
+   "tithi": "Ashadha, Shukla Purnima"
+  },
+  {
+   "date": "2028-07-06",
+   "name": "Dakshinamurti Jayanti",
+   "tithi": "Ashadha, Shukla Purnima"
+  },
+  {
+   "date": "2028-07-06",
+   "name": "Chandra Grahan (Anshika)",
+   "tithi": "occurs during Purnima"
+  },
+  {
+   "date": "2028-07-06",
+   "name": "Ashadha Purnima",
+   "tithi": "Ashadha, Shukla Purnima"
+  },
+  {
+   "date": "2028-07-06",
+   "name": "Chakshusha Manvadi",
+   "tithi": "Ashadha, Shukla Purnima"
+  },
+  {
+   "date": "2028-07-07",
+   "name": "Shravana Begins (North)",
+   "tithi": "Shravana, Krishna Pratipada"
+  },
+  {
+   "date": "2028-07-09",
+   "name": "Jayaparvati Vrat Ends",
+   "tithi": "Shravana, Krishna Tritiya"
+  },
+  {
+   "date": "2028-07-10",
+   "name": "First Shravan Somwar Vrat",
+   "tithi": "First Monday in Shravana"
+  },
+  {
+   "date": "2028-07-10",
+   "name": "Gajanana Sankashti",
+   "tithi": "Shravana, Krishna Chaturthi"
+  },
+  {
+   "date": "2028-07-11",
+   "name": "First Mangala Gauri Vrat",
+   "tithi": "First Tuesday in Shravana"
+  },
+  {
+   "date": "2028-07-14",
+   "name": "Kalashtami",
+   "tithi": "Shravana, Krishna Ashtami"
+  },
+  {
+   "date": "2028-07-16",
+   "name": "Karka Sankranti",
+   "tithi": "Mithuna to Karka transit of Sun"
+  },
+  {
+   "date": "2028-07-17",
+   "name": "Second Shravan Somwar Vrat",
+   "tithi": "Second Monday in Shravana"
+  },
+  {
+   "date": "2028-07-18",
+   "name": "Second Mangala Gauri Vrat",
+   "tithi": "Second Tuesday in Shravana"
+  },
+  {
+   "date": "2028-07-18",
+   "name": "Kamika Ekadashi",
+   "tithi": "Shravana, Krishna Ekadashi"
+  },
+  {
+   "date": "2028-07-18",
+   "name": "Krishna Vasudeva Dwadashi",
+   "tithi": "Shravana, Krishna Dwadashi"
+  },
+  {
+   "date": "2028-07-19",
+   "name": "Budha Pradosh Vrat",
+   "tithi": "Shravana, Krishna Trayodashi"
+  },
+  {
+   "date": "2028-07-20",
+   "name": "Sawan Shivaratri",
+   "tithi": "Shravana, Krishna Chaturdashi"
+  },
+  {
+   "date": "2028-07-21",
+   "name": "Aadi Amavasai",
+   "tithi": "based on Tamil calendar"
+  },
+  {
+   "date": "2028-07-21",
+   "name": "Darsha Amavasya",
+   "tithi": "Shravana, Krishna Amavasya"
+  },
+  {
+   "date": "2028-07-22",
+   "name": "Hariyali Amavasya",
+   "tithi": "Shravana, Krishna Amavasya"
+  },
+  {
+   "date": "2028-07-22",
+   "name": "Surya Grahan (Purna)",
+   "tithi": "occurs during Amavasya"
+  },
+  {
+   "date": "2028-07-22",
+   "name": "Shravana Amavasya",
+   "tithi": "Bhadrapada, Krishna Amavasya"
+  },
+  {
+   "date": "2028-07-24",
+   "name": "Third Shravan Somwar Vrat",
+   "tithi": "Third Monday in Shravana"
+  },
+  {
+   "date": "2028-07-25",
+   "name": "Third Mangala Gauri Vrat",
+   "tithi": "Third Tuesday in Shravana"
+  },
+  {
+   "date": "2028-07-25",
+   "name": "Andal Jayanthi",
+   "tithi": "based on Tamil calendar"
+  },
+  {
+   "date": "2028-07-25",
+   "name": "Durva Ganapati Chaturthi",
+   "tithi": "Shravana, Shukla Chaturthi"
+  },
+  {
+   "date": "2028-07-26",
+   "name": "Kalki Jayanti",
+   "tithi": "Shravana, Shukla Shashthi"
+  },
+  {
+   "date": "2028-07-26",
+   "name": "Skanda Sashti",
+   "tithi": "Shravana, Shukla Shashthi"
+  },
+  {
+   "date": "2028-07-28",
+   "name": "Tulsidas Jayanti",
+   "tithi": "Shravana, Shukla Saptami"
+  },
+  {
+   "date": "2028-07-29",
+   "name": "Masik Durgashtami",
+   "tithi": "Shravana, Shukla Ashtami"
+  },
+  {
+   "date": "2028-07-31",
+   "name": "Fourth Shravan Somwar Vrat",
+   "tithi": "Fourth Monday in Shravana"
+  },
+  {
+   "date": "2028-08-01",
+   "name": "Fourth Mangala Gauri Vrat",
+   "tithi": "Fourth Tuesday in Shravana"
+  },
+  {
+   "date": "2028-08-01",
+   "name": "Shravana Putrada Ekadashi",
+   "tithi": "Shravana, Shukla Ekadashi"
+  },
+  {
+   "date": "2028-08-01",
+   "name": "Damodara Dwadashi",
+   "tithi": "Shravana, Shukla Dwadashi"
+  },
+  {
+   "date": "2028-08-02",
+   "name": "Aadi Perukku",
+   "tithi": "18th day of Tamil Aadi Masam"
+  },
+  {
+   "date": "2028-08-02",
+   "name": "Budha Pradosh Vrat",
+   "tithi": "Shravana, Shukla Trayodashi"
+  },
+  {
+   "date": "2028-08-04",
+   "name": "Hayagriva Jayanti",
+   "tithi": "Shravana, Shukla Purnima"
+  },
+  {
+   "date": "2028-08-04",
+   "name": "Shravana Purnima Vrat",
+   "tithi": "Shravana, Shukla Purnima"
+  },
+  {
+   "date": "2028-08-05",
+   "name": "Gayatri Jayanti",
+   "tithi": "Shravana, Shukla Purnima"
+  },
+  {
+   "date": "2028-08-05",
+   "name": "Rigveda Upakarma"
+  },
+  {
+   "date": "2028-08-05",
+   "name": "Yajurveda Upakarma"
+  },
+  {
+   "date": "2028-08-05",
+   "name": "Narali Purnima",
+   "tithi": "Shravana, Shukla Purnima"
+  },
+  {
+   "date": "2028-08-05",
+   "name": "Shravana Purnima",
+   "tithi": "Shravana, Shukla Purnima"
+  },
+  {
+   "date": "2028-08-06",
+   "name": "Gayatri Japam"
+  },
+  {
+   "date": "2028-08-06",
+   "name": "Bhadrapada Begins (North)",
+   "tithi": "Bhadrapada, Krishna Pratipada"
+  },
+  {
+   "date": "2028-08-08",
+   "name": "Kajari Teej",
+   "tithi": "Bhadrapada, Krishna Tritiya"
+  },
+  {
+   "date": "2028-08-08",
+   "name": "Maha Sangada Hara Chathurti",
+   "tithi": "Bhadrapada, Krishna Chaturthi"
+  },
+  {
+   "date": "2028-08-08",
+   "name": "Heramba Sankashti",
+   "tithi": "Bhadrapada, Krishna Chaturthi"
+  },
+  {
+   "date": "2028-08-09",
+   "name": "Bahula Chaturthi",
+   "tithi": "Bhadrapada, Krishna Chaturthi"
+  },
+  {
+   "date": "2028-08-10",
+   "name": "Nag Pancham",
+   "tithi": "Bhadrapada, Krishna Panchami"
+  },
+  {
+   "date": "2028-08-11",
+   "name": "Hala Shashthi",
+   "tithi": "Bhadrapada, Krishna Shashthi"
+  },
+  {
+   "date": "2028-08-11",
+   "name": "Randhan Chhath",
+   "tithi": "Bhadrapada, Krishna Shashthi"
+  },
+  {
+   "date": "2028-08-12",
+   "name": "Shitala Satam",
+   "tithi": "Bhadrapada, Krishna Saptami"
+  },
+  {
+   "date": "2028-08-13",
+   "name": "Kali Jayanti",
+   "tithi": "Bhadrapada, Krishna Ashtami"
+  },
+  {
+   "date": "2028-08-13",
+   "name": "Vindhyavasini Jayanti",
+   "tithi": "Bhadrapada, Krishna Ashtami"
+  },
+  {
+   "date": "2028-08-13",
+   "name": "Kalashtami",
+   "tithi": "Bhadrapada, Krishna Ashtami"
+  },
+  {
+   "date": "2028-08-13",
+   "name": "Indra Savarni Manvadi",
+   "tithi": "Bhadrapada, Krishna Ashtami"
+  },
+  {
+   "date": "2028-08-14",
+   "name": "Dahi Handi",
+   "tithi": "Bhadrapada, Krishna Navami"
+  },
+  {
+   "date": "2028-08-14",
+   "name": "Shri Goga Navami",
+   "tithi": "Bhadrapada, Krishna Navami"
+  },
+  {
+   "date": "2028-08-16",
+   "name": "Simha Sankranti",
+   "tithi": "Karka to Simha transit of Sun"
+  },
+  {
+   "date": "2028-08-16",
+   "name": "Aja Ekadashi",
+   "tithi": "Bhadrapada, Krishna Ekadashi"
+  },
+  {
+   "date": "2028-08-17",
+   "name": "Bachha Baras Dwadashi",
+   "tithi": "Bhadrapada, Krishna Dwadashi"
+  },
+  {
+   "date": "2028-08-17",
+   "name": "Malayalam New Year",
+   "tithi": "first day of Chingam Masam"
+  },
+  {
+   "date": "2028-08-17",
+   "name": "Vaishnava Aja Ekadashi",
+   "tithi": "Bhadrapada, Krishna Ekadashi"
+  },
+  {
+   "date": "2028-08-17",
+   "name": "Krishna Damodara Dwadashi",
+   "tithi": "Bhadrapada, Krishna Dwadashi"
+  },
+  {
+   "date": "2028-08-18",
+   "name": "Shukra Pradosh Vrat",
+   "tithi": "Bhadrapada, Krishna Trayodashi"
+  },
+  {
+   "date": "2028-08-18",
+   "name": "Masik Shivaratri",
+   "tithi": "Bhadrapada, Krishna Chaturdashi"
+  },
+  {
+   "date": "2028-08-19",
+   "name": "Pithori Amavasya",
+   "tithi": "Bhadrapada, Krishna Amavasya"
+  },
+  {
+   "date": "2028-08-20",
+   "name": "Pola",
+   "tithi": "Bhadrapada, Krishna Amavasya"
+  },
+  {
+   "date": "2028-08-20",
+   "name": "Vrishabhotsava",
+   "tithi": "Bhadrapada, Krishna Amavasya"
+  },
+  {
+   "date": "2028-08-20",
+   "name": "Bhadrapada Amavasya",
+   "tithi": "Ashwina, Krishna Amavasya"
+  },
+  {
+   "date": "2028-08-20",
+   "name": "Daiva Savarni Manvadi",
+   "tithi": "Bhadrapada, Krishna Amavasya"
+  },
+  {
+   "date": "2028-08-22",
+   "name": "Varaha Jayanti",
+   "tithi": "Bhadrapada, Shukla Tritiya"
+  },
+  {
+   "date": "2028-08-22",
+   "name": "Gowri Habba",
+   "tithi": "Bhadrapada, Shukla Tritiya"
+  },
+  {
+   "date": "2028-08-22",
+   "name": "Rudra Savarni Manvadi",
+   "tithi": "Bhadrapada, Shukla Tritiya"
+  },
+  {
+   "date": "2028-08-23",
+   "name": "Samaveda Upakarma"
+  },
+  {
+   "date": "2028-08-23",
+   "name": "Kerala Vinayaka Chaturthi",
+   "tithi": "Chingam, Shukla Chaturthi"
+  },
+  {
+   "date": "2028-08-23",
+   "name": "Siddhivinayaka Chaturthi",
+   "tithi": "Bhadrapada, Shukla Chaturthi"
+  },
+  {
+   "date": "2028-08-24",
+   "name": "Rishi Panchami",
+   "tithi": "Bhadrapada, Shukla Panchami"
+  },
+  {
+   "date": "2028-08-25",
+   "name": "Balarama Jayanti",
+   "tithi": "Bhadrapada, Shukla Shashthi"
+  },
+  {
+   "date": "2028-08-25",
+   "name": "Skanda Sashti",
+   "tithi": "Bhadrapada, Shukla Shashthi"
+  },
+  {
+   "date": "2028-08-26",
+   "name": "Lalita Saptami",
+   "tithi": "Bhadrapada, Shukla Saptami"
+  },
+  {
+   "date": "2028-08-27",
+   "name": "Radha Ashtami",
+   "tithi": "Bhadrapada, Shukla Ashtami"
+  },
+  {
+   "date": "2028-08-27",
+   "name": "Mahalakshmi Vrat Begins",
+   "tithi": "Bhadrapada, Shukla Ashtami"
+  },
+  {
+   "date": "2028-08-27",
+   "name": "Durva Ashtami",
+   "tithi": "Bhadrapada, Shukla Ashtami"
+  },
+  {
+   "date": "2028-08-27",
+   "name": "Jyeshtha Gauri Avahana"
+  },
+  {
+   "date": "2028-08-27",
+   "name": "Dadhichi Jayanti",
+   "tithi": "Bhadrapada, Shukla Ashtami"
+  },
+  {
+   "date": "2028-08-27",
+   "name": "Masik Durgashtami",
+   "tithi": "Bhadrapada, Shukla Ashtami"
+  },
+  {
+   "date": "2028-08-28",
+   "name": "Jyeshtha Gauri Puja"
+  },
+  {
+   "date": "2028-08-29",
+   "name": "Jyeshtha Gauri Visarjana"
+  },
+  {
+   "date": "2028-08-29",
+   "name": "Dashavatara Vrat",
+   "tithi": "Bhadrapada, Shukla Dashami"
+  },
+  {
+   "date": "2028-08-30",
+   "name": "Parsva Ekadashi",
+   "tithi": "Bhadrapada, Shukla Ekadashi"
+  },
+  {
+   "date": "2028-08-31",
+   "name": "Vamana Jayanti",
+   "tithi": "Bhadrapada, Shukla Dwadashi"
+  },
+  {
+   "date": "2028-08-31",
+   "name": "Bhuvaneshvari Jayanti",
+   "tithi": "Bhadrapada, Shukla Dwadashi"
+  },
+  {
+   "date": "2028-08-31",
+   "name": "Kalki Dwadashi",
+   "tithi": "Bhadrapada, Shukla Dwadashi"
+  },
+  {
+   "date": "2028-09-01",
+   "name": "Shukra Pradosh Vrat",
+   "tithi": "Bhadrapada, Shukla Trayodashi"
+  },
+  {
+   "date": "2028-09-02",
+   "name": "Ganesh Visarjan",
+   "tithi": "Bhadrapada, Shukla Chaturdashi"
+  },
+  {
+   "date": "2028-09-02",
+   "name": "Anant Chaturdashi",
+   "tithi": "Bhadrapada, Shukla Chaturdashi"
+  },
+  {
+   "date": "2028-09-03",
+   "name": "Purnima Shraddha",
+   "tithi": "Bhadrapada, Shukla Purnima"
+  },
+  {
+   "date": "2028-09-03",
+   "name": "Bhadrapada Purnima",
+   "tithi": "Bhadrapada, Shukla Purnima"
+  },
+  {
+   "date": "2028-09-04",
+   "name": "Pitrupaksha Begins",
+   "tithi": "Ashwina, Krishna Pratipada"
+  },
+  {
+   "date": "2028-09-04",
+   "name": "Pratipada Shraddha",
+   "tithi": "Ashwina, Krishna Pratipada"
+  },
+  {
+   "date": "2028-09-04",
+   "name": "Ashwina Begins (North)",
+   "tithi": "Ashwina, Krishna Pratipada"
+  },
+  {
+   "date": "2028-09-04",
+   "name": "Agastya Arghya",
+   "tithi": "based on Astronomy calculations"
+  },
+  {
+   "date": "2028-09-05",
+   "name": "Dwitiya Shraddha",
+   "tithi": "Ashwina, Krishna Dwitiya"
+  },
+  {
+   "date": "2028-09-06",
+   "name": "Tritiya Shraddha",
+   "tithi": "Ashwina, Krishna Tritiya"
+  },
+  {
+   "date": "2028-09-07",
+   "name": "Chaturthi Shraddha",
+   "tithi": "Ashwina, Krishna Chaturthi"
+  },
+  {
+   "date": "2028-09-07",
+   "name": "Vighnaraja Sankashti",
+   "tithi": "Ashwina, Krishna Chaturthi"
+  },
+  {
+   "date": "2028-09-09",
+   "name": "Panchami Shraddha",
+   "tithi": "Ashwina, Krishna Panchami"
+  },
+  {
+   "date": "2028-09-09",
+   "name": "Maha Bharani",
+   "tithi": "Ashwina, Bharani Nakshatra"
+  },
+  {
+   "date": "2028-09-10",
+   "name": "Shashthi Shraddha",
+   "tithi": "Ashwina, Krishna Shashthi"
+  },
+  {
+   "date": "2028-09-11",
+   "name": "Saptami Shraddha",
+   "tithi": "Ashwina, Krishna Saptami"
+  },
+  {
+   "date": "2028-09-11",
+   "name": "Mahalakshmi Vrat Ends",
+   "tithi": "Ashwina, Krishna Ashtami"
+  },
+  {
+   "date": "2028-09-11",
+   "name": "Ashtami Rohini",
+   "tithi": "based on Solar calendar"
+  },
+  {
+   "date": "2028-09-11",
+   "name": "Kalashtami",
+   "tithi": "Ashwina, Krishna Ashtami"
+  },
+  {
+   "date": "2028-09-12",
+   "name": "Ashtami Shraddha",
+   "tithi": "Ashwina, Krishna Ashtami"
+  },
+  {
+   "date": "2028-09-12",
+   "name": "Jivitputrika Vrat",
+   "tithi": "Ashwina, Krishna Ashtami"
+  },
+  {
+   "date": "2028-09-13",
+   "name": "Navami Shraddha",
+   "tithi": "Ashwina, Krishna Navami"
+  },
+  {
+   "date": "2028-09-14",
+   "name": "Dashami Shraddha",
+   "tithi": "Ashwina, Krishna Dashami"
+  },
+  {
+   "date": "2028-09-15",
+   "name": "Ekadashi Shraddha",
+   "tithi": "Ashwina, Krishna Ekadashi"
+  },
+  {
+   "date": "2028-09-15",
+   "name": "Dwadashi Shraddha",
+   "tithi": "Ashwina, Krishna Dwadashi"
+  },
+  {
+   "date": "2028-09-15",
+   "name": "Indira Ekadashi",
+   "tithi": "Ashwina, Krishna Ekadashi"
+  },
+  {
+   "date": "2028-09-15",
+   "name": "Krishna Kalki Dwadashi",
+   "tithi": "Ashwina, Krishna Dwadashi"
+  },
+  {
+   "date": "2028-09-16",
+   "name": "Shani Trayodashi",
+   "tithi": "Ashwina, Krishna Trayodashi"
+  },
+  {
+   "date": "2028-09-16",
+   "name": "Trayodashi Shraddha",
+   "tithi": "Ashwina, Krishna Trayodashi"
+  },
+  {
+   "date": "2028-09-16",
+   "name": "Vishwakarma Puja",
+   "tithi": "on Kanya Sankranti day"
+  },
+  {
+   "date": "2028-09-16",
+   "name": "Kanya Sankranti",
+   "tithi": "Simha to Kanya transit of Sun"
+  },
+  {
+   "date": "2028-09-16",
+   "name": "Shani Pradosh Vrat",
+   "tithi": "Ashwina, Krishna Trayodashi"
+  },
+  {
+   "date": "2028-09-16",
+   "name": "Kali Yuga Diwas",
+   "tithi": "Ashwina, Krishna Trayodashi"
+  },
+  {
+   "date": "2028-09-17",
+   "name": "Chaturdashi Shraddha",
+   "tithi": "Ashwina, Krishna Chaturdashi"
+  },
+  {
+   "date": "2028-09-17",
+   "name": "Magha Shraddha",
+   "tithi": "Ashwina, Magha Nakshatra"
+  },
+  {
+   "date": "2028-09-17",
+   "name": "Masik Shivaratri",
+   "tithi": "Ashwina, Krishna Chaturdashi"
+  },
+  {
+   "date": "2028-09-18",
+   "name": "Ashwina Amavasya",
+   "tithi": "Kartika, Krishna Amavasya"
+  },
+  {
+   "date": "2028-09-19",
+   "name": "Maharaja Agrasen Jayanti",
+   "tithi": "Ashwina, Shukla Pratipada"
+  },
+  {
+   "date": "2028-09-21",
+   "name": "Kapardisha Chaturthi",
+   "tithi": "Ashwina, Shukla Chaturthi"
+  },
+  {
+   "date": "2028-09-22",
+   "name": "Upang Lalita Vrat",
+   "tithi": "Ashwina, Shukla Panchami"
+  },
+  {
+   "date": "2028-09-23",
+   "name": "Bilva Nimantran",
+   "tithi": "Ashwina, Shukla Shashthi"
+  },
+  {
+   "date": "2028-09-23",
+   "name": "Akal Bodhon",
+   "tithi": "Ashwina, Shukla Shashthi"
+  },
+  {
+   "date": "2028-09-23",
+   "name": "Skanda Sashti",
+   "tithi": "Ashwina, Shukla Shashthi"
+  },
+  {
+   "date": "2028-09-24",
+   "name": "Navpatrika Puja",
+   "tithi": "Ashwina, Shukla Saptami"
+  },
+  {
+   "date": "2028-09-25",
+   "name": "Saraswati Avahan",
+   "tithi": "Ashwina, Mula Nakshatra"
+  },
+  {
+   "date": "2028-09-26",
+   "name": "Saraswati Puja",
+   "tithi": "Ashwina, Purva Ashadha Nakshatra"
+  },
+  {
+   "date": "2028-09-26",
+   "name": "Durga Ashtami",
+   "tithi": "Ashwina, Shukla Ashtami"
+  },
+  {
+   "date": "2028-09-26",
+   "name": "Sandhi Puja",
+   "tithi": "Ashwina, Shukla Ashtami"
+  },
+  {
+   "date": "2028-09-26",
+   "name": "Maha Navami",
+   "tithi": "Ashwina, Shukla Navami"
+  },
+  {
+   "date": "2028-09-26",
+   "name": "Daksha Savarni Manvadi",
+   "tithi": "Ashwina, Shukla Navami"
+  },
+  {
+   "date": "2028-09-27",
+   "name": "Saraswati Balidan",
+   "tithi": "Ashwina, Uttara Ashadha Nakshatra"
+  },
+  {
+   "date": "2028-09-27",
+   "name": "Ayudha Puja",
+   "tithi": "Ashwina, Shukla Navami"
+  },
+  {
+   "date": "2028-09-27",
+   "name": "Durga Balidan",
+   "tithi": "Ashwina, Shukla Navami"
+  },
+  {
+   "date": "2028-09-27",
+   "name": "Bengal Maha Navami",
+   "tithi": "Ashwina, Shukla Navami"
+  },
+  {
+   "date": "2028-09-27",
+   "name": "South Saraswati Puja",
+   "tithi": "Ashwina, Shukla Navami"
+  },
+  {
+   "date": "2028-09-27",
+   "name": "Aparajita Jayanti",
+   "tithi": "Ashwina, Shukla Dashami"
+  },
+  {
+   "date": "2028-09-28",
+   "name": "Saraswati Visarjan",
+   "tithi": "Ashwina, Shravana Nakshatra"
+  },
+  {
+   "date": "2028-09-28",
+   "name": "Durga Visarjan",
+   "tithi": "Ashwina, Shukla Dashami"
+  },
+  {
+   "date": "2028-09-28",
+   "name": "Bengal Vijayadashami",
+   "tithi": "Ashwina, Shukla Dashami"
+  },
+  {
+   "date": "2028-09-28",
+   "name": "Vidyarambham Day",
+   "tithi": "Ashwina, Shukla Dashami"
+  },
+  {
+   "date": "2028-09-28",
+   "name": "Madhvacharya Jayanti",
+   "tithi": "Ashwina, Shukla Dashami"
+  },
+  {
+   "date": "2028-09-28",
+   "name": "Kashi Bharat Milap",
+   "tithi": "next day of Dussehra"
+  },
+  {
+   "date": "2028-09-29",
+   "name": "Papankusha Ekadashi",
+   "tithi": "Ashwina, Shukla Ekadashi"
+  },
+  {
+   "date": "2028-09-29",
+   "name": "Padmanabha Dwadashi",
+   "tithi": "Ashwina, Shukla Dwadashi"
+  },
+  {
+   "date": "2028-09-30",
+   "name": "Shani Trayodashi",
+   "tithi": "Ashwina, Shukla Trayodashi"
+  },
+  {
+   "date": "2028-09-30",
+   "name": "Shani Pradosh Vrat",
+   "tithi": "Ashwina, Shukla Trayodashi"
+  },
+  {
+   "date": "2028-10-03",
+   "name": "Valmiki Jayanti",
+   "tithi": "Ashwina, Shukla Purnima"
+  },
+  {
+   "date": "2028-10-03",
+   "name": "Meerabai Jayanti",
+   "tithi": "Ashwina, Shukla Purnima"
+  },
+  {
+   "date": "2028-10-03",
+   "name": "Ashwina Purnima",
+   "tithi": "Ashwina, Shukla Purnima"
+  },
+  {
+   "date": "2028-10-04",
+   "name": "Kartika Begins (North)",
+   "tithi": "Kartika, Krishna Pratipada"
+  },
+  {
+   "date": "2028-10-06",
+   "name": "Atla Tadde",
+   "tithi": "Kartika, Krishna Tritiya"
+  },
+  {
+   "date": "2028-10-07",
+   "name": "Vakratunda Sankashti",
+   "tithi": "Kartika, Krishna Chaturthi"
+  },
+  {
+   "date": "2028-10-11",
+   "name": "Ahoi Ashtami",
+   "tithi": "Kartika, Krishna Ashtami"
+  },
+  {
+   "date": "2028-10-11",
+   "name": "Radha Kunda Snan",
+   "tithi": "Kartika, Krishna Ashtami"
+  },
+  {
+   "date": "2028-10-11",
+   "name": "Kalashtami",
+   "tithi": "Kartika, Krishna Ashtami"
+  },
+  {
+   "date": "2028-10-14",
+   "name": "Rama Ekadashi",
+   "tithi": "Kartika, Krishna Ekadashi"
+  },
+  {
+   "date": "2028-10-15",
+   "name": "Govatsa Dwadashi",
+   "tithi": "Kartika, Krishna Dwadashi"
+  },
+  {
+   "date": "2028-10-15",
+   "name": "Yama Deepam",
+   "tithi": "Kartika, Krishna Trayodashi"
+  },
+  {
+   "date": "2028-10-15",
+   "name": "Yama Panchaka Begins"
+  },
+  {
+   "date": "2028-10-15",
+   "name": "Krishna Padmanabha Dwadashi",
+   "tithi": "Kartika, Krishna Dwadashi"
+  },
+  {
+   "date": "2028-10-15",
+   "name": "Ravi Pradosh Vrat",
+   "tithi": "Kartika, Krishna Trayodashi"
+  },
+  {
+   "date": "2028-10-16",
+   "name": "Kali Chaudas",
+   "tithi": "Kartika, Krishna Chaturdashi"
+  },
+  {
+   "date": "2028-10-16",
+   "name": "Hanuman Puja",
+   "tithi": "Kartika, Krishna Chaturdashi"
+  },
+  {
+   "date": "2028-10-16",
+   "name": "Masik Shivaratri",
+   "tithi": "Kartika, Krishna Chaturdashi"
+  },
+  {
+   "date": "2028-10-17",
+   "name": "Kedar Gauri Vrat",
+   "tithi": "Kartika, Krishna Amavasya"
+  },
+  {
+   "date": "2028-10-17",
+   "name": "Chopda Puja",
+   "tithi": "Kartika, Krishna Amavasya"
+  },
+  {
+   "date": "2028-10-17",
+   "name": "Sharda Puja",
+   "tithi": "Kartika, Krishna Amavasya"
+  },
+  {
+   "date": "2028-10-17",
+   "name": "Kamala Jayanti",
+   "tithi": "Kartika, Krishna Amavasya"
+  },
+  {
+   "date": "2028-10-17",
+   "name": "Tula Sankranti",
+   "tithi": "Kanya to Tula transit of Sun"
+  },
+  {
+   "date": "2028-10-17",
+   "name": "Darsha Amavasya",
+   "tithi": "Kartika, Krishna Amavasya"
+  },
+  {
+   "date": "2028-10-18",
+   "name": "Bali Pratipada",
+   "tithi": "Kartika, Shukla Pratipada"
+  },
+  {
+   "date": "2028-10-18",
+   "name": "Dyuta Krida",
+   "tithi": "Kartika, Shukla Pratipada"
+  },
+  {
+   "date": "2028-10-18",
+   "name": "Gujarati New Year",
+   "tithi": "Kartika, Shukla Pratipada"
+  },
+  {
+   "date": "2028-10-18",
+   "name": "Kartika Amavasya",
+   "tithi": "Margashirsha, Krishna Amavasya"
+  },
+  {
+   "date": "2028-10-19",
+   "name": "Chitragupta Puja",
+   "tithi": "Kartika, Shukla Dwitiya"
+  },
+  {
+   "date": "2028-10-21",
+   "name": "Nagula Chavithi",
+   "tithi": "Kartika, Shukla Chaturthi"
+  },
+  {
+   "date": "2028-10-21",
+   "name": "Labh Chaturthi",
+   "tithi": "Kartika, Shukla Chaturthi"
+  },
+  {
+   "date": "2028-10-22",
+   "name": "Labh Panchami",
+   "tithi": "Kartika, Shukla Panchami"
+  },
+  {
+   "date": "2028-10-24",
+   "name": "Jalaram Bapa Jayanti",
+   "tithi": "Kartika, Shukla Saptami"
+  },
+  {
+   "date": "2028-10-25",
+   "name": "Gopashtami",
+   "tithi": "Kartika, Shukla Ashtami"
+  },
+  {
+   "date": "2028-10-25",
+   "name": "Masik Durgashtami",
+   "tithi": "Kartika, Shukla Ashtami"
+  },
+  {
+   "date": "2028-10-26",
+   "name": "Akshaya Navami",
+   "tithi": "Kartika, Shukla Navami"
+  },
+  {
+   "date": "2028-10-26",
+   "name": "Sata Yuga Diwas",
+   "tithi": "Kartika, Shukla Navami"
+  },
+  {
+   "date": "2028-10-27",
+   "name": "Kansa Vadh",
+   "tithi": "Kartika, Shukla Dashami"
+  },
+  {
+   "date": "2028-10-28",
+   "name": "Bhishma Panchak Begins",
+   "tithi": "Kartika, Shukla Ekadashi"
+  },
+  {
+   "date": "2028-10-29",
+   "name": "Tulasi Vivah",
+   "tithi": "Kartika, Shukla Dwadashi"
+  },
+  {
+   "date": "2028-10-29",
+   "name": "Vaishnava Devutthana Ekadashi",
+   "tithi": "Kartika, Shukla Ekadashi"
+  },
+  {
+   "date": "2028-10-29",
+   "name": "Yogeshwara Dwadashi",
+   "tithi": "Kartika, Shukla Dwadashi"
+  },
+  {
+   "date": "2028-10-29",
+   "name": "Tamasa Manvadi",
+   "tithi": "Kartika, Shukla Dwadashi"
+  },
+  {
+   "date": "2028-10-30",
+   "name": "Soma Pradosh Vrat",
+   "tithi": "Kartika, Shukla Trayodashi"
+  },
+  {
+   "date": "2028-10-31",
+   "name": "Vaikuntha Chaturdashi",
+   "tithi": "Kartika, Shukla Chaturdashi"
+  },
+  {
+   "date": "2028-10-31",
+   "name": "Vishweshwara Vrat",
+   "tithi": "Kartika, Shukla Chaturdashi"
+  },
+  {
+   "date": "2028-11-01",
+   "name": "Manikarnika Snan",
+   "tithi": "Kartika, Shukla Chaturdashi"
+  },
+  {
+   "date": "2028-11-01",
+   "name": "Bhishma Panchak Ends",
+   "tithi": "Kartika, Shukla Purnima"
+  },
+  {
+   "date": "2028-11-01",
+   "name": "Kartika Purnima Vrat",
+   "tithi": "Kartika, Shukla Purnima"
+  },
+  {
+   "date": "2028-11-02",
+   "name": "Pushkara Snana",
+   "tithi": "Kartika, Shukla Purnima"
+  },
+  {
+   "date": "2028-11-02",
+   "name": "Uttama Manvadi",
+   "tithi": "Kartika, Shukla Purnima"
+  },
+  {
+   "date": "2028-11-03",
+   "name": "Margashirsha Begins (North)",
+   "tithi": "Margashirsha, Krishna Pratipada"
+  },
+  {
+   "date": "2028-11-05",
+   "name": "Ganadhipa Sankashti",
+   "tithi": "Margashirsha, Krishna Chaturthi"
+  },
+  {
+   "date": "2028-11-09",
+   "name": "Kalabhairav Jayanti",
+   "tithi": "Margashirsha, Krishna Ashtami"
+  },
+  {
+   "date": "2028-11-12",
+   "name": "Utpanna Ekadashi",
+   "tithi": "Margashirsha, Krishna Ekadashi"
+  },
+  {
+   "date": "2028-11-13",
+   "name": "Vaishnava Utpanna Ekadashi",
+   "tithi": "Margashirsha, Krishna Ekadashi"
+  },
+  {
+   "date": "2028-11-13",
+   "name": "Krishna Yogeshwara Dwadashi",
+   "tithi": "Margashirsha, Krishna Dwadashi"
+  },
+  {
+   "date": "2028-11-14",
+   "name": "Bhauma Pradosh Vrat",
+   "tithi": "Margashirsha, Krishna Trayodashi"
+  },
+  {
+   "date": "2028-11-15",
+   "name": "Bala Jayanti",
+   "tithi": "Margashirsha, Krishna Chaturdashi"
+  },
+  {
+   "date": "2028-11-15",
+   "name": "Masik Shivaratri",
+   "tithi": "Margashirsha, Krishna Chaturdashi"
+  },
+  {
+   "date": "2028-11-16",
+   "name": "Vrishchika Sankranti",
+   "tithi": "Tula to Vrishchika transit of Sun"
+  },
+  {
+   "date": "2028-11-16",
+   "name": "Mandala Pooja Begins",
+   "tithi": "based on Malayalam calendar"
+  },
+  {
+   "date": "2028-11-16",
+   "name": "Margashirsha Amavasya",
+   "tithi": "Pausha, Krishna Amavasya"
+  },
+  {
+   "date": "2028-11-20",
+   "name": "Krichchhra Chaturthi",
+   "tithi": "Margashirsha, Shukla Chaturthi"
+  },
+  {
+   "date": "2028-11-21",
+   "name": "Vivah Panchami",
+   "tithi": "Margashirsha, Shukla Panchami"
+  },
+  {
+   "date": "2028-11-21",
+   "name": "Subrahmanya Sashti",
+   "tithi": "Margashirsha, Shukla Shashthi"
+  },
+  {
+   "date": "2028-11-21",
+   "name": "Champa Shashthi",
+   "tithi": "Margashirsha, Shukla Shashthi"
+  },
+  {
+   "date": "2028-11-21",
+   "name": "Naga Panchami (Telugu)",
+   "tithi": "Margashirsha, Shukla Panchami"
+  },
+  {
+   "date": "2028-11-21",
+   "name": "Skanda Sashti",
+   "tithi": "Margashirsha, Shukla Shashthi"
+  },
+  {
+   "date": "2028-11-24",
+   "name": "Masik Durgashtami",
+   "tithi": "Margashirsha, Shukla Ashtami"
+  },
+  {
+   "date": "2028-11-27",
+   "name": "Guruvayur Ekadashi",
+   "tithi": "based on Solar calendar"
+  },
+  {
+   "date": "2028-11-27",
+   "name": "Mokshada Ekadashi",
+   "tithi": "Margashirsha, Shukla Ekadashi"
+  },
+  {
+   "date": "2028-11-28",
+   "name": "Matsya Dwadashi",
+   "tithi": "Margashirsha, Shukla Dwadashi"
+  },
+  {
+   "date": "2028-11-29",
+   "name": "Hanuman Jayanti (Kannada)",
+   "tithi": "Margashirsha, Shukla Trayodashi"
+  },
+  {
+   "date": "2028-11-29",
+   "name": "Budha Pradosh Vrat",
+   "tithi": "Margashirsha, Shukla Trayodashi"
+  },
+  {
+   "date": "2028-12-01",
+   "name": "Dattatreya Jayanti",
+   "tithi": "Margashirsha, Shukla Purnima"
+  },
+  {
+   "date": "2028-12-01",
+   "name": "Annapurna Jayanti",
+   "tithi": "Margashirsha, Shukla Purnima"
+  },
+  {
+   "date": "2028-12-01",
+   "name": "Bhairavi Jayanti",
+   "tithi": "Margashirsha, Shukla Purnima"
+  },
+  {
+   "date": "2028-12-01",
+   "name": "Margashirsha Purnima",
+   "tithi": "Margashirsha, Shukla Purnima"
+  },
+  {
+   "date": "2028-12-03",
+   "name": "Pausha Begins (North)",
+   "tithi": "Pausha, Krishna Pratipada"
+  },
+  {
+   "date": "2028-12-05",
+   "name": "Akhuratha Sankashti",
+   "tithi": "Pausha, Krishna Chaturthi"
+  },
+  {
+   "date": "2028-12-09",
+   "name": "Kalashtami",
+   "tithi": "Pausha, Krishna Ashtami"
+  },
+  {
+   "date": "2028-12-12",
+   "name": "Saphala Ekadashi",
+   "tithi": "Pausha, Krishna Ekadashi"
+  },
+  {
+   "date": "2028-12-12",
+   "name": "Krishna Matsya Dwadashi",
+   "tithi": "Pausha, Krishna Dwadashi"
+  },
+  {
+   "date": "2028-12-13",
+   "name": "Budha Pradosh Vrat",
+   "tithi": "Pausha, Krishna Trayodashi"
+  },
+  {
+   "date": "2028-12-14",
+   "name": "Masik Shivaratri",
+   "tithi": "Pausha, Krishna Chaturdashi"
+  },
+  {
+   "date": "2028-12-15",
+   "name": "Dhanu Sankranti",
+   "tithi": "Vrishchika to Dhanu transit of Sun"
+  },
+  {
+   "date": "2028-12-15",
+   "name": "Darsha Amavasya",
+   "tithi": "Pausha, Krishna Amavasya"
+  },
+  {
+   "date": "2028-12-16",
+   "name": "Hanuman Jayanti (Tamil)",
+   "tithi": "Pausha, Krishna Amavasya"
+  },
+  {
+   "date": "2028-12-16",
+   "name": "Pausha Amavasya",
+   "tithi": "Magha, Krishna Amavasya"
+  },
+  {
+   "date": "2028-12-19",
+   "name": "Vighneshvara Chaturthi",
+   "tithi": "Pausha, Shukla Chaturthi"
+  },
+  {
+   "date": "2028-12-21",
+   "name": "Skanda Sashti",
+   "tithi": "Pausha, Shukla Shashthi"
+  },
+  {
+   "date": "2028-12-24",
+   "name": "Banada Ashtami",
+   "tithi": "Pausha, Shukla Ashtami"
+  },
+  {
+   "date": "2028-12-24",
+   "name": "Masik Durgashtami",
+   "tithi": "Pausha, Shukla Ashtami"
+  },
+  {
+   "date": "2028-12-26",
+   "name": "Mandala Pooja",
+   "tithi": "based on Malayalam calendar"
+  },
+  {
+   "date": "2028-12-27",
+   "name": "Tailang Swami Jayanti",
+   "tithi": "Pausha, Shukla Ekadashi"
+  },
+  {
+   "date": "2028-12-27",
+   "name": "Pausha Putrada Ekadashi",
+   "tithi": "Pausha, Shukla Ekadashi"
+  },
+  {
+   "date": "2028-12-27",
+   "name": "Dharma Savarni Manvadi",
+   "tithi": "Pausha, Shukla Ekadashi"
+  },
+  {
+   "date": "2028-12-28",
+   "name": "Kurma Dwadashi",
+   "tithi": "Pausha, Shukla Dwadashi"
+  },
+  {
+   "date": "2028-12-29",
+   "name": "Shukra Pradosh Vrat",
+   "tithi": "Pausha, Shukla Trayodashi"
+  },
+  {
+   "date": "2028-12-31",
+   "name": "Shakambhari Purnima",
+   "tithi": "Pausha, Shukla Purnima"
+  },
+  {
+   "date": "2028-12-31",
+   "name": "Arudra Darshan",
+   "tithi": "based on Tamil calendar"
+  },
+  {
+   "date": "2028-12-31",
+   "name": "Chandra Grahan (Purna)",
+   "tithi": "occurs during Purnima"
+  },
+  {
+   "date": "2028-12-31",
+   "name": "Pausha Purnima",
+   "tithi": "Pausha, Shukla Purnima"
+  }
+ ]
+}

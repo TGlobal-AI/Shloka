@@ -1,0 +1,11 @@
+# Security headers for the Shloka website on Apache / cPanel hosting (needs mod_headers, on by default on most hosts).
+# Netlify / Cloudflare Pages read _headers instead. Turn on your host's "Force HTTPS" switch too.
+# The CSP already allows the Meta, TikTok and Google pixel scripts; connect-src https: covers the lead webhook.
+<IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=31536000"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "DENY"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()"
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' https://connect.facebook.net https://analytics.tiktok.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https:; frame-ancestors 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"
+</IfModule>

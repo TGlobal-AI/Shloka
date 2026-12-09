@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Shloka — Gita wisdom on your Lock Screen</title>
+<meta name="description" content="A new shloka, mantra or story from the Gita, Ramayana and Puranas every hour — on your Lock Screen.">
+<meta name="theme-color" content="#FCF5E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#140F0D" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<meta name="author" content="TGlobal">
+<link rel="icon" type="image/png" sizes="32x32" href="img/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,600;7..72,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Tiro+Devanagari+Sanskrit&display=swap" rel="stylesheet">
+<!-- Paste Meta / TikTok / GA pixel snippets here; track() below forwards events to fbq, ttq and gtag if present. -->
+<style>
+/* Tokens — every pair below checked ≥4.5:1 for text, ≥3:1 for UI borders */
+:root{--bg:#FCF5E8;--surface:#FFFCF7;--ink:#2B1B12;--muted:#6E5A4C;--heading:#7A1F1F;--accent:#C2410C;--accent-2:#9A3412;--on-accent:#FFFFFF;
+  --accent-soft:#FFF1E2;--line:#E6D5BF;--focus:#9A3412;--error:#B91C1C;--shadow:0 8px 24px rgba(154,52,18,.28);--ease:cubic-bezier(.2,.8,.2,1)}
+@media (prefers-color-scheme:dark){:root{--bg:#140F0D;--surface:#201915;--ink:#F2E4D8;--muted:#CDB8A8;--heading:#F2C46D;--accent:#C2410C;--accent-2:#9A3412;
+  --on-accent:#FFFFFF;--accent-soft:#2B1F1A;--line:#4A3B31;--focus:#F5B971;--error:#FCA5A5;--shadow:0 8px 24px rgba(0,0,0,.45)}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:linear-gradient(rgba(194,65,12,.16),rgba(194,65,12,0)) 0 0/100% 70vh no-repeat,var(--bg);color:var(--ink);font:16px/1.55 'DM Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+button,a{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:12px}
+h1:focus{outline:none}
+#app{max-width:480px;margin:0 auto;min-height:100dvh;padding:12px 16px 140px}
+.step.enter{animation:in .26s var(--ease)}
+@keyframes in{from{opacity:0;transform:translateY(12px)}}
+.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.top{display:flex;align-items:center;gap:8px;height:48px}
+.back{display:grid;place-items:center;width:44px;height:44px;margin-left:-10px;border:0;border-radius:12px;background:none;color:var(--muted);cursor:pointer}
+.back:active{background:var(--accent-soft)}
+.bar{flex:1;height:6px;background:var(--line);border-radius:9px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);transition:width .3s var(--ease)}
+h1{font:600 30px/1.2 Literata,serif;letter-spacing:-.01em;margin:16px 0 8px;color:var(--heading)}
+.center{text-align:center}
+.sub{color:var(--muted);margin-bottom:20px}
+.deva{font-family:'Tiro Devanagari Sanskrit',serif}
+.om{font-size:64px;line-height:1;color:var(--accent);text-align:center;margin-top:24px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.list{display:grid;gap:10px}
+.opt{position:relative;display:flex;align-items:center;gap:14px;width:100%;min-height:56px;text-align:left;padding:14px 16px;border:2px solid var(--line);background:var(--surface);
+  border-radius:16px;font:500 16px/1.3 'DM Sans',sans-serif;color:var(--ink);cursor:pointer;transition:border-color .18s,background .18s,transform .12s}
+.opt .ico{color:var(--accent);display:grid;place-items:center;width:24px}
+.opt .lbl{flex:1}
+.opt .tick{width:24px;height:24px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;color:var(--on-accent);flex:none;transition:.18s}
+.opt .tick .i{width:14px;height:14px;stroke-width:3;opacity:0}
+.opt.on{border-color:var(--accent);background:var(--accent-soft)}
+.opt.on .tick{background:var(--accent);border-color:var(--accent)}
+.opt.on .tick .i{opacity:1}
+.deity{flex-direction:column;justify-content:center;text-align:center;gap:2px;padding:18px 4px 10px;min-height:88px;font-size:13px;line-height:1.2}
+.deity .deva{font-size:20px;line-height:1.35;color:var(--heading)}
+.deity .tick{position:absolute;top:6px;right:6px;width:20px;height:20px}
+.deity.wide{grid-column:1/-1;min-height:68px}
+.opt:active,.btn:active,.chip:active,.sw:active{transform:scale(.98)}
+.cta{position:fixed;left:0;right:0;bottom:0;padding:28px 16px calc(16px + env(safe-area-inset-bottom));background:linear-gradient(to bottom,transparent,var(--bg) 35%)}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:448px;min-height:56px;margin:0 auto;padding:16px;border:0;border-radius:999px;
+  background:linear-gradient(135deg,var(--accent),var(--accent-2));color:var(--on-accent);font:700 18px 'DM Sans',sans-serif;cursor:pointer;box-shadow:var(--shadow);text-decoration:none;transition:transform .12s,opacity .18s}
+.btn:disabled{opacity:.45;box-shadow:none;cursor:not-allowed}
+.btn.ghost{background:var(--surface);color:var(--accent);border:2px solid var(--accent);box-shadow:none}
+@media (prefers-color-scheme:dark){.btn.ghost{color:var(--heading);border-color:var(--heading)}}
+.hint{text-align:center;font-size:13px;color:var(--muted);margin-top:8px}
+/* Shloka × TGlobal lockup; the TGlobal logo is the brand-kit black, white in dark mode, and links to tglobal.in in a new tab (the quiz keeps its tab) */
+.lockup{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:6px;font:700 19px Literata,serif;color:var(--heading)}
+.lockup .app{width:28px;height:28px;border-radius:8px}
+.lockup span{margin-left:6px;padding-left:10px;border-left:1px solid var(--line);font:500 12px 'DM Sans',sans-serif;color:var(--muted)}
+.tg{display:inline-block;width:auto;height:14px;vertical-align:-2px}
+.hint .tg{height:12px}
+.lockup a,.hint a{display:inline-flex;align-items:center;padding:15px 4px;margin:-15px -4px;border-radius:8px}   /* 44px+ hit area, layout unchanged */
+@media (prefers-color-scheme:dark){.tg{filter:brightness(0) invert(1)}}
+.field-label{display:block;font-weight:600;margin-bottom:8px}
+.field-label small{font-weight:500;color:var(--muted)}
+.select{appearance:none;-webkit-appearance:none;width:100%;min-height:56px;padding:14px 44px 14px 16px;border:2px solid var(--line);border-radius:14px;font:500 18px 'DM Sans',sans-serif;color:var(--ink);cursor:pointer;
+  background:var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%236E5A4C' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 16px center}
+.select:focus{outline:none;border-color:var(--accent)}
+.phone-row{display:flex;border:2px solid var(--line);border-radius:14px;background:var(--surface);transition:border-color .18s}
+.phone-row:focus-within{border-color:var(--accent)}
+.phone-row:has(input[aria-invalid=true]){border-color:var(--error)}
+.phone-row .dial{display:grid;place-items:center;padding:0 12px 0 16px;font:600 18px 'DM Sans',sans-serif;color:var(--muted);border-right:1px solid var(--line)}
+.phone-row input{border:0;border-radius:0 12px 12px 0;min-width:0}
+.phone-row input:focus{border:0}
+.consent{display:flex;gap:12px;align-items:flex-start;margin-top:18px;font-size:14px;line-height:1.45;color:var(--muted);cursor:pointer}
+.consent input{width:22px;height:22px;min-height:0;flex:none;margin-top:1px;accent-color:var(--accent);cursor:pointer}
+input{width:100%;min-height:56px;padding:14px 16px;border:2px solid var(--line);border-radius:14px;font:500 18px 'DM Sans',sans-serif;background:var(--surface);color:var(--ink);transition:border-color .18s}
+input::placeholder{color:var(--muted);opacity:.8}
+input:focus{outline:none;border-color:var(--accent)}
+input[aria-invalid=true]{border-color:var(--error)}
+.help{font-size:14px;color:var(--muted);margin-top:8px}
+.err{display:flex;gap:6px;align-items:center;font-size:14px;font-weight:600;color:var(--error);margin-top:8px}
+.err .i{width:16px;height:16px}
+.err[hidden]{display:none}   /* .err sets display:flex, which would otherwise override the hidden attribute */
+.verse{border-radius:24px;padding:22px;margin:12px 0;box-shadow:0 12px 32px rgba(43,27,18,.2)}
+.verse .vt{font:600 19px Literata,serif;margin-bottom:6px}
+.verse .s{font-size:19px;line-height:1.7;margin-bottom:10px}
+.verse .t{font:500 19px/1.55 Literata,serif}
+.verse .l{font-weight:600;margin-top:10px}
+.verse .r{font-size:14px;font-weight:600;opacity:.85;margin-top:12px}
+.ticks{list-style:none;margin:18px 0;display:grid;gap:10px}
+.ticks li{display:flex;gap:12px;align-items:flex-start}
+.ticks .i{color:var(--accent);width:20px;height:20px;margin-top:2px;stroke-width:2.5}
+@media (prefers-color-scheme:dark){.ticks .i,.opt .ico{color:var(--heading)}}
+.label{font:600 13px 'DM Sans',sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:20px 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;min-width:76px;padding:8px 16px;border-radius:14px;border:2px solid var(--line);background:var(--surface);font:600 15px 'DM Sans',sans-serif;color:var(--ink);cursor:pointer;transition:border-color .18s,background .18s,transform .12s;font-variant-numeric:tabular-nums}
+.chip.on{border-color:var(--accent);background:var(--accent-soft)}
+.chip small{display:block;font-weight:500;color:var(--muted);font-size:12px}
+.phone{width:248px;height:500px;margin:8px auto 4px;border-radius:44px;border:9px solid #141414;position:relative;overflow:hidden;text-align:center;box-shadow:0 18px 40px rgba(0,0,0,.28);transition:background .3s}
+.phone .date{margin-top:44px;font:600 14px 'DM Sans',sans-serif;opacity:.9}
+.phone .time{font:700 68px/1 'DM Sans',sans-serif;letter-spacing:-2px;font-variant-numeric:tabular-nums}
+.phone .wid{margin:12px 20px 0;padding:9px 11px;border-radius:14px;background:rgba(255,255,255,.16);backdrop-filter:blur(8px);text-align:left;font:500 12px/1.35 'DM Sans',sans-serif}
+.phone .notif{position:absolute;left:10px;right:10px;bottom:22px;padding:10px 12px;border-radius:18px;background:rgba(255,255,255,.9);color:#1c1c1e;text-align:left;font:400 12px/1.35 'DM Sans',sans-serif}
+.phone .nh{display:flex;justify-content:space-between;font-size:11px;color:#55555a;margin-bottom:2px}
+.swatches{display:flex;gap:10px;justify-content:center;margin:12px 0}
+.sw{border:0;background:none;cursor:pointer;font:600 12px 'DM Sans',sans-serif;color:var(--muted);min-width:64px;padding:4px;border-radius:14px;transition:transform .12s}
+.sw i{position:relative;display:grid;place-items:center;width:52px;height:52px;border-radius:16px;margin:0 auto 4px;border:3px solid transparent;color:#fff}
+.sw i .i{width:20px;height:20px;stroke-width:3;opacity:0;filter:drop-shadow(0 1px 2px rgba(0,0,0,.5))}
+.sw.on{color:var(--ink)}
+.sw.on i{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.sw.on i .i{opacity:1}
+.load{margin-top:24px}
+.load .row{margin:22px 0;font-weight:600}
+.load .track{height:8px;background:var(--line);border-radius:9px;overflow:hidden;margin-top:8px}
+.load .track i{display:block;height:100%;transform:scaleX(0);transform-origin:left;background:var(--accent);animation:fill .7s var(--ease) forwards}
+.load .row:nth-child(2) i{animation-delay:.75s}.load .row:nth-child(3) i{animation-delay:1.5s}
+@keyframes fill{to{transform:scaleX(1)}}
+.stepn{display:flex;gap:14px;margin:20px 0;align-items:flex-start}
+.stepn > b{flex:none;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--on-accent);display:grid;place-items:center}
+.stepn > div{flex:1}
+.stepn .btn{margin-top:12px;min-height:52px;font-size:16px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<main id="app"><p class="center" style="margin-top:40vh;color:var(--muted)">ॐ</p></main>
+<div class="sr" aria-live="polite" id="live"></div>
+<noscript>Please enable JavaScript to continue.</noscript>
+<script>
+// ===== Config: swap before running ads =====
+// The app is free with no in-app purchases, so this page is lead capture only: quiz → contact details → download.
+const CFG = {
+  // Paste each store link once that app is live (same two links as STORES in index.html). Empty = the last step says "coming soon".
+  appStore: '',    // 'https://apps.apple.com/app/id<number>'
+  playStore: '',   // 'https://play.google.com/store/apps/details?id=com.tglobal.shloka'
+  terms: 'terms.html', privacy: 'privacy.html',
+  // Where leads go (email, mobile, opt-in, answers) — a Zapier/Make/Sheets/CRM webhook URL. Empty = leads are not sent anywhere.
+  leadWebhook: '',
+  phoneRequired: true,
+};
+// Android visitors get Google Play + Home Screen widget steps; everyone else the App Store + Lock Screen steps.
+const ANDROID = /Android/i.test(navigator.userAgent);
+// ponytail: country guessed from timezone to preselect festival dates; the visitor can change it on the contact step.
+const TZ_COUNTRY = { 'Asia/Kolkata': 'IN', 'Asia/Calcutta': 'IN', 'Asia/Kathmandu': 'NP', 'Asia/Katmandu': 'NP', 'Europe/London': 'GB', 'Asia/Dubai': 'AE',
+  'Asia/Riyadh': 'SA', 'Asia/Qatar': 'QA', 'Asia/Kuwait': 'KW', 'Asia/Muscat': 'OM', 'Asia/Bahrain': 'BH', 'Asia/Singapore': 'SG', 'Asia/Kuala_Lumpur': 'MY',
+  'Asia/Jakarta': 'ID', 'Asia/Makassar': 'ID', 'Asia/Colombo': 'LK', 'Asia/Dhaka': 'BD', 'Indian/Mauritius': 'MU', 'Pacific/Fiji': 'FJ',
+  'America/Port_of_Spain': 'TT', 'America/Guyana': 'GY', 'America/Paramaribo': 'SR', 'Africa/Johannesburg': 'ZA', 'Africa/Nairobi': 'KE',
+  'Europe/Berlin': 'DE', 'Europe/Amsterdam': 'NL', 'Europe/Dublin': 'IE', 'Europe/Rome': 'IT', 'Europe/Paris': 'FR', 'Pacific/Auckland': 'NZ' };
+const guessCountry = () => {
+  const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+  return TZ_COUNTRY[tz] || (tz.startsWith('Australia/') ? 'AU' : /^America\/(Toronto|Vancouver|Edmonton|Winnipeg|Halifax|Montreal|Regina|St_Johns)/.test(tz) ? 'CA'
+    : tz.startsWith('America/') ? 'US' : 'IN');
+};
+
+// Lucide icons (ISC) — inline so there's no extra request.
+const ICON = {
+  check: '<path d="M20 6 9 17l-5-5"/>',
+  chevron: '<path d="m15 18-6-6 6-6"/>',
+  leaf: '<path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>',
+  compass: '<circle cx="12" cy="12" r="10"/><path d="m16.24 7.76-2.12 6.36-6.36 2.12 2.12-6.36z"/>',
+  shield: '<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/>',
+  flame: '<path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/>',
+  scroll: '<path d="M15 12h-5"/><path d="M15 8h-5"/><path d="M19 17V5a2 2 0 0 0-2-2H4"/><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3"/>',
+  target: '<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>',
+  waves: '<path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/>',
+  briefcase: '<path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/>',
+  heart: '<path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>',
+  cloudRain: '<path d="M4 14.9A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.24"/><path d="M16 14v6"/><path d="M8 14v6"/><path d="M12 16v6"/>',
+  heartPulse: '<path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/>',
+  moon: '<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>',
+  book: '<path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>',
+  zap: '<path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/>',
+  sprout: '<path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/>',
+  library: '<path d="m16 6 4 14"/><path d="M12 6v14"/><path d="M8 8v12"/><path d="M4 4v16"/>',
+  bell: '<path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/>',
+  bellOff: '<path d="M8.7 3A6 6 0 0 1 18 8a21.3 21.3 0 0 0 .6 5"/><path d="M17 17H3s3-2 3-9a4.67 4.67 0 0 1 .3-1.7"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/><path d="m2 2 20 20"/>',
+  type: '<path d="M4 7V4h16v3"/><path d="M9 20h6"/><path d="M12 4v16"/>',
+  alert: '<circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/>',
+};
+const ic = n => `<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${ICON[n]}</svg>`;
+
+// Saffron darkened so white text passes 4.5:1 across the whole gradient.
+const THEMES = { night: ['Temple Night', '#1E1B4B', '#0F172A', '#FCD34D'], saffron: ['Saffron', '#C2410C', '#7C2D12', '#FFFFFF'],
+                 lotus: ['Lotus', '#FBCFE8', '#F9A8D4', '#831843'], sandal: ['Sandalwood', '#FEF3C7', '#E7C9A0', '#7C2D12'] };
+const FEELS = { anxiety: 'waves', work: 'briefcase', relationships: 'heart', grief: 'cloudRain', health: 'heartPulse',
+                fear: 'shield', loneliness: 'moon', study: 'book', anger: 'zap', failure: 'sprout' };
+
+const KEY = 'shloka-funnel';
+const read = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } };
+const DEF = { step: 0, name: '', country: guessCountry(), phone: '', optin: false, deities: [], feel: '', sanskrit: true, start: 6, aarti: 19,
+              hourly: true, theme: 'night', email: '', uid: (crypto.randomUUID ? crypto.randomUUID() : String(Date.now())) };
+const S = Object.assign({}, DEF, read());
+// A tampered or corrupt save must not break the page: reset wrong-typed fields and unknown themes.
+for (const k in DEF) if (typeof S[k] !== typeof DEF[k] || Array.isArray(S[k]) !== Array.isArray(DEF[k])) S[k] = DEF[k];
+if (!THEMES[S.theme]) S.theme = DEF.theme;
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} };
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const hl = h => new Date(2000, 0, 1, h).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
+const validEmail = e => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e.trim());
+function track(ev, data = {}) {
+  try { window.fbq?.('track', ev, data); window.ttq?.track(ev, data); window.gtag?.('event', ev, data); } catch {}
+  console.debug('[track]', ev, data);
+}
+
+let LIB, FEST = { countries: [], festivals: [] }, timer, shown = -1;
+const country = () => FEST.countries.find(c => c.id === S.country);
+const countryName = () => country()?.name || '';
+/** National number if valid for the chosen country, else ''. India: 10 digits starting 6–9; elsewhere 6–14 digits. */
+function phoneDigits() {
+  let d = S.phone.replace(/\D/g, '');
+  const cc = (country()?.dial || '').replace(/\D/g, '');
+  if (cc && d.startsWith(cc) && d.length > cc.length + 6) d = d.slice(cc.length);   // they typed +91…
+  d = d.replace(/^0+/, '');
+  return (S.country === 'IN' ? /^[6-9]\d{9}$/ : /^\d{6,14}$/).test(d) ? d : '';
+}
+const app = document.getElementById('app'), live = document.getElementById('live');
+
+function pick(tag, types = ['shloka', 'mantra']) {
+  const ds = S.deities.includes('all') ? [] : S.deities;
+  const ok = i => types.includes(i.type) && (!tag || i.tags.includes(tag)) && i.id !== 'bg-2-47';   // hero already shows 2.47
+  for (const d of [...ds, 'all']) { const i = LIB.items.find(x => ok(x) && x.deity === d); if (i) return i; }   // first-picked deity wins
+  return LIB.items.find(ok) || LIB.items[0];
+}
+const deityNames = () => S.deities.includes('all') || !S.deities.length ? 'all deities'
+  : S.deities.map(id => LIB.deities.find(d => d.id === id)?.name).filter(Boolean).join(', ');
+const feelName = () => LIB.situations.find(s => s.id === S.feel)?.name || 'your day';
+const first = () => S.name.trim();
+
+function verseCard(i) {
+  const [, a, b, ink] = THEMES[S.theme];
+  return `<figure class="verse" style="background:linear-gradient(135deg,${a},${b});color:${ink}">
+    ${i.title ? `<div class="vt">${esc(i.title)}</div>` : ''}
+    ${S.sanskrit && i.sanskrit ? `<div class="s deva" lang="sa">${esc(i.sanskrit)}</div>` : ''}
+    <blockquote class="t">${esc(i.text)}</blockquote>
+    ${i.lesson ? `<div class="l">${esc(i.lesson)}</div>` : ''}
+    <figcaption class="r">— ${esc(i.ref)}</figcaption></figure>`;
+}
+
+function phone() {
+  const [, a, b, ink] = THEMES[S.theme], w = pick(S.feel), n = pick(null, ['mantra']), d = new Date();
+  return `<div class="phone" role="img" aria-label="Preview of your Lock Screen with a Shloka widget and notification" style="background:linear-gradient(160deg,${a},${b});color:${ink}">
+    <div class="date">${d.toLocaleDateString([], { weekday: 'long', day: 'numeric', month: 'long' })}</div>
+    <div class="time">${d.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }).replace(/\s?[ap]\.?m\.?/i, '')}</div>
+    <div class="wid">${esc(w.lesson || w.text)} <b>${esc(w.ref)}</b></div>
+    <div class="notif"><div class="nh"><span>ॐ SHLOKA</span><span>now</span></div><b>${esc(n.title || n.ref)}</b><br>${esc(n.text)}</div>
+  </div>`;
+}
+
+// Option row: icon + label + check. Selected state shown by border, fill AND check mark (never color alone).
+const opt = (attr, on, icon, label, cls = '') =>
+  `<button class="opt ${cls} ${on ? 'on' : ''}" ${attr} aria-pressed="${on}">${icon ? `<span class="ico">${icon}</span>` : ''}<span class="lbl">${label}</span><span class="tick">${ic('check')}</span></button>`;
+
+// ===== Steps =====
+const STEPS = [
+  function hero() {
+    return { html: `<p class="lockup"><img class="app" src="img/icon-192.png" width="28" height="28" alt="">Shloka<span>by</span><a href="https://tglobal.in" target="_blank" rel="noopener"><img class="tg" src="img/tglobal.svg" width="57" height="14" alt="TGlobal"></a></p>
+      <div class="om deva" aria-hidden="true">ॐ</div>
+      <h1 class="center" tabindex="-1">The Gita's wisdom, on your Lock Screen</h1>
+      <p class="sub center">A new shloka, mantra or story from the Gita, Ramayana &amp; Puranas — every hour, for whatever you're facing.</p>
+      ${verseCard(LIB.items.find(i => i.id === 'bg-2-47'))}
+      <ul class="ticks"><li>${ic('check')}Lock Screen &amp; Home Screen widgets</li><li>${ic('check')}Hourly wisdom, morning prayer &amp; aarti reminders</li>
+        <li>${ic('check')}Krishna, Shiva, Ganesha, Hanuman, Durga, Rama &amp; more</li></ul>`,
+      cta: 'Begin my daily path', hint: 'Free app by <a href="https://tglobal.in" target="_blank" rel="noopener"><img class="tg" src="img/tglobal.svg" width="49" height="12" alt="TGlobal"></a> · takes about a minute' };
+  },
+  function name() {
+    return { html: `<h1 tabindex="-1">What should we call you?</h1><p class="sub">We'll greet you by name each morning.</p>
+      <label class="field-label" for="f-name">First name <small>(optional)</small></label>
+      <input id="f-name" name="name" type="text" autocomplete="given-name" autocapitalize="words" enterkeyhint="next" maxlength="40" placeholder="e.g. Asha" value="${esc(S.name)}">`,
+      cta: S.name.trim() ? 'Continue' : 'Skip for now' };
+  },
+  function deity() {
+    return { html: `<h1 tabindex="-1">Who do you feel closest to?</h1><p class="sub">Choose one or more — we'll bring you their verses, mantras and stories.</p>
+      <div class="grid" role="group" aria-label="Deities">${LIB.deities.map(d => opt(`data-multi="deities:${d.id}"`, S.deities.includes(d.id), '',
+        `<span class="deva" lang="hi" aria-hidden="true">${esc(d.devanagari)}</span><span style="display:block">${esc(d.name)}</span>`, `deity ${d.id === 'all' ? 'wide' : ''}`)).join('')}</div>`,
+      cta: 'Continue', ok: S.deities.length > 0, hint: S.deities.length ? `${S.deities.length} selected` : 'Choose at least one' };
+  },
+  function feel() {
+    const rows = Object.entries(FEELS).map(([id, icon]) => opt(`data-one="feel:${id}"`, S.feel === id, ic(icon), esc(LIB.situations.find(s => s.id === id)?.name || id)));
+    rows.push(opt('data-one="feel:devotion"', S.feel === 'devotion', ic('flame'), 'Nothing — I just want to stay close to God'));
+    return { html: `<h1 tabindex="-1">What's weighing on you lately?</h1><p class="sub">Your first verses will speak to this.</p><div class="list" role="group" aria-label="Situations">${rows.join('')}</div>` };
+  },
+  function verse() {
+    return { html: `<h1 class="center" tabindex="-1">${S.feel === 'devotion' ? 'Stay close, every hour.' : 'You are not alone in this.'}</h1>
+      <p class="sub center">For ${esc(feelName().toLowerCase())}, the scriptures say:</p>
+      ${verseCard(pick(S.feel))}
+      <p class="sub center">Verses like this will meet you on your Lock Screen, right when you need them.</p>`, cta: 'This speaks to me' };
+  },
+  function lang() {
+    return { html: `<h1 tabindex="-1">How should verses appear?</h1><p class="sub">You can change this anytime in the app.</p>
+      <div class="list" role="group" aria-label="Verse language">
+        ${opt('data-set="sanskrit:true"', S.sanskrit, '<span class="deva" style="font-size:22px" aria-hidden="true">ॐ</span>',
+              `Sanskrit + English<br><small class="deva" lang="sa" style="color:var(--muted)">कर्मण्येवाधिकारस्ते…</small>`)}
+        ${opt('data-set="sanskrit:false"', !S.sanskrit, ic('type'), 'English only')}
+      </div>`, cta: 'Continue' };
+  },
+  function remind() {
+    const chip = (k, h, note = '') => `<button class="chip ${S[k] === h ? 'on' : ''}" data-set="${k}:${h}" aria-pressed="${S[k] === h}">${hl(h)}${note ? `<small>${note}</small>` : ''}</button>`;
+    return { html: `<h1 tabindex="-1">When do you pray?</h1><p class="sub">We'll send a gentle reminder — never more than one an hour.</p>
+      <div class="label" id="l-morn">Morning prayer</div><div class="chips" role="group" aria-labelledby="l-morn">${chip('start', 5, 'Brahma muhurta')}${[6, 7, 8].map(h => chip('start', h)).join('')}</div>
+      <div class="label" id="l-eve">Evening aarti</div><div class="chips" role="group" aria-labelledby="l-eve">${[18, 19, 20].map(h => chip('aarti', h)).join('')}</div>
+      <div class="label">Through the day</div>
+      ${opt(`data-set="hourly:${!S.hourly}"`, S.hourly, ic(S.hourly ? 'bell' : 'bellOff'), 'Hourly wisdom between prayers')}`, cta: 'Continue' };
+  },
+  function theme() {
+    return { html: `<h1 class="center" tabindex="-1">Choose your widget style</h1>
+      <div class="swatches" role="group" aria-label="Widget style">${Object.entries(THEMES).map(([id, [n, a, b]]) =>
+        `<button class="sw ${S.theme === id ? 'on' : ''}" data-set="theme:${id}" aria-pressed="${S.theme === id}"><i style="background:linear-gradient(135deg,${a},${b})">${ic('check')}</i>${n}</button>`).join('')}</div>
+      ${phone()}`, cta: 'Use this style' };
+  },
+  function build() {
+    clearTimeout(timer);
+    timer = setTimeout(next, 2400);
+    return { html: `<h1 class="center" tabindex="-1" style="margin-top:48px">Preparing your daily path…</h1><div class="load" aria-hidden="true">
+      <div class="row">Selecting verses from ${esc(deityNames())}<div class="track"><i></i></div></div>
+      <div class="row">Matching wisdom to ${esc(feelName().toLowerCase())}<div class="track"><i></i></div></div>
+      <div class="row">Scheduling ${hl(S.start)} prayer &amp; ${hl(S.aarti)} aarti<div class="track"><i></i></div></div></div>` };
+  },
+  function email() {
+    const dial = country()?.dial || '';
+    return { html: `<h1 tabindex="-1">Your daily path is ready${first() ? ', ' + esc(first()) : ''}</h1>
+      <p class="sub">Where should we send your setup and reminders?</p>
+      <label class="field-label" for="f-email">Email</label>
+      <input id="f-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" enterkeyhint="next"
+             placeholder="name@example.com" value="${esc(S.email)}" aria-describedby="email-err">
+      <p class="err" id="email-err" role="alert" hidden>${ic('alert')}Enter a valid email, like name@example.com</p>
+      ${FEST.countries.length ? `<label class="field-label" for="f-country" style="margin-top:18px">Country</label>
+      <select id="f-country" name="country" class="select" autocomplete="country">
+        ${FEST.countries.map(c => `<option value="${c.id}" ${S.country === c.id ? 'selected' : ''}>${esc(c.name)}</option>`).join('')}
+        <option value="OTHER" ${S.country === 'OTHER' ? 'selected' : ''}>Other</option>
+      </select>` : ''}
+      <label class="field-label" for="f-phone" style="margin-top:18px">Mobile number${dial ? ` <small>(${dial})</small>` : ''}${CFG.phoneRequired ? '' : ' <small>(optional)</small>'}</label>
+      <div class="phone-row">${dial ? `<span class="dial" aria-hidden="true">${dial}</span>` : ''}
+        <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel-national" enterkeyhint="go"
+               placeholder="${S.country === 'IN' ? '98765 43210' : 'Mobile number'}" value="${esc(S.phone)}" aria-describedby="phone-err"></div>
+      <p class="err" id="phone-err" role="alert" hidden>${ic('alert')}${S.country === 'IN' ? 'Enter a 10-digit mobile number' : 'Enter a valid mobile number'}</p>
+      <label class="consent"><input type="checkbox" name="optin" ${S.optin ? 'checked' : ''}>
+        <span>Send me daily verses and festival reminders on WhatsApp / SMS. I can opt out anytime.</span></label>
+      <p class="help">Used to send your setup link. See our <a href="${CFG.privacy}">Privacy Policy</a> and <a href="${CFG.terms}">Terms</a>.</p>`, cta: 'Get my free app' };
+  },
+  function success() {
+    const q = new URLSearchParams({ deities: S.deities.join(','), name: first(), country: S.country, sanskrit: S.sanskrit ? 1 : 0, theme: S.theme,
+                                    start: S.start, aarti: S.aarti, hourly: S.hourly ? 1 : 0 });
+    const store = ANDROID ? CFG.playStore : CFG.appStore, storeName = ANDROID ? 'Google Play' : 'the App Store';
+    return { html: `<div class="om deva" aria-hidden="true">ॐ</div><h1 class="center" tabindex="-1">Welcome${first() ? ', ' + esc(first()) : ''}</h1>
+      <p class="sub center">Your path is saved. Three steps and wisdom will meet you every hour.</p>
+      <ol style="list-style:none">
+      <li class="stepn"><b aria-hidden="true">1</b><div>${store ? `Download Shloka from ${storeName}<a class="btn" href="${store}">Get the app</a>`
+        : `Shloka is coming soon to ${storeName}. We'll email your download link the day it's live.`}</div></li>
+      <li class="stepn"><b aria-hidden="true">2</b><div>Open it with your setup — deities, reminders and style applied<a class="btn ghost" href="shloka://setup?${q}">Apply my setup</a></div></li>
+      <li class="stepn"><b aria-hidden="true">3</b><div>${ANDROID
+        ? 'Add the widget: touch and hold an empty spot on your Home Screen → <b>Widgets</b> → <b>Shloka</b>.'
+        : 'Add the widget: touch and hold your Lock Screen → <b>Customize</b> → <b>Lock Screen</b> → <b>Add Widgets</b> → <b>Shloka</b>.'}</div></li></ol>` };
+  },
+];
+const IDX = Object.fromEntries(STEPS.map((f, i) => [f.name, i]));
+
+function render() {
+  const st = STEPS[S.step]();
+  const isNew = shown !== S.step, pct = Math.round(S.step / IDX.email * 100), quiz = S.step > 0 && S.step < IDX.success;
+  const focusIdx = [...app.querySelectorAll('button')].indexOf(document.activeElement);   // same step re-renders same buttons in same order
+  const focusId = document.activeElement?.id;                                              // …and fields keep their ids
+  app.innerHTML = (quiz ? `<div class="top"><button class="back" data-act="back" aria-label="Back">${ic('chevron')}</button>
+      <div class="bar" role="progressbar" aria-label="Progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}"><i style="width:${pct}%"></i></div></div>` : '')
+    + `<div class="step ${isNew ? 'enter' : ''}">${st.html}</div>`
+    + (st.cta ? `<div class="cta"><button class="btn" data-act="${st.act || 'next'}" ${st.ok === false ? 'disabled' : ''}>${st.cta}</button>`
+      + (st.hint ? `<p class="hint">${st.hint}</p>` : '') + '</div>' : '');
+  if (isNew) {
+    shown = S.step; scrollTo(0, 0);
+    app.querySelector('h1')?.focus({ preventScroll: true });   // screen readers hear the new question
+    track('FunnelStep', { step: S.step, name: STEPS[S.step].name });
+  } else if (focusIdx >= 0) app.querySelectorAll('button')[focusIdx]?.focus({ preventScroll: true });   // keyboard users keep their place
+  else if (focusId) document.getElementById(focusId)?.focus({ preventScroll: true });
+  save();
+}
+
+function showErr(field, on) {
+  const e = document.getElementById(`${field}-err`), i = document.getElementById(`f-${field}`);
+  if (e) { e.hidden = !on; i.setAttribute('aria-invalid', on); }
+}
+const phoneOk = () => !!phoneDigits() || (!CFG.phoneRequired && !S.phone.trim());
+
+/** Send the lead to your webhook. text/plain avoids a CORS preflight; keepalive survives the next navigation. */
+function sendLead() {
+  if (!CFG.leadWebhook) return;
+  const body = JSON.stringify({ uid: S.uid, email: S.email, phone: phoneDigits() ? (country()?.dial || '') + phoneDigits() : '',
+    whatsappSmsOptIn: S.optin, name: first(), country: S.country, deities: S.deities, feel: S.feel,
+    sanskrit: S.sanskrit, theme: S.theme, ts: new Date().toISOString() });
+  fetch(CFG.leadWebhook, { method: 'POST', body, keepalive: true, headers: { 'Content-Type': 'text/plain;charset=UTF-8' } }).catch(() => {});
+}
+
+function next() {
+  if (S.step === IDX.email) {
+    const eOk = validEmail(S.email), pOk = phoneOk();
+    showErr('email', !eOk); showErr('phone', !pOk);
+    if (!eOk || !pOk) { document.getElementById(eOk ? 'f-phone' : 'f-email').focus(); return; }   // focus first invalid field
+    S.email = S.email.trim(); sendLead(); track('Lead');
+    S.email = S.phone = '';   // contact details go only to the webhook; don't leave them in this browser's storage
+  }
+  if (S.step < IDX.success) { S.step++; render(); }
+}
+
+app.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b || b.disabled) return;
+  const d = b.dataset;
+  if (d.multi) {
+    const [k, v] = d.multi.split(':');
+    S[k] = v === 'all' ? (S[k].includes('all') ? [] : ['all'])
+         : S[k].includes(v) ? S[k].filter(x => x !== v) : [...S[k].filter(x => x !== 'all'), v];
+    render();
+  } else if (d.one) {
+    const [k, v] = d.one.split(':'); S[k] = v; render(); setTimeout(next, 260);   // let the check mark register before advancing
+  } else if (d.set) {
+    const [k, v] = d.set.split(':'); S[k] = v === 'true' ? true : v === 'false' ? false : isNaN(v) ? v : +v; render();
+  } else if (d.act === 'back') { clearTimeout(timer); S.step = Math.max(0, S.step - (S.step === IDX.email ? 2 : 1)); render(); }
+  else if (d.act === 'next') next();
+});
+app.addEventListener('change', e => {
+  if (e.target.name === 'country') { S.country = e.target.value; render(); }   // re-render: dial code, placeholder, error text follow the country
+  if (e.target.name === 'optin') { S.optin = e.target.checked; save(); }
+});
+app.addEventListener('input', e => {
+  const k = e.target.name; if (!['name', 'email', 'phone'].includes(k)) return;
+  S[k] = e.target.value.slice(0, { name: 40, email: 120, phone: 20 }[k]); save();
+  if (k === 'name') document.querySelector('.cta .btn').textContent = S.name.trim() ? 'Continue' : 'Skip for now';
+  if (k === 'email' && validEmail(S.email)) showErr('email', false);
+  if (k === 'phone' && phoneOk()) showErr('phone', false);
+});
+app.addEventListener('focusout', e => {   // validate on blur, not per keystroke
+  if (e.target.id === 'f-email' && S.email) showErr('email', !validEmail(S.email));
+  if (e.target.id === 'f-phone' && S.phone) showErr('phone', !phoneOk());
+});
+app.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.tagName === 'INPUT') { e.preventDefault(); next(); } });
+
+Promise.all([fetch('content.json').then(r => r.json()), fetch('festivals.json').then(r => r.json()).catch(() => null)]).then(([j, f]) => {
+  LIB = j;
+  if (f?.countries?.length) FEST = f;   // no festival data → contact step just hides the country picker
+  if (S.step >= STEPS.length) S.step = IDX.success;   // saved by an older version that had more steps
+  else if (S.step >= IDX.build && S.step < IDX.success) S.step = IDX.email;   // don't replay the loader on refresh
+  render();
+}).catch(() => { app.innerHTML = '<div style="margin-top:40vh;text-align:center"><p>Could not load your path.</p><button class="btn" style="max-width:220px;margin-top:16px" onclick="location.reload()">Try again</button></div>'; });
+</script>
+</body>
+</html>
