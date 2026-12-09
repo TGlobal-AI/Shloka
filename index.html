@@ -309,6 +309,8 @@ html[data-os=ios] .android-only,html:not([data-os=ios]) .ios-only{display:none!i
 .steps h3{font-size:21px;margin-bottom:6px}
 .steps p{color:var(--muted)}
 .faq-grid{display:grid;gap:20px}
+.faq-toggle{margin-top:20px}
+.feat-dots{display:none}
 .faq-grid .about-links{margin-top:24px}
 details{border-bottom:1px solid var(--line)}
 summary{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px;padding:16px 0;font:600 18px 'DM Sans',sans-serif;cursor:pointer;list-style:none}
@@ -357,6 +359,25 @@ footer{padding:56px 0 calc(28px + env(safe-area-inset-bottom));border-top:1px so
 @media (max-width:899px){
   /* Narrow screens: keep the rising sun + temple behind the phone, which sits under the text */
   .scene>svg{left:50%;right:auto;width:auto;min-width:100%;aspect-ratio:1440/900;translate:-82% 0}
+  /* Phones: the four features become one swipeable row of cards (about 3,000 px shorter than stacking them) */
+  .feats{display:grid;grid-auto-flow:column;grid-auto-columns:84%;gap:14px;margin:32px -20px 0;padding:4px 20px 12px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none}
+  .feats::-webkit-scrollbar{display:none}
+  .feat{display:flex;flex-direction:column;gap:18px;padding:22px 20px 24px;border:1px solid var(--line);border-radius:28px;background:var(--surface);overflow:hidden;scroll-snap-align:center}
+  .feat .shot{order:-1;padding-top:14px}
+  .feat .device{width:min(180px,48vw);border-radius:34px;padding:7px}.feat .device img{border-radius:28px}.feat .device::before{top:14px;height:16px}
+  .feat .card-shot{width:min(210px,56vw)}
+  .feat ul{display:none}
+  .feat h3{font-size:22px}
+  .js .feats .rv{opacity:1;translate:none;scale:none}   /* cards off to the side are already shown when swiped in */
+  .feat-dots{display:flex;justify-content:center;gap:8px;margin-top:14px}
+  .feat-dots i{width:8px;height:8px;border-radius:999px;background:var(--line);transition:width .3s var(--ease),background-color .3s}
+  .feat-dots i.on{width:24px;background:var(--accent)}
+}
+/* Phones: setup steps as compact rows, number beside the text */
+@media (max-width:759px){
+  .steps li{display:grid;grid-template-columns:44px 1fr;gap:4px 16px;padding:20px}
+  .steps li::before{grid-row:span 2;margin:0}
+  .steps h3{margin:8px 0 0}
 }
 @media (min-width:640px){.trads{grid-template-columns:repeat(2,1fr)}}
 @media (min-width:900px){.nav nav{display:flex}}
@@ -646,6 +667,7 @@ footer{padding:56px 0 calc(28px + env(safe-area-inset-bottom));border-top:1px so
         <figure class="shot rv" style="--d:.1s"><picture><source type="image/webp" srcset="img/share-gita.webp"><img class="card-shot" src="img/share-gita.jpg" width="640" height="800" loading="lazy" alt="Shared image card of Bhagavad Gita 2.47 in the Saffron style"></picture></figure>
       </div>
     </div>
+    <div class="feat-dots" id="feat-dots" aria-hidden="true"></div>
   </div>
 </section>
 
@@ -691,16 +713,19 @@ footer{padding:56px 0 calc(28px + env(safe-area-inset-bottom));border-top:1px so
     </div>
     <div class="faq rv">
       <details><summary>Does Shloka cost anything?<svg class="i" aria-hidden="true"><use href="#i-down"/></svg></summary><p>No. The app is free, with no subscriptions, in-app purchases or ads. If we ever add paid features, we will say so before anything is charged.</p></details>
-      <details><summary>Who makes Shloka?<svg class="i" aria-hidden="true"><use href="#i-down"/></svg></summary><p>Shloka is designed, built and published by <a href="https://tglobal.in" rel="noopener">TGlobal</a>, a software company based in India. You can reach the team at <a href="mailto:support@tglobal.in">support@tglobal.in</a>.</p></details>
       <details><summary>Where can I get Shloka?<svg class="i" aria-hidden="true"><use href="#i-down"/></svg></summary><p>On the App Store for iPhone and iPad, and on Google Play for Android. Until launch day the store buttons on this site read "coming soon". <a href="start.html">Set up your preferences now</a> and we will email your download link the day it goes live.</p></details>
       <details><summary>Which devices does it work on?<svg class="i" aria-hidden="true"><use href="#i-down"/></svg></summary><p>iPhone and iPad with iOS or iPadOS 17 or later, with Lock Screen and Home Screen widgets; on iPad it turns with the screen. Android 8 or later on phones, tablets, foldables and Chromebooks, with two Home Screen widgets: Shloka of the Hour and Story of the Day. On a laptop or desktop there is nothing to install: <a href="#now">this page</a> shows a fresh verse every hour in any browser.</p></details>
-      <details><summary>How often does the verse change?<svg class="i" aria-hidden="true"><use href="#i-down"/></svg></summary><p>"Shloka of the Hour" changes every hour. The story and the mantra change once a day.</p></details>
       <details><summary>Does it need the internet?<svg class="i" aria-hidden="true"><use href="#i-down"/></svg></summary><p>No. Every verse, story and festival date is built into the app.</p></details>
       <details><summary>What happens to my data?<svg class="i" aria-hidden="true"><use href="#i-down"/></svg></summary><p>The app collects nothing. Your name, deities and saved verses stay on your device. The <a href="privacy.html">Privacy Policy</a> has the details.</p></details>
-      <details><summary>Which texts are included?<svg class="i" aria-hidden="true"><use href="#i-down"/></svg></summary><p>Bhagavad Gita, Rig, Yajur, Sama and Atharva Veda, Upanishads, Yoga Sutras of Patanjali, Hanuman Chalisa, Bhaja Govindam, Aditya Hridayam, Narada Bhakti Sutras, Namokar Mantra, Bhaktamara Stotra, Tattvartha Sutra, Dhammapada and Japji Sahib.</p></details>
-      <details><summary>Where do the meanings come from?<svg class="i" aria-hidden="true"><use href="#i-down"/></svg></summary><p>The original texts come from public-domain editions. The English meanings are written fresh for Shloka in plain language. They are offered for personal reflection; traditions and teachers interpret these texts in many ways.</p></details>
-      <details><summary>Which festivals does it cover?<svg class="i" aria-hidden="true"><use href="#i-down"/></svg></summary><p>62 festivals, each with its date, its story and how it is celebrated: the main Hindu festivals, plus regional ones from 36 states and regions of India. The Hindu calendar adds every Ekadashi, Purnima, Amavasya, Pradosh, Sankashti and jayanti, month by month, through December 2028. Dates follow the Hindu lunar calendar as observed in India (Drik Panchang, New Delhi). In other time zones a festival can fall a day earlier or later, so check locally for the exact day.</p></details>
-      <details><summary>Can I hide the Sanskrit?<svg class="i" aria-hidden="true"><use href="#i-down"/></svg></summary><p>Yes. Turn off "Show original script" in Settings and you will see the meaning only.</p></details>
+      <div class="faq-more" id="faq-more" hidden>
+        <details><summary>Who makes Shloka?<svg class="i" aria-hidden="true"><use href="#i-down"/></svg></summary><p>Shloka is designed, built and published by <a href="https://tglobal.in" rel="noopener">TGlobal</a>, a software company based in India. You can reach the team at <a href="mailto:support@tglobal.in">support@tglobal.in</a>.</p></details>
+        <details><summary>How often does the verse change?<svg class="i" aria-hidden="true"><use href="#i-down"/></svg></summary><p>"Shloka of the Hour" changes every hour. The story and the mantra change once a day.</p></details>
+        <details><summary>Which texts are included?<svg class="i" aria-hidden="true"><use href="#i-down"/></svg></summary><p>Bhagavad Gita, Rig, Yajur, Sama and Atharva Veda, Upanishads, Yoga Sutras of Patanjali, Hanuman Chalisa, Bhaja Govindam, Aditya Hridayam, Narada Bhakti Sutras, Namokar Mantra, Bhaktamara Stotra, Tattvartha Sutra, Dhammapada and Japji Sahib.</p></details>
+        <details><summary>Where do the meanings come from?<svg class="i" aria-hidden="true"><use href="#i-down"/></svg></summary><p>The original texts come from public-domain editions. The English meanings are written fresh for Shloka in plain language. They are offered for personal reflection; traditions and teachers interpret these texts in many ways.</p></details>
+        <details><summary>Which festivals does it cover?<svg class="i" aria-hidden="true"><use href="#i-down"/></svg></summary><p>62 festivals, each with its date, its story and how it is celebrated: the main Hindu festivals, plus regional ones from 36 states and regions of India. The Hindu calendar adds every Ekadashi, Purnima, Amavasya, Pradosh, Sankashti and jayanti, month by month, through December 2028. Dates follow the Hindu lunar calendar as observed in India (Drik Panchang, New Delhi). In other time zones a festival can fall a day earlier or later, so check locally for the exact day.</p></details>
+        <details><summary>Can I hide the Sanskrit?<svg class="i" aria-hidden="true"><use href="#i-down"/></svg></summary><p>Yes. Turn off "Show original script" in Settings and you will see the meaning only.</p></details>
+      </div>
+      <button class="btn sm ghost faq-toggle" id="faq-toggle" aria-expanded="false" aria-controls="faq-more">Show 6 more questions</button>
     </div>
   </div>
 </section>
@@ -813,6 +838,17 @@ if ('IntersectionObserver' in window) {
   const spy = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.hash === '#' + e.target.id ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')); }), { rootMargin: '-45% 0px -50% 0px' });
   document.querySelectorAll('main > section').forEach(sec => spy.observe(sec));
 }
+
+// FAQ: the first five answers show; the button reveals the rest.
+const faqMore = document.getElementById('faq-more'), faqBtn = document.getElementById('faq-toggle');
+faqBtn.addEventListener('click', () => { faqMore.hidden = false; faqBtn.remove(); faqMore.querySelector('summary').focus(); });
+
+// Feature cards on phones: dots follow the swipe.
+const feats = document.querySelector('.feats'), fdots = document.getElementById('feat-dots');
+fdots.innerHTML = [...feats.children].map(() => '<i></i>').join('');
+const markFeat = () => { const n = feats.children.length, i = Math.round(feats.scrollLeft / Math.max(1, feats.scrollWidth - feats.clientWidth) * (n - 1));
+  [...fdots.children].forEach((d, k) => d.classList.toggle('on', k === i)); };
+feats.addEventListener('scroll', markFeat, { passive: true }); markFeat();
 
 // Words to live by: crossfade every 7 s; pauses on hover/focus, with the pause button, or when reduced motion is on.
 const qs = [...document.querySelectorAll('.q')], qd = [...document.querySelectorAll('.q-dot')], qp = document.getElementById('q-pause');

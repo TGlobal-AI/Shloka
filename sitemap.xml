@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Assumes the site lives at https://shloka.tglobal.in/ (same as index.html and robots.txt). start.html is left out on purpose: it is the ad landing page. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://shloka.tglobal.in/</loc></url>
+  <url><loc>https://shloka.tglobal.in/support.html</loc></url>
+  <url><loc>https://shloka.tglobal.in/privacy.html</loc></url>
+  <url><loc>https://shloka.tglobal.in/terms.html</loc></url>
+</urlset>
