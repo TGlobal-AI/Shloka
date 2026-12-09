@@ -3,15 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Shloka — a Gita verse every hour, on your Lock Screen</title>
-<meta name="description" content="Free widget app for iPhone, iPad and Android. A shloka, mantra or story from the Bhagavad Gita, Vedas and Upanishads every hour, with a plain-English meaning. No ads, no account, works offline.">
-<!-- Social preview. Before launch, make og:image absolute (https://<your-domain>/img/og.jpg) and add og:url — most apps ignore relative image URLs. -->
+<title>Shloka — a Gita verse every hour, on your Home Screen and Lock Screen</title>
+<meta name="description" content="Free widget app for Android, iPhone and iPad. A shloka, mantra or story from the Bhagavad Gita, Vedas and Upanishads every hour, with a plain-English meaning. No ads, no account, works offline.">
+<!-- Site address: https://shloka.tglobal.in/ is assumed here, in robots.txt and in sitemap.xml. If the site is hosted elsewhere, replace it in all three. -->
+<link rel="canonical" href="https://shloka.tglobal.in/">
+<meta property="og:url" content="https://shloka.tglobal.in/">
+<!-- iPhone "Open in App Store" banner: once the app is live, uncomment and put in the numeric Apple ID.
+<meta name="apple-itunes-app" content="app-id=0000000000"> -->
 <meta name="author" content="TGlobal">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Shloka by TGlobal">
-<meta property="og:title" content="Shloka — a Gita verse every hour, on your Lock Screen">
-<meta property="og:description" content="Free widget app for iPhone, iPad and Android. Sanskrit verses with plain-English meanings, every hour. No ads, no account, works offline.">
-<meta property="og:image" content="img/og.jpg">
+<meta property="og:title" content="Shloka — a Gita verse every hour, on your Home Screen">
+<meta property="og:description" content="Free widget app for Android, iPhone and iPad. Sanskrit verses with plain-English meanings, every hour. No ads, no account, works offline.">
+<meta property="og:image" content="https://shloka.tglobal.in/img/og.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" sizes="32x32" href="img/icon-32.png">
@@ -25,7 +29,9 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"MobileApplication","name":"Shloka: Bhagavad Gita Widget","operatingSystem":"iOS 17 or later, iPadOS 17 or later, Android 8 or later","applicationCategory":"LifestyleApplication","description":"A shloka, mantra or story from the Bhagavad Gita, Vedas and Upanishads every hour, on your Lock Screen and Home Screen.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"TGlobal","url":"https://tglobal.in"}}
 </script>
-<script>document.documentElement.classList.add('js')</script>
+<script>{const d=document.documentElement,u=navigator.userAgent;d.classList.add('js');
+  // Which phone is this? Android sees the Home Screen widget, iPhone the Lock Screen; computers get the Android story (most of our audience).
+  d.dataset.os=/android/i.test(u)?'android':/iphone|ipad|ipod/i.test(u)||(/macintosh/i.test(u)&&navigator.maxTouchPoints>1)?'ios':'other';}</script>
 <style>
 /* Tokens shared with start.html (the setup quiz) — keep the two in step. Text pairs ≥4.5:1, UI borders ≥3:1.
    Page = the app's paper (#FCF5E8 / #140F0D) with a saffron glow at the top, same as iOS + Android. */
@@ -117,14 +123,18 @@ section{padding:72px 0}
   font:600 18px/1.15 'DM Sans',sans-serif;text-decoration:none;transition:transform .15s var(--ease)}
 .store small{font:500 12px 'DM Sans',sans-serif;opacity:.85}
 .store:hover{transform:translateY(-2px)}
-.soon{display:inline-flex;align-items:center;gap:10px;font-size:15px;color:var(--muted)}
-.soon i{width:8px;height:8px;border-radius:50%;background:#16A34A;box-shadow:0 0 0 4px rgba(22,163,74,.18)}
+.store[aria-disabled]{opacity:.72;cursor:default;box-shadow:inset 0 0 0 1px rgba(255,255,255,.22)}
+.store[aria-disabled]:hover{transform:none}
+html[data-os=ios] .store[data-store=ios]{order:-1}   /* the visitor's own store first */
+.cta-note{margin-top:12px;font-size:15px;color:rgba(255,243,224,.8)}
+/* Platform copy + mockups: iPhone visitors see the Lock Screen, everyone else the Android Home Screen */
+html[data-os=ios] .android-only,html:not([data-os=ios]) .ios-only{display:none!important}
 
 /* Immersive dawn / dusk sections (hero, words, closing) — painted in SVG, the same in light and dark */
 .dusk{position:relative;overflow:hidden;isolation:isolate;color:var(--cream);background:#160F2C}
 .dusk h1,.dusk h2,.dusk h3{color:var(--cream)}
 .dusk .eyebrow{color:#FCD34D}
-.dusk .lead,.dusk .soon{color:rgba(255,243,224,.84)}
+.dusk .lead{color:rgba(255,243,224,.84)}
 .dusk.idle *{animation-play-state:paused} /* endless loops rest while their section is off screen */
 
 /* Hero: sky, a sun that rises once, a temple on the hill, river shimmer, stars and drifting lights */
@@ -181,6 +191,32 @@ section{padding:72px 0}
 .home .s{position:relative;font-size:14px;line-height:1.45}
 .home p{position:relative;margin-top:6px;font:500 12px/1.4 Literata,serif;opacity:.92}
 .home small{position:relative;display:block;margin-top:8px;font-size:11px;font-weight:700;opacity:.85}
+
+/* Android Home Screen mockup: punch-hole camera, clock, the two Shloka widgets, app icons and the search bar */
+.droid{border-radius:44px}
+.droid .screen{border-radius:36px;text-align:left;background:radial-gradient(110% 60% at 80% 0%,rgba(124,45,18,.55),transparent 60%),linear-gradient(170deg,#2A1640,#120D28 75%)}
+.droid .screen .mandala{left:auto;right:-55%;bottom:auto;top:-18%;width:120%;opacity:.1}
+.cam{position:absolute;top:13px;left:50%;width:12px;height:12px;translate:-50% 0;border-radius:50%;background:#000;box-shadow:0 0 0 2px #1d1730;z-index:2}
+.droid .sb{padding:12px 22px 0}
+.ad-clock{padding:22px 18px 0;color:#FFF3E0}
+.ad-clock b{display:block;font:500 clamp(44px,13vw,56px)/1 system-ui,sans-serif;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.ad-clock span{display:block;margin-top:6px;font:500 13px system-ui,sans-serif;opacity:.85}
+.ad-w{position:relative;overflow:hidden;margin:16px 12px 0;padding:14px 14px 12px;border-radius:26px;background:linear-gradient(135deg,#C2410C,#7C2D12);box-shadow:0 14px 28px -12px rgba(0,0,0,.6)}
+.ad-w .mandala{right:-50px!important;top:-50px!important;left:auto!important;width:140px!important;height:140px;opacity:.18!important}
+.ad-w>:not(.mandala){position:relative}
+.ad-w b{display:block;font:700 10px 'DM Sans',sans-serif;letter-spacing:.12em;text-transform:uppercase;opacity:.82;margin-bottom:6px}
+.ad-w .s{font-size:13.5px;line-height:1.45;overflow-wrap:anywhere}
+.ad-w p{margin-top:6px;font:500 12px/1.4 Literata,serif}
+.ad-w small{display:block;margin-top:6px;font-size:10.5px;font-weight:700;opacity:.85}
+.ad-story{margin:10px 12px 0;padding:11px 14px;border-radius:22px;background:#FFF2C7;color:#5A2410}
+.ad-story b{display:block;font:700 9.5px 'DM Sans',sans-serif;letter-spacing:.12em;text-transform:uppercase;opacity:.75}
+.ad-story p{margin-top:2px;font:600 13px/1.3 Literata,serif}
+.ad-story small{display:block;margin-top:3px;font-size:10.5px;line-height:1.35;font-weight:600}
+.ad-apps{position:absolute;inset:auto 22px 66px;display:flex;justify-content:space-between}
+.ad-apps i{width:38px;height:38px;border-radius:50%;background:rgba(255,243,224,.16)}
+.ad-apps i:first-child{background:linear-gradient(135deg,#C2410C,#7C2D12)}
+.ad-dock{position:absolute;inset:auto 16px 18px}
+.ad-dock span{display:block;height:36px;border-radius:999px;background:rgba(255,243,224,.14)}
 
 /* Trust strip */
 .trust{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;padding:22px 0;border-bottom:1px solid var(--line);list-style:none;font-size:15px;font-weight:500;color:var(--muted)}
@@ -366,7 +402,7 @@ footer{padding:56px 0 calc(28px + env(safe-area-inset-bottom));border-top:1px so
 <header class="top" id="top"><div class="wrap nav">
   <div class="lockup"><a class="brand" href="index.html"><img src="img/icon-192.png" width="32" height="32" alt="">Shloka</a><a class="by" href="https://tglobal.in" rel="noopener">by <img class="tg" src="img/tglobal.svg" width="61" height="15" alt="TGlobal"></a></div>
   <nav aria-label="Main"><a href="#now">This hour</a><a href="#features">Features</a><a href="#library">Library</a><a href="#faq">Questions</a></nav>
-  <a class="btn sm" href="start.html">Get started</a>
+  <a class="btn sm" href="start.html">Get Shloka free</a>
 </div></header>
 
 <main id="main">
@@ -413,14 +449,14 @@ footer{padding:56px 0 calc(28px + env(safe-area-inset-bottom));border-top:1px so
   <div class="wrap hero">
     <div class="hero-copy">
       <p class="eyebrow">Free · No ads · Works offline</p>
-      <h1>The Gita's wisdom, <em>on your Lock Screen</em></h1>
-      <p class="lead">A new verse every hour, in Sanskrit with a plain-English meaning, right where you already look. The Bhagavad Gita, the Vedas and the Upanishads, with Jain, Buddhist and Sikh scriptures too.</p>
+      <h1>The Gita's wisdom, <em><span class="ios-only">on your Lock Screen</span><span class="android-only">on your Home Screen</span></em></h1>
+      <p class="lead">A new verse every hour, in Sanskrit with a plain-English meaning, as a widget on your phone. The Bhagavad Gita, Vedas and Upanishads, plus Jain, Buddhist and Sikh scriptures.</p>
       <div id="hero-cta">
-        <a class="btn lg gold" href="start.html">Personalise mine in a minute<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn lg gold" href="start.html">Get Shloka free<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <p class="cta-note">Pick your deities and hours first. It takes a minute.</p>
         <div class="stores">
-          <a class="store" data-store="ios" hidden><small>Download on the</small>App Store</a>
-          <a class="store" data-store="android" hidden><small>Get it on</small>Google Play</a>
-          <p class="soon" data-soon><i aria-hidden="true"></i>Launching soon on iPhone, iPad and Android</p>
+          <a class="store" data-store="android" aria-disabled="true"><small data-soon-label>Coming soon to</small>Google Play</a>
+          <a class="store" data-store="ios" aria-disabled="true"><small data-soon-label>Coming soon to the</small>App Store</a>
         </div>
       </div>
       <dl class="stats">
@@ -432,7 +468,7 @@ footer{padding:56px 0 calc(28px + env(safe-area-inset-bottom));border-top:1px so
 
     <div class="stage" aria-hidden="true">
       <span class="mandala"></span>
-      <div class="phone"><div class="screen">
+      <div class="phone ios-only"><div class="screen">
         <span class="mandala"></span><span class="island"></span>
         <div class="sb"><span id="lk-clock">9:41</span><svg viewBox="0 0 46 12" width="46" height="12" fill="currentColor"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="1" width="3" height="11" rx="1"/><rect x="23" y="1" width="20" height="10" rx="3" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".5"/><rect x="25" y="3" width="14" height="6" rx="1.5"/><rect x="44" y="4" width="2" height="4" rx="1" opacity=".5"/></svg></div>
         <div class="lk-date" id="lk-date">Monday 23 November</div>
@@ -440,12 +476,26 @@ footer{padding:56px 0 calc(28px + env(safe-area-inset-bottom));border-top:1px so
         <div class="lk-widget"><b>ॐ Shloka</b><p id="lk-text">You have a right to your actions, never to their fruits. Act without craving results.</p><small id="lk-ref">Bhagavad Gita 2.47</small></div>
         <div class="lk-foot"><span></span><span></span></div>
       </div></div>
-      <div class="home"><span class="mandala"></span>
+      <div class="home ios-only"><span class="mandala"></span>
         <b>ॐ &nbsp;Shloka of the hour</b>
         <div class="s deva" id="hw-s">कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।</div>
         <p id="hw-m">You have a right to your actions, never to their fruits.</p>
         <small id="hw-r">— Bhagavad Gita 2.47</small>
       </div>
+      <div class="phone droid android-only"><div class="screen">
+        <span class="mandala"></span><span class="cam"></span>
+        <div class="sb"><span class="os-clock">9:41</span><svg viewBox="0 0 46 12" width="46" height="12" fill="currentColor"><path d="M2 11h3V7H2zM7 11h3V5H7zM12 11h3V3h-3z"/><rect x="24" y="2" width="18" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".6"/><rect x="26" y="4" width="12" height="5" rx="1"/></svg></div>
+        <div class="ad-clock"><b class="os-clock">9:41</b><span id="ad-date">Wednesday 9 December</span></div>
+        <div class="ad-w"><span class="mandala"></span>
+          <b>ॐ &nbsp;Shloka of the hour</b>
+          <div class="s deva" id="ad-s">कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।</div>
+          <p id="ad-m">You have a right to your actions, never to their fruits.</p>
+          <small id="ad-r">— Bhagavad Gita 2.47</small>
+        </div>
+        <div class="ad-story"><b>Story of the day</b><p id="ad-st">Karna's armour</p><small id="ad-sl">True generosity gives even when it costs us.</small></div>
+        <div class="ad-apps"><i></i><i></i><i></i><i></i></div>
+        <div class="ad-dock"><span></span></div>
+      </div></div>
     </div>
   </div>
 </section>
@@ -456,7 +506,7 @@ footer{padding:56px 0 calc(28px + env(safe-area-inset-bottom));border-top:1px so
     <li><svg class="i" aria-hidden="true"><use href="#i-user-x"/></svg>No account</li>
     <li><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg>No tracking</li>
     <li><svg class="i" aria-hidden="true"><use href="#i-wifi-off"/></svg>Works offline</li>
-    <li><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>iPhone, iPad and Android</li>
+    <li><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>Android, iPhone and iPad</li>
   </ul>
 </div>
 
@@ -642,7 +692,7 @@ footer{padding:56px 0 calc(28px + env(safe-area-inset-bottom));border-top:1px so
     <div class="faq rv">
       <details><summary>Does Shloka cost anything?<svg class="i" aria-hidden="true"><use href="#i-down"/></svg></summary><p>No. The app is free, with no subscriptions, in-app purchases or ads. If we ever add paid features, we will say so before anything is charged.</p></details>
       <details><summary>Who makes Shloka?<svg class="i" aria-hidden="true"><use href="#i-down"/></svg></summary><p>Shloka is designed, built and published by <a href="https://tglobal.in" rel="noopener">TGlobal</a>, a software company based in India. You can reach the team at <a href="mailto:support@tglobal.in">support@tglobal.in</a>.</p></details>
-      <details><summary>Where can I get Shloka?<svg class="i" aria-hidden="true"><use href="#i-down"/></svg></summary><p>On the App Store for iPhone and iPad, and on Google Play for Android. Until launch day the store buttons on this site read "launching soon". <a href="start.html">Set up your preferences now</a> and we will email your download link the day it goes live.</p></details>
+      <details><summary>Where can I get Shloka?<svg class="i" aria-hidden="true"><use href="#i-down"/></svg></summary><p>On the App Store for iPhone and iPad, and on Google Play for Android. Until launch day the store buttons on this site read "coming soon". <a href="start.html">Set up your preferences now</a> and we will email your download link the day it goes live.</p></details>
       <details><summary>Which devices does it work on?<svg class="i" aria-hidden="true"><use href="#i-down"/></svg></summary><p>iPhone and iPad with iOS or iPadOS 17 or later, with Lock Screen and Home Screen widgets; on iPad it turns with the screen. Android 8 or later on phones, tablets, foldables and Chromebooks, with two Home Screen widgets: Shloka of the Hour and Story of the Day. On a laptop or desktop there is nothing to install: <a href="#now">this page</a> shows a fresh verse every hour in any browser.</p></details>
       <details><summary>How often does the verse change?<svg class="i" aria-hidden="true"><use href="#i-down"/></svg></summary><p>"Shloka of the Hour" changes every hour. The story and the mantra change once a day.</p></details>
       <details><summary>Does it need the internet?<svg class="i" aria-hidden="true"><use href="#i-down"/></svg></summary><p>No. Every verse, story and festival date is built into the app.</p></details>
@@ -673,11 +723,10 @@ footer{padding:56px 0 calc(28px + env(safe-area-inset-bottom));border-top:1px so
   <div class="wrap">
     <h2 class="rv">Begin with one verse</h2>
     <p class="lead rv">Light a small lamp in your day. Let the next thing you see on your phone be worth reading.</p>
-    <a class="btn lg gold rv" href="start.html">Personalise mine in a minute<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    <a class="btn lg gold rv" href="start.html">Get Shloka free<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     <div class="stores rv">
-      <a class="store" data-store="ios" hidden><small>Download on the</small>App Store</a>
-      <a class="store" data-store="android" hidden><small>Get it on</small>Google Play</a>
-      <p class="soon" data-soon><i aria-hidden="true"></i>Launching soon on iPhone, iPad and Android</p>
+      <a class="store" data-store="android" aria-disabled="true"><small data-soon-label>Coming soon to</small>Google Play</a>
+      <a class="store" data-store="ios" aria-disabled="true"><small data-soon-label>Coming soon to the</small>App Store</a>
     </div>
     <div class="diyas" aria-hidden="true">
       <svg class="diya" viewBox="-60 -96 120 124"><use href="#diya"/></svg>
@@ -694,11 +743,11 @@ footer{padding:56px 0 calc(28px + env(safe-area-inset-bottom));border-top:1px so
   <div class="foot">
     <div class="foot-brand">
       <a class="brand" href="index.html"><img src="img/icon-192.png" width="32" height="32" alt="" loading="lazy">Shloka</a>
-      <p>A verse from the Gita, Vedas and Upanishads every hour, on your Lock Screen. Free, with no ads, no account and no tracking.</p>
+      <p>A verse from the Gita, Vedas and Upanishads every hour, on your Home Screen and Lock Screen. Free, with no ads, no account and no tracking.</p>
       <a class="maker" href="https://tglobal.in" rel="noopener">A product of <img class="tg" src="img/tglobal.svg" width="81" height="20" alt="TGlobal" loading="lazy"></a>
     </div>
     <nav aria-label="Footer">
-      <div><p>App</p><a href="#now">This hour</a><a href="#features">Features</a><a href="#library">Library</a><a href="start.html">Get started</a></div>
+      <div><p>App</p><a href="#now">This hour</a><a href="#features">Features</a><a href="#library">Library</a><a href="start.html">Get Shloka free</a></div>
       <div><p>Help</p><a href="support.html">Help &amp; FAQ</a><a href="mailto:support@tglobal.in">Write to us</a></div>
       <div><p>Legal</p><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div>
     </nav>
@@ -706,15 +755,19 @@ footer{padding:56px 0 calc(28px + env(safe-area-inset-bottom));border-top:1px so
   <div class="foot-base"><span>© 2026 TGlobal. All rights reserved.</span><span>Made in India</span></div>
 </div></footer>
 
-<div class="dock" id="dock" inert><a class="btn" href="start.html">Personalise mine — it's free</a></div>
+<div class="dock" id="dock" inert><a class="btn" href="start.html">Get Shloka free</a></div>
 
 <script>
-// Store links: paste each one once that app is live. Live links show as buttons; until then the "launching soon" line shows instead.
+// Store links: paste each one once that app is live. Until then its badge reads "Coming soon" and is not a link.
 //   ios:     'https://apps.apple.com/app/id<number>'
 //   android: 'https://play.google.com/store/apps/details?id=com.tglobal.shloka'
+// At launch, swap these text badges for the official Apple and Google badge artwork (both stores require their own badges).
 const STORES = { ios: '', android: '' };
-for (const a of document.querySelectorAll('[data-store]')) { const url = STORES[a.dataset.store]; if (url) { a.href = url; a.hidden = false; } }
-if (STORES.ios || STORES.android) document.querySelectorAll('[data-soon]').forEach(p => { p.hidden = true; });
+for (const a of document.querySelectorAll('[data-store]')) {
+  const url = STORES[a.dataset.store]; if (!url) continue;
+  a.href = url; a.removeAttribute('aria-disabled');
+  a.querySelector('[data-soon-label]').textContent = a.dataset.store === 'ios' ? 'Download on the' : 'Get it on';
+}
 
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -833,7 +886,9 @@ const clock = d => d.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit'
 function render() {
   const now = new Date(), hour = Math.floor(now / 36e5);
   set('lk-time', clock(now)); set('lk-clock', clock(now));
+  document.querySelectorAll('.os-clock').forEach(el => { el.textContent = clock(now); });
   set('lk-date', now.toLocaleDateString([], { weekday: 'long', day: 'numeric', month: 'long' }).replace(',', ''));
+  set('ad-date', now.toLocaleDateString([], { weekday: 'long', day: 'numeric', month: 'long' }).replace(',', ''));
   document.getElementById('v-next').textContent = 'in ' + (60 - now.getMinutes()) + ' min';
   if (!items.length || hour === shownHour) return;
   const v = pick(items, ['shloka', 'mantra'], 3600);
@@ -846,6 +901,9 @@ function render() {
   set('v-l', v.lesson && '✦ ' + v.lesson); set('v-r', '— ' + v.ref);
   set('lk-text', v.text); set('lk-ref', v.ref);
   set('hw-s', v.sanskrit || v.title); set('hw-m', v.text); set('hw-r', '— ' + v.ref);
+  set('ad-s', v.sanskrit || v.title); set('ad-m', v.text); set('ad-r', '— ' + v.ref);
+  const st = pick(items, ['story'], 86400);   // Android's second widget: Story of the Day
+  if (st) { set('ad-st', st.title); set('ad-sl', st.lesson && '✦ ' + st.lesson); }
 }
 fetch('content.json').then(r => r.json()).then(d => { items = d.items; render(); }).catch(() => {});
 render(); setInterval(render, 30e3);
