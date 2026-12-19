@@ -285,18 +285,23 @@ details[open] summary .i{transform:rotate(180deg)}
 @media (max-width:379px){.btn.lg{padding-inline:22px;font-size:18px}}
 @media (min-width:640px){.trads{grid-template-columns:repeat(2,1fr)}}
 @media (min-width:760px){.dock{display:none}.steps{grid-template-columns:repeat(3,1fr)}.mosaic{grid-template-columns:repeat(4,1fr);gap:40px 28px}}
-@media (min-width:900px){section{padding:128px 0}
+@media (min-width:900px){section{padding:96px 0}
   .hero{padding-top:112px}
   .hero-in{grid-template-columns:1.1fr .9fr;gap:48px}
   .faq-grid{grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}.faq-grid>.sec-head{position:sticky;top:130px}
   .hour{grid-template-columns:.8fr 1.2fr;gap:72px}
-  .feat{grid-template-columns:1fr 1fr;padding:48px 48px 48px 64px;gap:56px}
-  .feat:nth-child(even){padding:48px 64px 48px 48px}.feat:nth-child(even) .shot{order:-1}
-  .shot{min-height:440px}
+  /* Desktop: the four features side by side (two across, four on wide screens), screen on top */
+  .feats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .feat{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:24px;padding:16px 16px 32px}
+  .feat>div{padding:0 16px}
+  .feat .shot{order:-1;height:400px;padding-top:40px}
+  .feat .device{width:240px;margin-bottom:-200px}
+  .feat .card-shot{width:230px;margin-bottom:28px}
   .t-head{grid-template-columns:1fr 1fr}
   .cta-in{grid-template-columns:1.2fr .8fr}
   .about{grid-template-columns:1fr auto;gap:48px}}
 @media (min-width:1100px){.trads{grid-template-columns:1.4fr 1fr 1fr 1fr}}
+@media (min-width:1200px){.feats{grid-template-columns:repeat(4,minmax(0,1fr))}.feat ul{font-size:17px}}
 @media (hover:none){.tile:hover img{scale:none}}
 @media (prefers-reduced-motion:reduce){.hero-art video{display:none}.tile img{transition:none}}
 </style>
@@ -329,7 +334,7 @@ details[open] summary .i{transform:rotate(180deg)}
 
 <header class="top" id="top"><div class="wrap nav">
   <div class="lockup"><a class="brand" href="index.html"><img src="img/logo.svg" width="40" height="40" alt="">Shloka</a><a class="by" href="https://tglobal.in" rel="noopener">by <img class="tg" src="img/tglobal.svg" width="61" height="15" alt="TGlobal"></a></div>
-  <nav aria-label="Main"><a href="#now">This hour</a><a href="#features">Features</a><a href="#library">Library</a><a href="temples.html">Temples</a><a href="#faq">Questions</a></nav>
+  <nav aria-label="Main"><a href="index.html">Home</a><a href="#now">This hour</a><a href="#library">Library</a><a href="temples.html">Temples</a><a href="support.html">Help &amp; FAQ</a></nav>
   <a class="btn sm" href="start.html">Get Shloka free</a>
 </div></header>
 
@@ -764,7 +769,9 @@ if ('IntersectionObserver' in window) {
   ['hero-cta', 'end', 'foot'].forEach(id => watch.observe(document.getElementById(id)));
   // Header links mark the section being read (aria-current); sections without a link clear it.
   const links = [...document.querySelectorAll('.nav nav a')];
-  const spy = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.hash === '#' + e.target.id ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')); }), { rootMargin: '-45% 0px -50% 0px' });
+  // Home is marked while the section on screen has no link of its own.
+  const spy = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; const id = '#' + e.target.id, hit = links.some(a => a.hash === id);
+    links.forEach(a => (a.hash ? a.hash === id : a.getAttribute('href') === 'index.html' && !hit) ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')); }), { rootMargin: '-45% 0px -50% 0px' });
   document.querySelectorAll('main > section').forEach(sec => spy.observe(sec));
 }
 

@@ -115,8 +115,20 @@ body.doc-page{background:var(--pink-pale)}
 .page-head h1{color:#fff;max-width:14em}
 .page-head .lead{margin-top:14px;color:rgba(255,255,255,.92)}
 .page-head a,.page-head .muted{color:#fff}
-main.doc{max-width:860px;margin:0 auto;padding:48px var(--pad) 96px}
-main.doc>.page-head{margin:-48px calc(50% - 50vw) 56px;padding-inline:max(var(--pad),calc(50vw - 430px + var(--pad)))}
+main.doc{max-width:1400px;margin:0 auto;padding:48px var(--pad) 96px}
+main.doc>.page-head{margin:-48px calc(50% - 50vw) 48px;padding-inline:max(var(--pad),calc(50vw - 700px + var(--pad)))}
+main.doc>.page-head h1{max-width:none}
+/* Long pages read across the width: each part is a white block, laid out in columns, so there is less to scroll */
+.doc-grid{columns:3 360px;column-gap:24px}
+.block{break-inside:avoid;margin:0 0 24px;padding:26px 30px 30px;border-radius:28px;background:#fff;border-top:10px solid var(--haldi)}
+.block:nth-child(4n+2){border-color:var(--rani)}.block:nth-child(4n+3){border-color:var(--peacock)}.block:nth-child(4n){border-color:var(--marigold)}
+.block.wide{column-span:all}
+.block.intro{border-color:var(--indigo);font-size:20px}
+main.doc .block>:first-child{margin-top:0}
+main.doc .block h2{margin-top:0;font-size:clamp(28px,2.6vw,36px)}
+.faq-cols{columns:2 420px;column-gap:40px;margin-top:8px}
+.faq-group{break-inside:avoid;padding-bottom:16px}
+main.doc .faq-group h3{margin-top:12px}
 main.doc h2{margin:56px 0 12px;font-size:clamp(30px,3.2vw,42px)}
 main.doc h3{margin:30px 0 4px;font-size:24px;color:var(--indigo)}
 main.doc p{margin-top:12px}
