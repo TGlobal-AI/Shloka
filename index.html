@@ -55,17 +55,17 @@ html[data-os=ios] .android-only,html:not([data-os=ios]) .ios-only{display:none!i
 /* Hero: rani pink with rangoli dots; the evening aarti framed in a temple arch, the phone standing in front of it */
 .hero{padding:88px 0 40px}
 .hero-in{display:grid;gap:56px;align-items:center}
-.hero h1{color:#fff;font-size:clamp(46px,6.6vw,100px);line-height:1.02}
-.hero h1 .hl{display:block;color:var(--haldi)}
+.hero h1{color:var(--ink);font-size:clamp(46px,6.6vw,100px);line-height:1.02}
+.hero h1 .hl{display:block;color:var(--indigo)}
 .hero .lead{margin:24px 0 32px}
-.cta-note{margin-top:14px;font-size:17px;color:rgba(255,255,255,.9)}
+.cta-note{margin-top:14px;font-size:17px;color:#3A2440}
 .stats{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
 .stats div{display:flex;flex-direction:column-reverse;padding:10px 20px;border-radius:16px;background:var(--indigo)}
 .stats div:nth-child(2){background:var(--peacock)}.stats div:nth-child(3){background:var(--sindoor)}
 .stats dd{font:400 clamp(30px,3vw,42px)/1.1 var(--display);color:var(--haldi);font-variant-numeric:tabular-nums}
 .stats dt{font-size:15px;color:#fff}
 .hero-art{position:relative;display:grid;justify-items:end;padding-bottom:40px}
-.hero-art .arch{position:relative;width:min(100%,520px);aspect-ratio:4/5;border-width:12px;box-shadow:16px 16px 0 var(--marigold)}
+.hero-art .arch{position:relative;width:min(100%,520px);aspect-ratio:4/5;border-width:12px;box-shadow:16px 16px 0 var(--indigo)}
 .hero-art video{position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease}
 .hero-art video.on{opacity:1}
 .stage{position:absolute;left:0;bottom:0;width:min(250px,48%)}
@@ -195,7 +195,7 @@ html[data-os=ios] .android-only,html:not([data-os=ios]) .ios-only{display:none!i
 .chips li{padding:2px 12px;border-radius:999px;background:color-mix(in srgb,currentColor 16%,transparent);font-size:15px;font-weight:600}
 
 /* Temples: rani band, photos in temple arches, side by side across the page */
-#temples h2{color:#fff}
+#temples h2{color:var(--ink)}
 .t-head{display:grid;gap:16px 56px;align-items:end}
 .mosaic{display:grid;grid-template-columns:repeat(2,1fr);gap:28px 18px;max-width:1320px;margin:48px auto 0;padding:0 var(--pad);list-style:none}
 .tile{position:relative}
@@ -203,10 +203,10 @@ html[data-os=ios] .android-only,html:not([data-os=ios]) .ios-only{display:none!i
 .tile:nth-child(4n+2) .arch{border-color:var(--marigold)}.tile:nth-child(4n+3) .arch{border-color:#fff}.tile:nth-child(4n) .arch{border-color:var(--peacock)}
 .tile img{transition:scale .6s var(--ease)}
 .tile:hover img{scale:1.05}
-.tile h3{margin:14px 0 0;font-size:clamp(21px,1.9vw,28px);color:#fff}
+.tile h3{margin:14px 0 0;font-size:clamp(21px,1.9vw,28px);color:var(--ink)}
 .tile h3 a{color:inherit;text-decoration:none}
 .tile h3 a::before{content:'';position:absolute;inset:0}   /* the whole tile opens the Temples page */
-.tile .town{font-size:16px;color:var(--haldi)}
+.tile .town{font-size:16px;color:#3A2440}
 .tile .credit{position:relative;z-index:1;margin-top:4px;font-size:13px}
 .t-more{display:flex;justify-content:center;padding-top:56px}
 
@@ -410,7 +410,7 @@ details[open] summary .i{transform:rotate(180deg)}
   </ul>
 </div>
 
-<section class="b-marigold sc" id="now">
+<section class="b-teal sc" id="now">
   <div class="wrap hour">
     <div class="rv">
       <p class="eyebrow">Right now</p>
@@ -554,11 +554,11 @@ details[open] summary .i{transform:rotate(180deg)}
       <p class="lead">Every verse has the original script, a transliteration and a plain-English meaning. Four traditions, each on its own shelf.</p>
     </div>
     <div class="trads stagger">
-      <div class="trad rv" style="--a:#D10F72"><span class="mandala"></span><h3>Hindu</h3><p class="n">1,267</p><p class="u">verses in 11 texts</p>
+      <div class="trad rv" style="--a:#FFB366;--t:#1F0F2E"><span class="mandala"></span><h3>Hindu</h3><p class="n">1,267</p><p class="u">verses in 11 texts</p>
         <ul class="chips"><li>Bhagavad Gita</li><li>Rig Veda</li><li>Yajur Veda</li><li>Sama Veda</li><li>Atharva Veda</li><li>Upanishads</li><li>Yoga Sutras</li><li>Hanuman Chalisa</li><li>Bhaja Govindam</li><li>Aditya Hridayam</li><li>Narada Bhakti Sutras</li></ul></div>
       <div class="trad rv" style="--a:#FFC914;--t:#1F0F2E"><span class="mandala"></span><h3>Jain</h3><p class="n">411</p><p class="u">verses in 3 texts</p>
         <ul class="chips"><li>Namokar Mantra</li><li>Bhaktamara Stotra</li><li>Tattvartha Sutra</li></ul></div>
-      <div class="trad rv" style="--a:#FF8F1F;--t:#1F0F2E"><span class="mandala"></span><h3>Buddhist</h3><p class="n">423</p><p class="u">verses in 1 text</p>
+      <div class="trad rv" style="--a:#C8241A"><span class="mandala"></span><h3>Buddhist</h3><p class="n">423</p><p class="u">verses in 1 text</p>
         <ul class="chips"><li>Dhammapada</li></ul></div>
       <div class="trad rv" style="--a:#2B1B6B"><span class="mandala"></span><h3>Sikh</h3><p class="n">41</p><p class="u">verses in 1 text</p>
         <ul class="chips"><li>Japji Sahib</li></ul></div>

@@ -1,6 +1,7 @@
 /* Shloka site styles, shared by every page.
    A festival-day look: no plain white pages. Every section sits on one of these colours.
-     rani    #D10F72  rani pink      white text 5.2:1
+     saffron #FFB366  light saffron  the main colour: big bands, ink text on it 9:1
+     rani    #C2560A  deep saffron   headings, links, small accents; white text on it 4.6:1
      sindoor #C8241A  sindoor red    white text 5.6:1
      marigold #FF8F1F genda orange   ink text only
      haldi   #FFC914  turmeric       ink text only
@@ -10,10 +11,10 @@
    Pale tints (pink, turmeric, teal) carry long reading text.
    Type: Yatra One for headlines (a hand-painted Indian poster face, with Devanagari), Mukta for reading, Tiro for verse text.
    Ornaments: a marigold toran under the header, scalloped section edges, photos framed in temple arches. */
-:root{--rani:#D10F72;--sindoor:#C8241A;--marigold:#FF8F1F;--haldi:#FFC914;--peacock:#00796B;--indigo:#2B1B6B;--ink:#1F0F2E;--leaf:#1E9E4A;
-  --pink-pale:#FFE6F1;--haldi-pale:#FFF3C4;--teal-pale:#DDF3EF;--orange-pale:#FFE5CC;
-  --bg:var(--haldi-pale);--surface:#FFFFFF;--muted:#4A3A52;--heading:var(--rani);--accent:var(--rani);--accent-2:#A50B5A;--on-accent:#FFFFFF;
-  --accent-soft:var(--pink-pale);--line:#E9CFA0;--focus:#2B1B6B;--link:#A50B5A;--ease:cubic-bezier(.2,.8,.2,1);
+:root{--saffron:#FFB366;--rani:#C2560A;--sindoor:#C8241A;--marigold:#FF8F1F;--haldi:#FFC914;--peacock:#00796B;--indigo:#2B1B6B;--ink:#1F0F2E;--leaf:#1E9E4A;
+  --pink-pale:#FFEFDF;--haldi-pale:#FFF3C4;--teal-pale:#DDF3EF;--orange-pale:#FFE5CC;
+  --bg:var(--haldi-pale);--surface:#FFFFFF;--muted:#4A3A52;--heading:var(--rani);--accent:var(--rani);--accent-2:#9C4507;--on-accent:#FFFFFF;
+  --accent-soft:var(--pink-pale);--line:#E9CFA0;--focus:#2B1B6B;--link:#9C4507;--ease:cubic-bezier(.2,.8,.2,1);
   --display:'Yatra One',Georgia,serif;--sans:Mukta,system-ui,sans-serif;--pad:clamp(20px,4vw,56px);
   --arch:999px 999px 0 0;
   --toran:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='34'%3E%3Cpath d='M0 3Q28 11 56 3' stroke='%23FFC914' stroke-width='2.5' fill='none'/%3E%3Cpath d='M14 7v5' stroke='%23FFC914' stroke-width='2'/%3E%3Ccircle cx='14' cy='19' r='8' fill='%23FF8F1F'/%3E%3Ccircle cx='14' cy='19' r='4.5' fill='%23FFC914'/%3E%3Cpath d='M42 8q7 11 0 25q-7-14 0-25z' fill='%231E9E4A'/%3E%3C/svg%3E")}
@@ -77,27 +78,27 @@ h3{font-size:clamp(23px,2.2vw,30px);margin-bottom:8px}
 .top .btn{box-shadow:none}
 
 /* Colour bands */
-.b-rani{background:var(--rani);color:#fff}
+.b-rani{background:var(--saffron);color:var(--ink)}
 .b-sindoor{background:var(--sindoor);color:#fff}
 .b-haldi{background:var(--haldi);color:var(--ink)}
 .b-marigold{background:var(--marigold);color:var(--ink)}
 .b-peacock{background:var(--peacock);color:#fff}
 .b-indigo{background:var(--indigo);color:#fff}
 .b-pink{background:var(--pink-pale)}.b-teal{background:var(--teal-pale)}.b-cream{background:var(--haldi-pale)}.b-orange{background:var(--orange-pale)}
-.b-rani h2,.b-rani h3,.b-sindoor h2,.b-sindoor h3,.b-peacock h2,.b-peacock h3{color:#fff}
+.b-sindoor h2,.b-sindoor h3,.b-peacock h2,.b-peacock h3{color:#fff}
 .b-indigo h2,.b-indigo h3{color:var(--haldi)}
-.b-haldi h2,.b-haldi h3,.b-marigold h2,.b-marigold h3{color:var(--ink)}
+.b-rani h2,.b-rani h3,.b-haldi h2,.b-haldi h3,.b-marigold h2,.b-marigold h3{color:var(--ink)}
 .b-teal h2,.b-teal h3{color:var(--peacock)}
-.b-rani .lead,.b-sindoor .lead,.b-peacock .lead,.b-indigo .lead{color:rgba(255,255,255,.92)}
-.b-haldi .lead,.b-marigold .lead{color:#3A2440}
-.b-rani a,.b-sindoor a,.b-peacock a,.b-indigo a{color:#fff}
-.b-haldi a,.b-marigold a{color:var(--ink)}
-.b-rani,.b-sindoor,.b-peacock,.b-indigo{--focus:#FFC914}
-.b-rani .tg,.b-sindoor .tg,.b-peacock .tg,.b-indigo .tg{filter:brightness(0) invert(1)}
+.b-sindoor .lead,.b-peacock .lead,.b-indigo .lead{color:rgba(255,255,255,.92)}
+.b-rani .lead,.b-haldi .lead,.b-marigold .lead{color:#3A2440}
+.b-sindoor a,.b-peacock a,.b-indigo a{color:#fff}
+.b-rani a,.b-haldi a,.b-marigold a{color:var(--ink)}
+.b-sindoor,.b-peacock,.b-indigo{--focus:#FFC914}
+.b-sindoor .tg,.b-peacock .tg,.b-indigo .tg{filter:brightness(0) invert(1)}
 /* Scalloped bottom edge in the section's own colour, overlapping the next one */
 .sc{position:relative;z-index:1}
 .sc::after{content:'';position:absolute;left:0;right:0;top:100%;height:16px;background:radial-gradient(circle at 50% 0,var(--sc) 15px,transparent 15.5px) 0 0/32px 16px repeat-x;pointer-events:none}
-.b-rani{--sc:var(--rani)}.b-sindoor{--sc:var(--sindoor)}.b-haldi{--sc:var(--haldi)}.b-marigold{--sc:var(--marigold)}.b-peacock{--sc:var(--peacock)}.b-indigo{--sc:var(--indigo)}
+.b-rani{--sc:var(--saffron)}.b-sindoor{--sc:var(--sindoor)}.b-haldi{--sc:var(--haldi)}.b-marigold{--sc:var(--marigold)}.b-peacock{--sc:var(--peacock)}.b-indigo{--sc:var(--indigo)}
 .b-pink{--sc:var(--pink-pale)}.b-teal{--sc:var(--teal-pale)}.b-cream{--sc:var(--haldi-pale)}.b-orange{--sc:var(--orange-pale)}
 /* Rangoli dots */
 .dots{background-image:radial-gradient(rgba(255,255,255,.2) 2px,transparent 2.6px);background-size:26px 26px}
@@ -111,10 +112,10 @@ h3{font-size:clamp(23px,2.2vw,30px);margin-bottom:8px}
 
 /* Pages with long text (Help, Privacy, Terms): a rani title band with rangoli dots, then a pale pink reading column */
 body.doc-page{background:var(--pink-pale)}
-.page-head{padding:88px 0 64px;--focus:#FFC914}
-.page-head h1{color:#fff;max-width:14em}
-.page-head .lead{margin-top:14px;color:rgba(255,255,255,.92)}
-.page-head a,.page-head .muted{color:#fff}
+.page-head{padding:88px 0 64px}
+.page-head h1{color:var(--ink);max-width:14em}
+.page-head .lead{margin-top:14px;color:#3A2440}
+.page-head a,.page-head .muted{color:var(--ink)}
 main.doc{max-width:1400px;margin:0 auto;padding:48px var(--pad) 96px}
 main.doc>.page-head{margin:-48px calc(50% - 50vw) 48px;padding-inline:max(var(--pad),calc(50vw - 700px + var(--pad)))}
 main.doc>.page-head h1{max-width:none}
