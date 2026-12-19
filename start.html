@@ -90,6 +90,7 @@ input::placeholder{color:var(--muted);opacity:.8}
 input:focus{outline:none;border-color:var(--accent)}
 input[aria-invalid=true]{border-color:var(--error)}
 .help{font-size:14px;color:var(--muted);margin-top:8px}
+.linkbtn{display:inline-block;margin-top:10px;padding:6px 0;background:none;border:0;font:600 15px 'DM Sans',sans-serif;color:var(--accent);text-decoration:underline;cursor:pointer}
 .err{display:flex;gap:6px;align-items:center;font-size:14px;font-weight:600;color:var(--error);margin-top:8px}
 .err .i{width:16px;height:16px}
 .err[hidden]{display:none}   /* .err sets display:flex, which would otherwise override the hidden attribute */
@@ -201,7 +202,7 @@ const FEELS = { anxiety: 'waves', work: 'briefcase', relationships: 'heart', gri
 const KEY = 'shloka-funnel';
 const read = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } };
 const DEF = { step: 0, name: '', country: guessCountry(), phone: '', optin: false, deities: [], feel: '', sanskrit: true, start: 6, aarti: 19,
-              hourly: true, theme: 'night', email: '', uid: (crypto.randomUUID ? crypto.randomUUID() : String(Date.now())) };
+              hourly: true, theme: 'night', email: '', pin: '', gender: '', caste: '', uid: (crypto.randomUUID ? crypto.randomUUID() : String(Date.now())) };
 const S = Object.assign({}, DEF, read());
 // A tampered or corrupt save must not break the page: reset wrong-typed fields and unknown themes.
 for (const k in DEF) if (typeof S[k] !== typeof DEF[k] || Array.isArray(S[k]) !== Array.isArray(DEF[k])) S[k] = DEF[k];
@@ -215,7 +216,12 @@ function track(ev, data = {}) {
   console.debug('[track]', ev, data);
 }
 
-let LIB, FEST = { countries: [], festivals: [] }, timer, shown = -1;
+let LIB, FEST = { countries: [], festivals: [] }, timer, shown = -1, pickCountry = false;   // pickCountry: "Outside India?" tapped
+// Contact step: optional profile questions. Value '' = not answered.
+const GENDERS = ['Female', 'Male', 'Other', 'Prefer not to say'];
+const CASTES = ['General', 'OBC', 'SC', 'ST', 'Other', 'Prefer not to say'];
+const optList = (list, cur) => `<option value="" ${cur ? '' : 'selected'}>Select</option>`
+  + list.map(v => `<option ${cur === v ? 'selected' : ''}>${esc(v)}</option>`).join('');
 const country = () => FEST.countries.find(c => c.id === S.country);
 const countryName = () => country()?.name || '';
 /** National number if valid for the chosen country, else ''. India: 10 digits starting 6–9; elsewhere 6–14 digits. */
@@ -336,16 +342,26 @@ const STEPS = [
       <input id="f-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" enterkeyhint="next"
              placeholder="name@example.com" value="${esc(S.email)}" aria-describedby="email-err">
       <p class="err" id="email-err" role="alert" hidden>${ic('alert')}Enter a valid email, like name@example.com</p>
-      ${FEST.countries.length ? `<label class="field-label" for="f-country" style="margin-top:18px">Country</label>
+      ${S.country === 'IN' ? `<label class="field-label" for="f-pin" style="margin-top:18px">PIN code</label>
+      <input id="f-pin" name="pin" type="text" inputmode="numeric" autocomplete="postal-code" enterkeyhint="next" maxlength="6"
+             placeholder="e.g. 500081" value="${esc(S.pin)}" aria-describedby="pin-err">
+      <p class="err" id="pin-err" role="alert" hidden>${ic('alert')}Enter your 6-digit PIN code</p>` : ''}
+      ${FEST.countries.length && (S.country !== 'IN' || pickCountry) ? `<label class="field-label" for="f-country" style="margin-top:18px">Country</label>
       <select id="f-country" name="country" class="select" autocomplete="country">
         ${FEST.countries.map(c => `<option value="${c.id}" ${S.country === c.id ? 'selected' : ''}>${esc(c.name)}</option>`).join('')}
         <option value="OTHER" ${S.country === 'OTHER' ? 'selected' : ''}>Other</option>
-      </select>` : ''}
+      </select>` : FEST.countries.length ? `<button type="button" class="linkbtn" data-act="abroad">Outside India? Choose your country</button>` : ''}
+      ${S.country !== 'IN' ? `<label class="field-label" for="f-pin" style="margin-top:18px">Postcode <small>(optional)</small></label>
+      <input id="f-pin" name="pin" type="text" autocomplete="postal-code" enterkeyhint="next" maxlength="10" value="${esc(S.pin)}">` : ''}
       <label class="field-label" for="f-phone" style="margin-top:18px">Mobile number${dial ? ` <small>(${dial})</small>` : ''}${CFG.phoneRequired ? '' : ' <small>(optional)</small>'}</label>
       <div class="phone-row">${dial ? `<span class="dial" aria-hidden="true">${dial}</span>` : ''}
         <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel-national" enterkeyhint="go"
                placeholder="${S.country === 'IN' ? '98765 43210' : 'Mobile number'}" value="${esc(S.phone)}" aria-describedby="phone-err"></div>
       <p class="err" id="phone-err" role="alert" hidden>${ic('alert')}${S.country === 'IN' ? 'Enter a 10-digit mobile number' : 'Enter a valid mobile number'}</p>
+      <label class="field-label" for="f-gender" style="margin-top:18px">Gender <small>(optional)</small></label>
+      <select id="f-gender" name="gender" class="select">${optList(GENDERS, S.gender)}</select>
+      <label class="field-label" for="f-caste" style="margin-top:18px">Caste / community <small>(optional)</small></label>
+      <select id="f-caste" name="caste" class="select">${optList(CASTES, S.caste)}</select>
       <label class="consent"><input type="checkbox" name="optin" ${S.optin ? 'checked' : ''}>
         <span>Send me daily verses and festival reminders on WhatsApp / SMS. I can opt out anytime.</span></label>
       <p class="help">Used to send your setup link. See our <a href="${CFG.privacy}">Privacy Policy</a> and <a href="${CFG.terms}">Terms</a>.</p>`, cta: 'Get my free app' };
@@ -391,23 +407,24 @@ function showErr(field, on) {
   if (e) { e.hidden = !on; i.setAttribute('aria-invalid', on); }
 }
 const phoneOk = () => !!phoneDigits() || (!CFG.phoneRequired && !S.phone.trim());
+const pinOk = () => S.country !== 'IN' || /^[1-9]\d{5}$/.test(S.pin.replace(/\s/g, ''));
 
 /** Send the lead to your webhook. text/plain avoids a CORS preflight; keepalive survives the next navigation. */
 function sendLead() {
   if (!CFG.leadWebhook) return;
   const body = JSON.stringify({ uid: S.uid, email: S.email, phone: phoneDigits() ? (country()?.dial || '') + phoneDigits() : '',
-    whatsappSmsOptIn: S.optin, name: first(), country: S.country, deities: S.deities, feel: S.feel,
+    whatsappSmsOptIn: S.optin, name: first(), country: S.country, pin: S.pin.replace(/\s/g, ''), gender: S.gender, caste: S.caste, deities: S.deities, feel: S.feel,
     sanskrit: S.sanskrit, theme: S.theme, ts: new Date().toISOString() });
   fetch(CFG.leadWebhook, { method: 'POST', body, keepalive: true, headers: { 'Content-Type': 'text/plain;charset=UTF-8' } }).catch(() => {});
 }
 
 function next() {
   if (S.step === IDX.email) {
-    const eOk = validEmail(S.email), pOk = phoneOk();
-    showErr('email', !eOk); showErr('phone', !pOk);
-    if (!eOk || !pOk) { document.getElementById(eOk ? 'f-phone' : 'f-email').focus(); return; }   // focus first invalid field
+    const eOk = validEmail(S.email), nOk = pinOk(), pOk = phoneOk();
+    showErr('email', !eOk); showErr('pin', !nOk); showErr('phone', !pOk);
+    if (!eOk || !nOk || !pOk) { document.getElementById(!eOk ? 'f-email' : !nOk ? 'f-pin' : 'f-phone').focus(); return; }   // focus first invalid field
     S.email = S.email.trim(); sendLead(); track('Lead');
-    S.email = S.phone = '';   // contact details go only to the webhook; don't leave them in this browser's storage
+    S.email = S.phone = S.pin = S.gender = S.caste = '';   // personal details go only to the webhook; don't leave them in this browser's storage
   }
   if (S.step < IDX.success) { S.step++; render(); }
 }
@@ -426,14 +443,17 @@ app.addEventListener('click', e => {
     const [k, v] = d.set.split(':'); S[k] = v === 'true' ? true : v === 'false' ? false : isNaN(v) ? v : +v; render();
   } else if (d.act === 'back') { clearTimeout(timer); S.step = Math.max(0, S.step - (S.step === IDX.email ? 2 : 1)); render(); }
   else if (d.act === 'next') next();
+  else if (d.act === 'abroad') { pickCountry = true; render(); document.getElementById('f-country')?.focus(); }
 });
 app.addEventListener('change', e => {
   if (e.target.name === 'country') { S.country = e.target.value; render(); }   // re-render: dial code, placeholder, error text follow the country
   if (e.target.name === 'optin') { S.optin = e.target.checked; save(); }
+  if (e.target.name === 'gender' || e.target.name === 'caste') { S[e.target.name] = e.target.value; save(); }
 });
 app.addEventListener('input', e => {
-  const k = e.target.name; if (!['name', 'email', 'phone'].includes(k)) return;
-  S[k] = e.target.value.slice(0, { name: 40, email: 120, phone: 20 }[k]); save();
+  const k = e.target.name; if (!['name', 'email', 'phone', 'pin'].includes(k)) return;
+  S[k] = e.target.value.slice(0, { name: 40, email: 120, phone: 20, pin: 10 }[k]); save();
+  if (k === 'pin' && pinOk()) showErr('pin', false);
   if (k === 'name') document.querySelector('.cta .btn').textContent = S.name.trim() ? 'Continue' : 'Skip for now';
   if (k === 'email' && validEmail(S.email)) showErr('email', false);
   if (k === 'phone' && phoneOk()) showErr('phone', false);
@@ -441,6 +461,7 @@ app.addEventListener('input', e => {
 app.addEventListener('focusout', e => {   // validate on blur, not per keystroke
   if (e.target.id === 'f-email' && S.email) showErr('email', !validEmail(S.email));
   if (e.target.id === 'f-phone' && S.phone) showErr('phone', !phoneOk());
+  if (e.target.id === 'f-pin' && S.pin) showErr('pin', !pinOk());
 });
 app.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.tagName === 'INPUT') { e.preventDefault(); next(); } });
 
