@@ -1,0 +1,3199 @@
+[
+ {
+  "region": "andhra-pradesh",
+  "name": "Sri Venkateswara Temple",
+  "town": "Tirumala",
+  "state": "Andhra Pradesh",
+  "deity": "Venkateswara (form of Vishnu)",
+  "lat": 13.6832,
+  "lon": 79.3472,
+  "wiki": "https://en.wikipedia.org/wiki/Venkateswara_Temple,_Tirumala",
+  "facts": [
+   {
+    "text": "Stands on Venkatadri, the seventh of the seven Tirumala hills; the sanctum is called Ananda Nilayam.",
+    "source": "https://en.wikipedia.org/wiki/Venkateswara_Temple,_Tirumala"
+   },
+   {
+    "text": "Counted among the 108 Divya Desams praised in the Tamil hymns of the Alvars.",
+    "source": "https://en.wikipedia.org/wiki/Venkateswara_Temple,_Tirumala"
+   },
+   {
+    "text": "Its laddu prasadam carries a Geographical Indication tag, so only the temple trust (TTD) may make it.",
+    "source": "https://en.wikipedia.org/wiki/Venkateswara_Temple,_Tirumala"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Sri%20Venkateswara%20Temple%2C%20Tirumala%2C%20Andhra%20Pradesh"
+ },
+ {
+  "region": "andhra-pradesh",
+  "name": "Sri Bhramaramba Mallikarjuna Swamy Temple",
+  "town": "Srisailam",
+  "state": "Andhra Pradesh",
+  "deity": "Shiva as Mallikarjuna, with Parvati as Bhramaramba",
+  "lat": 16.0742,
+  "lon": 78.8681,
+  "wiki": "https://en.wikipedia.org/wiki/Mallikarjuna_Temple,_Srisailam",
+  "facts": [
+   {
+    "text": "Rare in being both one of the twelve Jyotirlingas and, for Bhramaramba, one of the Shakti Peethas.",
+    "source": "https://en.wikipedia.org/wiki/Mallikarjuna_Temple,_Srisailam"
+   },
+   {
+    "text": "Also a Paadal Petra Sthalam, a Shiva shrine praised in the Tamil Tevaram hymns.",
+    "source": "https://en.wikipedia.org/wiki/Mallikarjuna_Temple,_Srisailam"
+   },
+   {
+    "text": "Much of the present complex, including the Mukha Mandapa, dates from the Vijayanagara period.",
+    "source": "https://en.wikipedia.org/wiki/Mallikarjuna_Temple,_Srisailam"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Sri%20Bhramaramba%20Mallikarjuna%20Swamy%20Temple%2C%20Srisailam%2C%20Andhra%20Pradesh"
+ },
+ {
+  "region": "andhra-pradesh",
+  "name": "Kanaka Durga Temple (Sri Durga Malleswara Swamyvarla Devasthanam)",
+  "town": "Vijayawada",
+  "state": "Andhra Pradesh",
+  "deity": "Kanaka Durga",
+  "lat": 16.519,
+  "lon": 80.6215,
+  "wiki": "https://en.wikipedia.org/wiki/Kanaka_Durga_Temple",
+  "facts": [
+   {
+    "text": "Sits on Indrakeeladri hill above the Krishna River in Vijayawada.",
+    "source": "https://en.wikipedia.org/wiki/Kanaka_Durga_Temple"
+   },
+   {
+    "text": "Dasara (Navaratri) is its biggest festival, with special pujas and a river boat festival (Teppotsavam).",
+    "source": "https://en.wikipedia.org/wiki/Kanaka_Durga_Temple"
+   },
+   {
+    "text": "In the Ashadha month the goddess is worshipped as Shakambhari in a three-day harvest-blessing festival.",
+    "source": "https://en.wikipedia.org/wiki/Kanaka_Durga_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Kanaka%20Durga%20Temple%20%28Sri%20Durga%20Malleswara%20Swamyvarla%20Devasthanam%29%2C%20Vijayawada%2C%20Andhra%20Pradesh"
+ },
+ {
+  "region": "andhra-pradesh",
+  "name": "Srikalahasteeswara Temple",
+  "town": "Srikalahasti",
+  "state": "Andhra Pradesh",
+  "deity": "Shiva as Kalahasteeswara (Vayu Linga)",
+  "lat": 13.7494,
+  "lon": 79.6983,
+  "wiki": "https://en.wikipedia.org/wiki/Srikalahasteeswara_temple",
+  "facts": [
+   {
+    "text": "One of the five Pancha Bhuta Sthalams; Shiva is worshipped here as the Vayu (wind) Linga.",
+    "source": "https://en.wikipedia.org/wiki/Srikalahasteeswara_temple"
+   },
+   {
+    "text": "According to tradition, the hunter-devotee Kannappa offered his eyes to Shiva at this spot.",
+    "source": "https://en.wikipedia.org/wiki/Srikalahasteeswara_temple"
+   },
+   {
+    "text": "Its main gopuram, from Krishnadevaraya's time, collapsed in 2010 and was rebuilt and consecrated in 2017.",
+    "source": "https://en.wikipedia.org/wiki/Srikalahasteeswara_temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Srikalahasteeswara%20Temple%2C%20Srikalahasti%2C%20Andhra%20Pradesh"
+ },
+ {
+  "region": "andhra-pradesh",
+  "name": "Sri Varaha Lakshmi Narasimha Temple",
+  "town": "Simhachalam (Visakhapatnam)",
+  "state": "Andhra Pradesh",
+  "deity": "Vishnu as Varaha Narasimha",
+  "lat": 17.7664,
+  "lon": 83.2505,
+  "wiki": "https://en.wikipedia.org/wiki/Varaha_Lakshmi_Narasimha_temple,_Simhachalam",
+  "facts": [
+   {
+    "text": "The deity stays covered in sandalwood paste all year; it is uncovered only on Akshaya Tritiya (Chandanotsavam).",
+    "source": "https://en.wikipedia.org/wiki/Varaha_Lakshmi_Narasimha_temple,_Simhachalam"
+   },
+   {
+    "text": "The present temple, in Kalinga style, was built under Eastern Ganga king Narasimha Deva I in the 13th century.",
+    "source": "https://en.wikipedia.org/wiki/Varaha_Lakshmi_Narasimha_temple,_Simhachalam"
+   },
+   {
+    "text": "Stands on the Simhachalam hill range, about 300 m above sea level, within Visakhapatnam city.",
+    "source": "https://en.wikipedia.org/wiki/Varaha_Lakshmi_Narasimha_temple,_Simhachalam"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Sri%20Varaha%20Lakshmi%20Narasimha%20Temple%2C%20Simhachalam%20%28Visakhapatnam%29%2C%20Andhra%20Pradesh"
+ },
+ {
+  "region": "arunachal-pradesh",
+  "name": "Parshuram Kund",
+  "town": "Near Tezu",
+  "state": "Arunachal Pradesh",
+  "deity": "Sage Parashurama",
+  "lat": 27.8775,
+  "lon": 96.3592,
+  "wiki": "https://en.wikipedia.org/wiki/Parshuram_Kund",
+  "facts": [
+   {
+    "text": "A pilgrimage site on the lower Lohit River, about 48 km from Tezu.",
+    "source": "https://en.wikipedia.org/wiki/Parshuram_Kund"
+   },
+   {
+    "text": "Dedicated to the sage Parashurama.",
+    "source": "https://en.wikipedia.org/wiki/Parshuram_Kund"
+   },
+   {
+    "text": "Tens of thousands of devotees take a holy dip here at Makar Sankranti each January.",
+    "source": "https://en.wikipedia.org/wiki/Parshuram_Kund"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Parshuram%20Kund%2C%20Near%20Tezu%2C%20Arunachal%20Pradesh"
+ },
+ {
+  "region": "arunachal-pradesh",
+  "name": "Malinithan",
+  "town": "Likabali",
+  "state": "Arunachal Pradesh",
+  "deity": "Goddess (identified with Kechai-Khaiti; locally linked to Malini/Durga)",
+  "lat": 27.6567,
+  "lon": 94.7058,
+  "wiki": "https://en.wikipedia.org/wiki/Malinithan",
+  "facts": [
+   {
+    "text": "An archaeological site holding ruins of a 13th-14th century temple on a hill above the Brahmaputra plain.",
+    "source": "https://en.wikipedia.org/wiki/Malinithan"
+   },
+   {
+    "text": "Granite sculptures found here include Indra on Airavata, Surya, Ganesha and a large Nandi.",
+    "source": "https://en.wikipedia.org/wiki/Malinithan"
+   },
+   {
+    "text": "According to tradition, Krishna and Rukmini stopped here, and Parvati garlanded them with flowers.",
+    "source": "https://en.wikipedia.org/wiki/Malinithan"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Malinithan%2C%20Likabali%2C%20Arunachal%20Pradesh"
+ },
+ {
+  "region": "arunachal-pradesh",
+  "name": "Siddheshwar Nath Temple (Kardo Shiva Linga)",
+  "town": "Kardo forest, near Ziro",
+  "state": "Arunachal Pradesh",
+  "deity": "Shiva (natural rock linga)",
+  "lat": null,
+  "lon": null,
+  "wiki": null,
+  "facts": [
+   {
+    "text": "Set in the Kardo forest near Ziro in Lower Subansiri district.",
+    "source": "https://lowersubansiri.nic.in/tourist-place/shivalinga-kardo/"
+   },
+   {
+    "text": "The district administration describes the natural Shiva linga as about 25 feet tall and promotes it as the world's tallest.",
+    "source": "https://lowersubansiri.nic.in/tourist-place/shivalinga-kardo/"
+   },
+   {
+    "text": "Listed by India's official tourism portal as a pilgrimage site in Ziro.",
+    "source": "https://www.incredibleindia.gov.in/en/arunachal-pradesh/ziro/shri-siddheshwar-nath-temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Siddheshwar%20Nath%20Temple%20%28Kardo%20Shiva%20Linga%29%2C%20Kardo%20forest%2C%20near%20Ziro%2C%20Arunachal%20Pradesh"
+ },
+ {
+  "region": "assam",
+  "name": "Kamakhya Temple",
+  "town": "Guwahati (Nilachal Hill)",
+  "state": "Assam",
+  "deity": "Kamakhya (mother goddess)",
+  "lat": 26.1664,
+  "lon": 91.7055,
+  "wiki": "https://en.wikipedia.org/wiki/Kamakhya_Temple",
+  "facts": [
+   {
+    "text": "Regarded as one of the oldest of the 51 Shakti Peethas.",
+    "source": "https://en.wikipedia.org/wiki/Kamakhya_Temple"
+   },
+   {
+    "text": "The sanctum has no image; a yoni-shaped rock fissure is worshipped as the goddess.",
+    "source": "https://en.wikipedia.org/wiki/Kamakhya_Temple"
+   },
+   {
+    "text": "The annual Ambubachi Mela is held here; the temple was rebuilt under Koch king Nara Narayan, completed in 1565.",
+    "source": "https://en.wikipedia.org/wiki/Kamakhya_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Kamakhya%20Temple%2C%20Guwahati%20%28Nilachal%20Hill%29%2C%20Assam"
+ },
+ {
+  "region": "assam",
+  "name": "Umananda Temple",
+  "town": "Guwahati (Umananda/Peacock Island)",
+  "state": "Assam",
+  "deity": "Shiva (Umananda)",
+  "lat": 26.1964,
+  "lon": 91.7453,
+  "wiki": "https://en.wikipedia.org/wiki/Umananda_Temple",
+  "facts": [
+   {
+    "text": "Stands on Umananda (Peacock) Island in the middle of the Brahmaputra.",
+    "source": "https://en.wikipedia.org/wiki/Umananda_Temple"
+   },
+   {
+    "text": "Built in 1694 under Ahom king Gadadhar Singha; damaged in the 1897 earthquake and later rebuilt.",
+    "source": "https://en.wikipedia.org/wiki/Umananda_Temple"
+   },
+   {
+    "text": "Maha Shivaratri is its main festival.",
+    "source": "https://en.wikipedia.org/wiki/Umananda_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Umananda%20Temple%2C%20Guwahati%20%28Umananda/Peacock%20Island%29%2C%20Assam"
+ },
+ {
+  "region": "assam",
+  "name": "Navagraha Mandir",
+  "town": "Guwahati (Chitrachal / Navagraha Hill)",
+  "state": "Assam",
+  "deity": "The nine planetary deities (Navagraha), as nine Shiva lingas",
+  "lat": 26.1909,
+  "lon": 91.7653,
+  "wiki": "https://en.wikipedia.org/wiki/Navagraha_Mandir,_Guwahati",
+  "facts": [
+   {
+    "text": "The sanctum holds nine lingas for the nine celestial bodies, the central one representing the Sun.",
+    "source": "https://en.wikipedia.org/wiki/Navagraha_temples"
+   },
+   {
+    "text": "Rebuilt by Ahom king Rajeswar Singha in 1752 after earthquake damage.",
+    "source": "https://en.wikipedia.org/wiki/Navagraha_Mandir,_Guwahati"
+   },
+   {
+    "text": "A nine-cornered tank, the Silpukhuri, was dug in the valley to its south.",
+    "source": "https://en.wikipedia.org/wiki/Navagraha_Mandir,_Guwahati"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Navagraha%20Mandir%2C%20Guwahati%20%28Chitrachal%20/%20Navagraha%20Hill%29%2C%20Assam"
+ },
+ {
+  "region": "assam",
+  "name": "Mahabhairav Temple",
+  "town": "Tezpur",
+  "state": "Assam",
+  "deity": "Shiva (Mahabhairav)",
+  "lat": 26.6342,
+  "lon": 92.7964,
+  "wiki": "https://en.wikipedia.org/wiki/Mahabhairav_Temple",
+  "facts": [
+   {
+    "text": "A Shiva temple on a hillock in the northern part of Tezpur.",
+    "source": "https://en.wikipedia.org/wiki/Mahabhairav_Temple"
+   },
+   {
+    "text": "The present temple dates from the 18th century.",
+    "source": "https://en.wikipedia.org/wiki/Mahabhairav_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Mahabhairav%20Temple%2C%20Tezpur%2C%20Assam"
+ },
+ {
+  "region": "bihar",
+  "name": "Vishnupad Temple",
+  "town": "Gaya (officially renamed Gaya Ji in 2025)",
+  "state": "Bihar",
+  "deity": "Vishnu (footprint of Vishnu)",
+  "lat": 24.6103,
+  "lon": 85.0092,
+  "wiki": "https://en.wikipedia.org/wiki/Vishnupad_Temple",
+  "facts": [
+   {
+    "text": "The shrine enshrines a footprint of Vishnu, about 40 cm long, set in rock and ringed by a silver-plated basin.",
+    "source": "https://en.wikipedia.org/wiki/Vishnupad_Temple"
+   },
+   {
+    "text": "The present temple was rebuilt in 1787 by Ahilyabai Holkar, the queen of Indore.",
+    "source": "https://en.wikipedia.org/wiki/Vishnupad_Temple"
+   },
+   {
+    "text": "It is the focus of Shraddha rites in Gaya, where pilgrims make offerings for departed ancestors.",
+    "source": "https://en.wikipedia.org/wiki/Vishnupad_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Vishnupad%20Temple%2C%20Gaya%20%28officially%20renamed%20Gaya%20Ji%20in%202025%29%2C%20Bihar"
+ },
+ {
+  "region": "bihar",
+  "name": "Mahavir Mandir",
+  "town": "Patna",
+  "state": "Bihar",
+  "deity": "Hanuman (as Sankat Mochan)",
+  "lat": 25.6039,
+  "lon": 85.1364,
+  "wiki": "https://en.wikipedia.org/wiki/Mahavir_Mandir",
+  "facts": [
+   {
+    "text": "Dedicated to Hanuman, it is one of Patna's best-known temples; Rama Navami and Hanuman Jayanti are its major festivals.",
+    "source": "https://en.wikipedia.org/wiki/Mahavir_Mandir"
+   },
+   {
+    "text": "Historical accounts credit the Ramanandi ascetic Swami Balanand with founding it around 1730 CE.",
+    "source": "https://en.wikipedia.org/wiki/Mahavir_Mandir"
+   },
+   {
+    "text": "The temple trust runs charitable hospitals, including the Mahavir Cancer Institute and Research Centre.",
+    "source": "https://en.wikipedia.org/wiki/Mahavir_Mandir"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Mahavir%20Mandir%2C%20Patna%2C%20Bihar"
+ },
+ {
+  "region": "bihar",
+  "name": "Mundeshwari Temple",
+  "town": "Ramgarh village, Mundeshwari Hills",
+  "state": "Bihar",
+  "deity": "Mundeshwari Devi and a four-faced Shiva linga",
+  "lat": 24.9834,
+  "lon": 83.5647,
+  "wiki": "https://en.wikipedia.org/wiki/Mundeshwari_Temple",
+  "facts": [
+   {
+    "text": "Its stone shrine is built on a rare octagonal plan, atop the Mundeshwari Hills of the Kaimur plateau.",
+    "source": "https://en.wikipedia.org/wiki/Mundeshwari_Temple"
+   },
+   {
+    "text": "The Archaeological Survey of India has protected the temple as a monument since 1915.",
+    "source": "https://en.wikipedia.org/wiki/Mundeshwari_Temple"
+   },
+   {
+    "text": "The sanctum holds a four-faced Shiva linga, with the goddess Mundeshwari enshrined in a niche.",
+    "source": "https://en.wikipedia.org/wiki/Mundeshwari_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Mundeshwari%20Temple%2C%20Ramgarh%20village%2C%20Mundeshwari%20Hills%2C%20Bihar"
+ },
+ {
+  "region": "bihar",
+  "name": "Punaura Dham (Sita temple)",
+  "town": "Punaura, about 5 km south-west of Sitamarhi",
+  "state": "Bihar",
+  "deity": "Sita (Janaki)",
+  "lat": 26.5865,
+  "lon": 85.4668,
+  "wiki": "https://en.wikipedia.org/wiki/Punaura_Dham",
+  "facts": [
+   {
+    "text": "According to tradition, this is the birthplace of Sita; it is one of few temples where she is worshipped on her own.",
+    "source": "https://en.wikipedia.org/wiki/Punaura_Dham"
+   },
+   {
+    "text": "Janaki Kund, a sacred pond behind the temple, is part of the pilgrimage.",
+    "source": "https://en.wikipedia.org/wiki/Punaura_Dham"
+   },
+   {
+    "text": "Janaki Navami, Vivaha Panchami and Rama Navami are the main festivals here.",
+    "source": "https://en.wikipedia.org/wiki/Punaura_Dham"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Punaura%20Dham%20%28Sita%20temple%29%2C%20Punaura%2C%20about%205%20km%20south-west%20of%20Sitamarhi%2C%20Bihar"
+ },
+ {
+  "region": "bihar",
+  "name": "Thawe Mandir (Thawe Durga / Thawewali Mata Temple)",
+  "town": "Thawe",
+  "state": "Bihar",
+  "deity": "Durga (worshipped as Thawewali Maa / Singhasini Bhawani)",
+  "lat": 26.4292,
+  "lon": 84.3944,
+  "wiki": "https://en.wikipedia.org/wiki/Thawe_Mandir",
+  "facts": [
+   {
+    "text": "The goddess is worshipped as Maa Thawewali, a form of Durga, about 6 km from Gopalganj town.",
+    "source": "https://en.wikipedia.org/wiki/Thawe_Mandir"
+   },
+   {
+    "text": "According to local tradition, the goddess came here from Kamrup in Assam at the call of her devotee Rahshu Bhagat.",
+    "source": "https://en.wikipedia.org/wiki/Thawe_Mandir"
+   },
+   {
+    "text": "Large fairs are held during the Chaitra and Ashvin Navratris.",
+    "source": "https://en.wikipedia.org/wiki/Thawe_Mandir"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Thawe%20Mandir%20%28Thawe%20Durga%20/%20Thawewali%20Mata%20Temple%29%2C%20Thawe%2C%20Bihar"
+ },
+ {
+  "region": "chandigarh",
+  "name": "Chandi Mandir",
+  "town": "Chandimandir (Panchkula)",
+  "state": "Haryana",
+  "deity": "Chandi (goddess of power)",
+  "lat": 30.7444,
+  "lon": 76.9006,
+  "wiki": "https://en.wikipedia.org/wiki/Chandi_Mandir",
+  "facts": [
+   {
+    "text": "The city of Chandigarh, about 15 km away, takes its name from this temple of Chandi.",
+    "source": "https://en.wikipedia.org/wiki/Chandi_Mandir"
+   },
+   {
+    "text": "Set against the Shivalik hills, inside the Chandimandir Cantonment, headquarters of the Indian Army's Western Command.",
+    "source": "https://en.wikipedia.org/wiki/Chandi_Mandir"
+   },
+   {
+    "text": "Crowds are largest during Navratri.",
+    "source": "https://en.wikipedia.org/wiki/Chandi_Mandir"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Chandi%20Mandir%2C%20Chandimandir%20%28Panchkula%29%2C%20Haryana"
+ },
+ {
+  "region": "chhattisgarh",
+  "name": "Danteshwari Temple",
+  "town": "Dantewada",
+  "state": "Chhattisgarh",
+  "deity": "Goddess Danteshwari (Shakti)",
+  "lat": 18.8966,
+  "lon": 81.345,
+  "wiki": "https://en.wikipedia.org/wiki/Danteshwari_Temple",
+  "facts": [
+   {
+    "text": "Goddess Danteshwari is traditionally the family deity (kuldevi) of the former Bastar royal state, and the town of Dantewada takes its name from her.",
+    "source": "https://en.wikipedia.org/wiki/Danteshwari_Temple"
+   },
+   {
+    "text": "According to tradition, the shrine marks the spot where a tooth of Sati fell, so devotees count it among the Shakti Peethas.",
+    "source": "https://en.wikipedia.org/wiki/Danteshwari_Temple"
+   },
+   {
+    "text": "The goddess plays a central role in the Bastar Dussehra celebrations, and Jyoti Kalash lamps are lit here during Navratri.",
+    "source": "https://en.wikipedia.org/wiki/Danteshwari_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Danteshwari%20Temple%2C%20Dantewada%2C%20Chhattisgarh"
+ },
+ {
+  "region": "chhattisgarh",
+  "name": "Mahamaya Temple",
+  "town": "Ratanpur",
+  "state": "Chhattisgarh",
+  "deity": "Goddess Mahamaya (Mahalakshmi and Mahasaraswati)",
+  "lat": 22.2884,
+  "lon": 82.1599,
+  "wiki": "https://en.wikipedia.org/wiki/Mahamaya_Temple",
+  "facts": [
+   {
+    "text": "The temple dates from the reign of the Kalachuri rulers of Ratnapura (present-day Ratanpur).",
+    "source": "https://en.wikipedia.org/wiki/Mahamaya_Temple"
+   },
+   {
+    "text": "It is built in the Nagara style, faces north and stands beside a large water tank.",
+    "source": "https://en.wikipedia.org/wiki/Mahamaya_Temple"
+   },
+   {
+    "text": "Navratri is the busiest time, when devotees light Jyoti Kalash lamps for the goddess.",
+    "source": "https://en.wikipedia.org/wiki/Mahamaya_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Mahamaya%20Temple%2C%20Ratanpur%2C%20Chhattisgarh"
+ },
+ {
+  "region": "chhattisgarh",
+  "name": "Bhoramdeo Temple",
+  "town": "Chhapri village, near Kawardha",
+  "state": "Chhattisgarh",
+  "deity": "Shiva",
+  "lat": 22.116,
+  "lon": 81.148,
+  "wiki": "https://en.wikipedia.org/wiki/Bhoramdeo_Temple",
+  "facts": [
+   {
+    "text": "Its richly sculpted walls have earned the complex the nickname 'Khajuraho of Chhattisgarh'.",
+    "source": "https://en.wikipedia.org/wiki/Bhoramdeo_Temple"
+   },
+   {
+    "text": "The complex lies at the foot of the forested Maikal hills and includes four temples, the main one built of stone.",
+    "source": "https://en.wikipedia.org/wiki/Bhoramdeo_Temple"
+   },
+   {
+    "text": "Nearby Madwa Mahal, a Shiva shrine, was built in 1349 under Ramchandra Deo of the Naga dynasty of Kawardha.",
+    "source": "https://en.wikipedia.org/wiki/Bhoramdeo_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Bhoramdeo%20Temple%2C%20Chhapri%20village%2C%20near%20Kawardha%2C%20Chhattisgarh"
+ },
+ {
+  "region": "chhattisgarh",
+  "name": "Rajiv Lochan Temple",
+  "town": "Rajim",
+  "state": "Chhattisgarh",
+  "deity": "Vishnu (four-armed, as Rajiv Lochan)",
+  "lat": 20.964,
+  "lon": 81.8775,
+  "wiki": "https://en.wikipedia.org/wiki/Rajiv_Lochan_Temple",
+  "facts": [
+   {
+    "text": "An inscription credits its construction to Vilasatunga of the Nala dynasty; scholars generally date it to about the 8th century CE.",
+    "source": "https://en.wikipedia.org/wiki/Rajiv_Lochan_Temple"
+   },
+   {
+    "text": "It follows the panchayatana plan, with four corner shrines to Narasimha, Vamana, Varaha and Badrinath.",
+    "source": "https://en.wikipedia.org/wiki/Rajiv_Lochan_Temple"
+   },
+   {
+    "text": "Its doorways and pillars are known for detailed carvings of Hindu deities and other figures.",
+    "source": "https://en.wikipedia.org/wiki/Rajiv_Lochan_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Rajiv%20Lochan%20Temple%2C%20Rajim%2C%20Chhattisgarh"
+ },
+ {
+  "region": "chhattisgarh",
+  "name": "Mata Kaushalya Temple",
+  "town": "Chandkhuri",
+  "state": "Chhattisgarh",
+  "deity": "Mata Kaushalya with infant Rama",
+  "lat": 21.3194,
+  "lon": 81.8131,
+  "wiki": "https://en.wikipedia.org/wiki/Mata_Kaushalya_Temple",
+  "facts": [
+   {
+    "text": "The shrine sits in the middle of a lake and is reached by a bridge bearing a Hanuman statue.",
+    "source": "https://en.wikipedia.org/wiki/Mata_Kaushalya_Temple"
+   },
+   {
+    "text": "The main image shows Kaushalya holding the infant Rama in her lap.",
+    "source": "https://en.wikipedia.org/wiki/Mata_Kaushalya_Temple"
+   },
+   {
+    "text": "It was the first site developed under Chhattisgarh's Ram Van Gaman Path tourism circuit.",
+    "source": "https://en.wikipedia.org/wiki/Mata_Kaushalya_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Mata%20Kaushalya%20Temple%2C%20Chandkhuri%2C%20Chhattisgarh"
+ },
+ {
+  "region": "dadra-nagar-haveli-daman-diu",
+  "name": "Gangeshwar Mahadev Temple",
+  "town": "Fudam, about 3 km from Diu",
+  "state": "Dadra and Nagar Haveli and Daman and Diu",
+  "deity": "Shiva",
+  "lat": 20.7054,
+  "lon": 70.9566,
+  "wiki": "https://en.wikipedia.org/wiki/Gangeshwar_Mahadev_Temple",
+  "facts": [
+   {
+    "text": "Five Shiva lingas sit in the rocks by the shore; they are submerged at high tide and visible at low tide.",
+    "source": "https://en.wikipedia.org/wiki/Gangeshwar_Mahadev_Temple"
+   },
+   {
+    "text": "According to tradition, the Pandavas established the shrine during their exile.",
+    "source": "https://en.wikipedia.org/wiki/Gangeshwar_Mahadev_Temple"
+   },
+   {
+    "text": "Its rocky seaside cave setting has earned it the name 'Seashore Temple'.",
+    "source": "https://en.wikipedia.org/wiki/Gangeshwar_Mahadev_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Gangeshwar%20Mahadev%20Temple%2C%20Fudam%2C%20about%203%20km%20from%20Diu%2C%20Dadra%20and%20Nagar%20Haveli%20and%20Daman%20and%20Diu"
+ },
+ {
+  "region": "delhi",
+  "name": "Swaminarayan Akshardham",
+  "town": "New Delhi (near the Yamuna, by the Noida border)",
+  "state": "Delhi",
+  "deity": "Bhagwan Swaminarayan",
+  "lat": 28.6125,
+  "lon": 77.2772,
+  "wiki": "https://en.wikipedia.org/wiki/Swaminarayan_Akshardham_(Delhi)",
+  "facts": [
+   {
+    "text": "Built by BAPS, it was opened on 6 November 2005 by Pramukh Swami Maharaj.",
+    "source": "https://en.wikipedia.org/wiki/Swaminarayan_Akshardham_(Delhi)"
+   },
+   {
+    "text": "The mandir is made of Rajasthani pink sandstone and Italian Carrara marble, with no steel or concrete support.",
+    "source": "https://en.wikipedia.org/wiki/Swaminarayan_Akshardham_(Delhi)"
+   },
+   {
+    "text": "Its base, the Gajendra Pith, has a frieze of 148 life-size carved elephants.",
+    "source": "https://en.wikipedia.org/wiki/Swaminarayan_Akshardham_(Delhi)"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Swaminarayan%20Akshardham%2C%20New%20Delhi%20%28near%20the%20Yamuna%2C%20by%20the%20Noida%20border%29%2C%20Delhi"
+ },
+ {
+  "region": "delhi",
+  "name": "Laxminarayan Temple (Birla Mandir)",
+  "town": "New Delhi (Mandir Marg)",
+  "state": "Delhi",
+  "deity": "Lakshmi and Narayana (Vishnu)",
+  "lat": 28.6327,
+  "lon": 77.1989,
+  "wiki": "https://en.wikipedia.org/wiki/Laxminarayan_Temple",
+  "facts": [
+   {
+    "text": "Built by the Birla family between 1933 and 1939, it was inaugurated by Mahatma Gandhi.",
+    "source": "https://en.wikipedia.org/wiki/Laxminarayan_Temple"
+   },
+   {
+    "text": "Gandhi agreed to open it on the condition that people of all castes could enter.",
+    "source": "https://en.wikipedia.org/wiki/Laxminarayan_Temple"
+   },
+   {
+    "text": "The complex also has shrines to Shiva, Ganesha, Hanuman and the Buddha, plus a Geeta Bhawan.",
+    "source": "https://en.wikipedia.org/wiki/Laxminarayan_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Laxminarayan%20Temple%20%28Birla%20Mandir%29%2C%20New%20Delhi%20%28Mandir%20Marg%29%2C%20Delhi"
+ },
+ {
+  "region": "delhi",
+  "name": "Kalkaji Mandir",
+  "town": "Kalkaji, New Delhi (opposite Nehru Place)",
+  "state": "Delhi",
+  "deity": "Goddess Kali (Kalkaji)",
+  "lat": 28.5498,
+  "lon": 77.2607,
+  "wiki": "https://en.wikipedia.org/wiki/Kalkaji_Mandir",
+  "facts": [
+   {
+    "text": "The Kalkaji neighbourhood of South Delhi takes its name from the temple.",
+    "source": "https://en.wikipedia.org/wiki/Kalkaji_Mandir"
+   },
+   {
+    "text": "The oldest surviving parts of the building date to the 18th century, although the shrine is believed to be older.",
+    "source": "https://en.wikipedia.org/wiki/Kalkaji_Mandir"
+   },
+   {
+    "text": "According to local tradition, the goddess appeared here to slay the demon Raktabija.",
+    "source": "https://en.wikipedia.org/wiki/Kalkaji_Mandir"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Kalkaji%20Mandir%2C%20Kalkaji%2C%20New%20Delhi%20%28opposite%20Nehru%20Place%29%2C%20Delhi"
+ },
+ {
+  "region": "delhi",
+  "name": "Shri Aadya Katyayani Shakti Peeth (Chhatarpur Mandir)",
+  "town": "Chhatarpur, New Delhi",
+  "state": "Delhi",
+  "deity": "Goddess Katyayani",
+  "lat": 28.5019,
+  "lon": 77.1794,
+  "wiki": "https://en.wikipedia.org/wiki/Chhatarpur_Temple",
+  "facts": [
+   {
+    "text": "Baba Sant Nagpal Ji founded the temple in 1974; his samadhi is in the complex.",
+    "source": "https://en.wikipedia.org/wiki/Chhatarpur_Temple"
+   },
+   {
+    "text": "The marble complex has over 20 temples and is described as Delhi's second-largest temple after Akshardham.",
+    "source": "https://en.wikipedia.org/wiki/Chhatarpur_Temple"
+   },
+   {
+    "text": "The main deity, Katyayani, is one of the nine forms of Durga worshipped at Navratri.",
+    "source": "https://en.wikipedia.org/wiki/Chhatarpur_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Shri%20Aadya%20Katyayani%20Shakti%20Peeth%20%28Chhatarpur%20Mandir%29%2C%20Chhatarpur%2C%20New%20Delhi%2C%20Delhi"
+ },
+ {
+  "region": "delhi",
+  "name": "Sri Sri Radha Parthasarathi Mandir (ISKCON Temple Delhi)",
+  "town": "East of Kailash (Hare Krishna Hills), New Delhi",
+  "state": "Delhi",
+  "deity": "Radha and Krishna as Radha Parthasarathi",
+  "lat": 28.5581,
+  "lon": 77.2433,
+  "wiki": "https://en.wikipedia.org/wiki/ISKCON_Temple,_Delhi",
+  "facts": [
+   {
+    "text": "Prime Minister Atal Bihari Vajpayee inaugurated the temple on 5 April 1998.",
+    "source": "https://en.wikipedia.org/wiki/ISKCON_Temple,_Delhi"
+   },
+   {
+    "text": "Architect Achyut Kanvinde designed the complex.",
+    "source": "https://en.wikipedia.org/wiki/ISKCON_Temple,_Delhi"
+   },
+   {
+    "text": "It houses a giant printed Bhagavad Gita weighing about 800 kg, unveiled in 2019.",
+    "source": "https://en.wikipedia.org/wiki/ISKCON_Temple,_Delhi"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Sri%20Sri%20Radha%20Parthasarathi%20Mandir%20%28ISKCON%20Temple%20Delhi%29%2C%20East%20of%20Kailash%20%28Hare%20Krishna%20Hills%29%2C%20New%20Delhi%2C%20Delhi"
+ },
+ {
+  "region": "goa",
+  "name": "Shri Mangueshi Temple",
+  "town": "Mangeshi (Priol), Ponda taluka",
+  "state": "Goa",
+  "deity": "Shiva as Manguesh (linga)",
+  "lat": null,
+  "lon": null,
+  "wiki": "https://en.wikipedia.org/wiki/Mangueshi_Temple",
+  "facts": [
+   {
+    "text": "According to tradition, the linga was secretly moved from Kushasthali (Cortalim) to Priol around 1560 to save it from Portuguese demolition.",
+    "source": "https://en.wikipedia.org/wiki/Mangueshi_Temple"
+   },
+   {
+    "text": "Has a seven-storeyed deepastambha (lamp tower).",
+    "source": "https://en.wikipedia.org/wiki/Mangueshi_Temple"
+   },
+   {
+    "text": "The kuladevata (family deity) of many Goud Saraswat Brahmin families.",
+    "source": "https://en.wikipedia.org/wiki/Mangueshi_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Shri%20Mangueshi%20Temple%2C%20Mangeshi%20%28Priol%29%2C%20Ponda%20taluka%2C%20Goa"
+ },
+ {
+  "region": "goa",
+  "name": "Shri Shantadurga Temple",
+  "town": "Kavlem (Kavale), Ponda taluka",
+  "state": "Goa",
+  "deity": "Shantadurga",
+  "lat": 15.3958,
+  "lon": 73.9678,
+  "wiki": "https://en.wikipedia.org/wiki/Shanta_Durga_Temple",
+  "facts": [
+   {
+    "text": "Dedicated to Shantadurga, the goddess believed to have mediated between Vishnu and Shiva.",
+    "source": "https://en.wikipedia.org/wiki/Shanta_Durga_Temple"
+   },
+   {
+    "text": "The original temple at Quelossim in Salcete was destroyed by the Portuguese in 1566, and the goddess was moved to Kavlem.",
+    "source": "https://en.wikipedia.org/wiki/Shanta_Durga_Temple"
+   },
+   {
+    "text": "The present temple was built in the Maratha period (1713-1738), with pyramidal roofs, a dome and a lamp tower.",
+    "source": "https://en.wikipedia.org/wiki/Shanta_Durga_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Shri%20Shantadurga%20Temple%2C%20Kavlem%20%28Kavale%29%2C%20Ponda%20taluka%2C%20Goa"
+ },
+ {
+  "region": "goa",
+  "name": "Shri Mahalasa Narayani Temple",
+  "town": "Mardol, Ponda taluka",
+  "state": "Goa",
+  "deity": "Mahalasa (identified with Mohini, the female form of Vishnu)",
+  "lat": 15.4411,
+  "lon": 73.9731,
+  "wiki": "https://en.wikipedia.org/wiki/Mahalasa_Narayani_Temple,_Mardol",
+  "facts": [
+   {
+    "text": "The original temple at Verna was destroyed by the Portuguese in 1567, and the idol was moved to Mardol.",
+    "source": "https://en.wikipedia.org/wiki/Mahalasa_Narayani_Temple,_Mardol"
+   },
+   {
+    "text": "Famous for a large brass bell and a tall brass oil lamp (samai).",
+    "source": "https://en.wikipedia.org/wiki/Mahalasa_Narayani_Temple,_Mardol"
+   },
+   {
+    "text": "Magha Jatra, Navaratri and the Sunday palanquin procession are its main celebrations.",
+    "source": "https://en.wikipedia.org/wiki/Mahalasa_Narayani_Temple,_Mardol"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Shri%20Mahalasa%20Narayani%20Temple%2C%20Mardol%2C%20Ponda%20taluka%2C%20Goa"
+ },
+ {
+  "region": "goa",
+  "name": "Shri Ramnath Temple (Ramnathi)",
+  "town": "Ramnathi, Bandora, Ponda taluka",
+  "state": "Goa",
+  "deity": "Shiva as Ramnath (linga)",
+  "lat": 15.3988,
+  "lon": 73.9815,
+  "wiki": "https://en.wikipedia.org/wiki/Ramnathi",
+  "facts": [
+   {
+    "text": "The deities were moved from Loutolim in Salcete to Bandora in 1566 to escape Portuguese rule.",
+    "source": "https://en.wikipedia.org/wiki/Ramnathi"
+   },
+   {
+    "text": "Follows the Panchayatana system, with Ramnath, Shanteri, Kamakshi, Laxmi-Narayan and Ganapati as the main deities.",
+    "source": "https://en.wikipedia.org/wiki/Ramnathi"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Shri%20Ramnath%20Temple%20%28Ramnathi%29%2C%20Ramnathi%2C%20Bandora%2C%20Ponda%20taluka%2C%20Goa"
+ },
+ {
+  "region": "gujarat",
+  "name": "Somnath Temple",
+  "town": "Prabhas Patan (Veraval)",
+  "state": "Gujarat",
+  "deity": "Shiva (Somnath Jyotirlinga)",
+  "lat": 20.888,
+  "lon": 70.4014,
+  "wiki": "https://en.wikipedia.org/wiki/Somnath_Temple",
+  "facts": [
+   {
+    "text": "Traditionally counted as the first of the twelve Jyotirlinga shrines of Shiva.",
+    "source": "https://en.wikipedia.org/wiki/Somnath_Temple"
+   },
+   {
+    "text": "Rebuilt many times after repeated destruction, beginning with Mahmud of Ghazni's raid in January 1026.",
+    "source": "https://en.wikipedia.org/wiki/Somnath_Temple"
+   },
+   {
+    "text": "The present temple, in Maru-Gurjara style, was rebuilt after Independence at Sardar Patel's initiative and completed in 1951.",
+    "source": "https://en.wikipedia.org/wiki/Somnath_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Somnath%20Temple%2C%20Prabhas%20Patan%20%28Veraval%29%2C%20Gujarat"
+ },
+ {
+  "region": "gujarat",
+  "name": "Dwarkadhish Temple (Jagat Mandir)",
+  "town": "Dwarka",
+  "state": "Gujarat",
+  "deity": "Krishna as Dwarkadhish, 'Lord of Dwarka'",
+  "lat": 22.2379,
+  "lon": 68.9676,
+  "wiki": "https://en.wikipedia.org/wiki/Dwarkadhish_Temple",
+  "facts": [
+   {
+    "text": "Dwarka is one of the four Char Dham pilgrimage sites, alongside Badrinath, Puri and Rameswaram.",
+    "source": "https://en.wikipedia.org/wiki/Dwarkadhish_Temple"
+   },
+   {
+    "text": "The main shrine, called Jagat Mandir, is a five-storey structure resting on 72 pillars.",
+    "source": "https://en.wikipedia.org/wiki/Dwarkadhish_Temple"
+   },
+   {
+    "text": "The present temple dates largely from the 15th-16th century, after an earlier shrine was destroyed in 1473.",
+    "source": "https://en.wikipedia.org/wiki/Dwarkadhish_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Dwarkadhish%20Temple%20%28Jagat%20Mandir%29%2C%20Dwarka%2C%20Gujarat"
+ },
+ {
+  "region": "gujarat",
+  "name": "Ambaji Mata Temple (Arasuri Amba Mandir)",
+  "town": "Ambaji",
+  "state": "Gujarat",
+  "deity": "Goddess Amba (Ambaji)",
+  "lat": 24.33,
+  "lon": 72.85,
+  "wiki": "https://en.wikipedia.org/wiki/Ambaji_Mata_Temple",
+  "facts": [
+   {
+    "text": "Revered as one of the major Shakta pithas; tradition holds that Sati's heart fell here.",
+    "source": "https://en.wikipedia.org/wiki/Ambaji_Mata_Temple"
+   },
+   {
+    "text": "The sanctum has no idol: worship centres on the sacred Visa Yantra, dressed to resemble the seated goddess.",
+    "source": "https://en.wikipedia.org/wiki/Ambaji_Mata_Temple"
+   },
+   {
+    "text": "Its biggest annual gathering is the Bhadarvi Poonam fair, culminating on the full moon of Bhadrapada.",
+    "source": "https://en.wikipedia.org/wiki/Ambaji_Mata_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Ambaji%20Mata%20Temple%20%28Arasuri%20Amba%20Mandir%29%2C%20Ambaji%2C%20Gujarat"
+ },
+ {
+  "region": "gujarat",
+  "name": "Kalika (Mahakali) Mata Temple, Pavagadh",
+  "town": "Pavagadh (near Halol)",
+  "state": "Gujarat",
+  "deity": "Mahakali / Kalika Mata",
+  "lat": 22.4611,
+  "lon": 73.5117,
+  "wiki": "https://en.wikipedia.org/wiki/Kalika_Mata_Temple,_Pavagadh",
+  "facts": [
+   {
+    "text": "Stands on the summit of Pavagadh Hill, about 762 m above sea level.",
+    "source": "https://en.wikipedia.org/wiki/Kalika_Mata_Temple,_Pavagadh"
+   },
+   {
+    "text": "Part of the Champaner-Pavagadh Archaeological Park, a UNESCO World Heritage Site.",
+    "source": "https://en.wikipedia.org/wiki/Kalika_Mata_Temple,_Pavagadh"
+   },
+   {
+    "text": "The central image of Mahakali is flanked by Kali and Bahuchara Mata.",
+    "source": "https://en.wikipedia.org/wiki/Kalika_Mata_Temple,_Pavagadh"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Kalika%20%28Mahakali%29%20Mata%20Temple%2C%20Pavagadh%2C%20Pavagadh%20%28near%20Halol%29%2C%20Gujarat"
+ },
+ {
+  "region": "gujarat",
+  "name": "Swaminarayan Akshardham (Gandhinagar)",
+  "town": "Gandhinagar",
+  "state": "Gujarat",
+  "deity": "Swaminarayan (Bhagwan Swaminarayan)",
+  "lat": 23.2292,
+  "lon": 72.6742,
+  "wiki": "https://en.wikipedia.org/wiki/Swaminarayan_Akshardham_(Gandhinagar)",
+  "facts": [
+   {
+    "text": "Built by the BAPS Swaminarayan organisation under Pramukh Swami Maharaj and inaugurated on 4 November 1992.",
+    "source": "https://en.wikipedia.org/wiki/Swaminarayan_Akshardham_(Gandhinagar)"
+   },
+   {
+    "text": "The central temple is made from about 6,000 tonnes of pink sandstone from Rajasthan.",
+    "source": "https://en.wikipedia.org/wiki/Swaminarayan_Akshardham_(Gandhinagar)"
+   },
+   {
+    "text": "Its sanctum holds a seven-foot, gold-leafed murti of Swaminarayan.",
+    "source": "https://en.wikipedia.org/wiki/Swaminarayan_Akshardham_(Gandhinagar)"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Swaminarayan%20Akshardham%20%28Gandhinagar%29%2C%20Gandhinagar%2C%20Gujarat"
+ },
+ {
+  "region": "haryana",
+  "name": "Brahma Sarovar",
+  "town": "Kurukshetra",
+  "state": "Haryana",
+  "deity": "Sacred tank (Brahma); Shiva shrine in the tank",
+  "lat": 29.96,
+  "lon": 76.83,
+  "wiki": "https://en.wikipedia.org/wiki/Brahma_Sarovar",
+  "facts": [
+   {
+    "text": "A huge sacred tank about 3,600 ft long and 1,500 ft wide.",
+    "source": "https://en.wikipedia.org/wiki/Brahma_Sarovar"
+   },
+   {
+    "text": "During Gita Jayanti, lamps are floated on the water in the 'deep daan' ceremony.",
+    "source": "https://en.wikipedia.org/wiki/Brahma_Sarovar"
+   },
+   {
+    "text": "Crowds gather to bathe here during solar eclipses; a Shiva shrine stands in the tank, reached by a bridge.",
+    "source": "https://en.wikipedia.org/wiki/Brahma_Sarovar"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Brahma%20Sarovar%2C%20Kurukshetra%2C%20Haryana"
+ },
+ {
+  "region": "haryana",
+  "name": "Jyotisar",
+  "town": "Kurukshetra",
+  "state": "Haryana",
+  "deity": "Krishna (site of the Bhagavad Gita)",
+  "lat": 29.9614,
+  "lon": 76.7711,
+  "wiki": "https://en.wikipedia.org/wiki/Jyotisar",
+  "facts": [
+   {
+    "text": "According to tradition, Krishna taught the Bhagavad Gita to Arjuna here.",
+    "source": "https://en.wikipedia.org/wiki/Jyotisar"
+   },
+   {
+    "text": "A banyan tree on a raised platform is revered as an offshoot of the tree of the Gita sermon.",
+    "source": "https://en.wikipedia.org/wiki/Jyotisar"
+   },
+   {
+    "text": "A focal venue of the International Gita Mahotsav held every December.",
+    "source": "https://en.wikipedia.org/wiki/Jyotisar"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Jyotisar%2C%20Kurukshetra%2C%20Haryana"
+ },
+ {
+  "region": "haryana",
+  "name": "Mata Mansa Devi Mandir",
+  "town": "Bilaspur village (near Mani Majra), Panchkula",
+  "state": "Haryana",
+  "deity": "Mansa Devi (form of Shakti)",
+  "lat": 30.7653,
+  "lon": 76.8269,
+  "wiki": "https://en.wikipedia.org/wiki/Mata_Mansa_Devi_Mandir",
+  "facts": [
+   {
+    "text": "The main temple was built between 1811 and 1815 by the ruler of Mani Majra.",
+    "source": "https://en.wikipedia.org/wiki/Mata_Mansa_Devi_Mandir"
+   },
+   {
+    "text": "Two nine-day Navratra melas are held each year, in Chaitra and Ashvin.",
+    "source": "https://en.wikipedia.org/wiki/Mata_Mansa_Devi_Mandir"
+   },
+   {
+    "text": "Managed by the Shri Mata Mansa Devi Shrine Board set up by the Haryana government.",
+    "source": "https://en.wikipedia.org/wiki/Mata_Mansa_Devi_Mandir"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Mata%20Mansa%20Devi%20Mandir%2C%20Bilaspur%20village%20%28near%20Mani%20Majra%29%2C%20Panchkula%2C%20Haryana"
+ },
+ {
+  "region": "haryana",
+  "name": "Sheetla Mata Mandir",
+  "town": "Gurugram",
+  "state": "Haryana",
+  "deity": "Sheetla Mata",
+  "lat": 28.4783,
+  "lon": 77.0305,
+  "wiki": "https://en.wikipedia.org/wiki/Sheetla_Mata_Mandir_Gurgaon",
+  "facts": [
+   {
+    "text": "Local tradition identifies the goddess with Kripi, wife of Guru Dronacharya of the Mahabharata.",
+    "source": "https://en.wikipedia.org/wiki/Sheetla_Mata_Mandir_Gurgaon"
+   },
+   {
+    "text": "Draws large crowds during Navaratri.",
+    "source": "https://en.wikipedia.org/wiki/Sheetla_Mata_Mandir_Gurgaon"
+   },
+   {
+    "text": "Located on Sheetla Mata Road in old Gurugram, the city once known as Gurgaon.",
+    "source": "https://en.wikipedia.org/wiki/Sheetla_Mata_Mandir_Gurgaon"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Sheetla%20Mata%20Mandir%2C%20Gurugram%2C%20Haryana"
+ },
+ {
+  "region": "himachal-pradesh",
+  "name": "Jwalamukhi Temple (Jwala Ji)",
+  "town": "Jawalamukhi",
+  "state": "Himachal Pradesh",
+  "deity": "Jwala Devi (goddess worshipped as a natural flame)",
+  "lat": 31.8752,
+  "lon": 76.3243,
+  "wiki": "https://en.wikipedia.org/wiki/Jwalamukhi_temple,_Himachal_Pradesh",
+  "facts": [
+   {
+    "text": "Regarded as one of the major Shakti Peetha shrines of the goddess.",
+    "source": "https://en.wikipedia.org/wiki/Jwalamukhi_temple,_Himachal_Pradesh"
+   },
+   {
+    "text": "There is no idol; the goddess is worshipped as a flame issuing from a fissure in the rock, over which the shrine is built.",
+    "source": "https://en.wikipedia.org/wiki/Jwalamukhi_temple,_Himachal_Pradesh"
+   },
+   {
+    "text": "The main shrine has a gilded dome and a silver-plated folding door donated by Kharak Singh.",
+    "source": "https://en.wikipedia.org/wiki/Jwalamukhi_temple,_Himachal_Pradesh"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Jwalamukhi%20Temple%20%28Jwala%20Ji%29%2C%20Jawalamukhi%2C%20Himachal%20Pradesh"
+ },
+ {
+  "region": "himachal-pradesh",
+  "name": "Shri Naina Devi Temple",
+  "town": "Naina Devi",
+  "state": "Himachal Pradesh",
+  "deity": "Naina Devi (form of Shakti)",
+  "lat": 31.306,
+  "lon": 76.5364,
+  "wiki": "https://en.wikipedia.org/wiki/Naina_Devi",
+  "facts": [
+   {
+    "text": "A Shakti Peetha; according to tradition, it marks the spot where Sati's eye fell.",
+    "source": "https://en.wikipedia.org/wiki/Naina_Devi"
+   },
+   {
+    "text": "Stands on a hilltop overlooking the Gobind Sagar reservoir of the Bhakra dam; a cable car runs up from the base.",
+    "source": "https://en.wikipedia.org/wiki/Naina_Devi"
+   },
+   {
+    "text": "Navaratri and the month of Shravan draw the largest crowds of pilgrims.",
+    "source": "https://en.wikipedia.org/wiki/Naina_Devi"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Shri%20Naina%20Devi%20Temple%2C%20Naina%20Devi%2C%20Himachal%20Pradesh"
+ },
+ {
+  "region": "himachal-pradesh",
+  "name": "Mata Chintpurni Temple",
+  "town": "Chintpurni",
+  "state": "Himachal Pradesh",
+  "deity": "Chhinnamastika (Chhinnamasta) Devi",
+  "lat": 31.8086,
+  "lon": 76.1029,
+  "wiki": "https://en.wikipedia.org/wiki/Chintpurni",
+  "facts": [
+   {
+    "text": "Counted among the Shakti Peethas; according to tradition, Sati's forehead/consciousness fell here.",
+    "source": "https://en.wikipedia.org/wiki/Chintpurni"
+   },
+   {
+    "text": "The goddess is worshipped as Chhinnamastika, the headless form of Devi.",
+    "source": "https://en.wikipedia.org/wiki/Chintpurni"
+   },
+   {
+    "text": "Tradition credits a devotee named Mai Das with founding the shrine; Navratri is its main festival.",
+    "source": "https://en.wikipedia.org/wiki/Chintpurni"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Mata%20Chintpurni%20Temple%2C%20Chintpurni%2C%20Himachal%20Pradesh"
+ },
+ {
+  "region": "himachal-pradesh",
+  "name": "Shri Chamunda Devi Mandir",
+  "town": "Padar (near Dharamshala)",
+  "state": "Himachal Pradesh",
+  "deity": "Chamunda Devi (form of Durga)",
+  "lat": 32.1483,
+  "lon": 76.4192,
+  "wiki": "https://en.wikipedia.org/wiki/Shri_Chamunda_Devi_Mandir",
+  "facts": [
+   {
+    "text": "Dedicated to Chamunda, a fierce form of Durga; the present temple is about 400 years old.",
+    "source": "https://en.wikipedia.org/wiki/Shri_Chamunda_Devi_Mandir"
+   },
+   {
+    "text": "According to tradition, a 16th-century king moved the idol here from an older hilltop shrine (Aadi Himani Chamunda) after the goddess appeared to a priest in a dream.",
+    "source": "https://en.wikipedia.org/wiki/Shri_Chamunda_Devi_Mandir"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Shri%20Chamunda%20Devi%20Mandir%2C%20Padar%20%28near%20Dharamshala%29%2C%20Himachal%20Pradesh"
+ },
+ {
+  "region": "himachal-pradesh",
+  "name": "Hidimba Devi Temple (Dhungari Temple)",
+  "town": "Manali",
+  "state": "Himachal Pradesh",
+  "deity": "Hidimba Devi",
+  "lat": 32.2423,
+  "lon": 77.1874,
+  "wiki": "https://en.wikipedia.org/wiki/Hidimba_Devi_Temple",
+  "facts": [
+   {
+    "text": "Built in 1553 CE by Maharaja Bahadur Singh.",
+    "source": "https://en.wikipedia.org/wiki/Hidimba_Devi_Temple"
+   },
+   {
+    "text": "A wooden pagoda-style shrine about 24 m tall, set in a cedar (deodar) forest called Dhungiri Van Vihar.",
+    "source": "https://en.wikipedia.org/wiki/Hidimba_Devi_Temple"
+   },
+   {
+    "text": "Built around a cave where, according to tradition, Hidimba (wife of Bhima in the Mahabharata) meditated; a rock inside is worshipped.",
+    "source": "https://en.wikipedia.org/wiki/Hidimba_Devi_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Hidimba%20Devi%20Temple%20%28Dhungari%20Temple%29%2C%20Manali%2C%20Himachal%20Pradesh"
+ },
+ {
+  "region": "jammu-kashmir",
+  "name": "Shri Mata Vaishno Devi Temple",
+  "town": "Katra (base town); shrine on Trikuta mountain",
+  "state": "Jammu and Kashmir",
+  "deity": "Vaishno Devi (Mahakali, Mahalakshmi and Mahasaraswati)",
+  "lat": 33.0299,
+  "lon": 74.9482,
+  "wiki": "https://en.wikipedia.org/wiki/Vaishno_Devi_Temple",
+  "facts": [
+   {
+    "text": "Located on Trikuta mountain at about 1,580 m, reached by a trek from Katra.",
+    "source": "https://en.wikipedia.org/wiki/Vaishno_Devi_Temple"
+   },
+   {
+    "text": "The goddess is worshipped as a manifestation of Mahakali, Mahalakshmi and Mahasaraswati.",
+    "source": "https://en.wikipedia.org/wiki/Vaishno_Devi_Temple"
+   },
+   {
+    "text": "Managed by the Shri Mata Vaishno Devi Shrine Board, chaired by the J&K Governor/Lieutenant Governor since 1986.",
+    "source": "https://en.wikipedia.org/wiki/Vaishno_Devi_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Shri%20Mata%20Vaishno%20Devi%20Temple%2C%20Katra%20%28base%20town%29%3B%20shrine%20on%20Trikuta%20mountain%2C%20Jammu%20and%20Kashmir"
+ },
+ {
+  "region": "jammu-kashmir",
+  "name": "Amarnath Cave Temple",
+  "town": "Near Pahalgam",
+  "state": "Jammu and Kashmir",
+  "deity": "Shiva (natural ice lingam)",
+  "lat": 34.2149,
+  "lon": 75.5008,
+  "wiki": "https://en.wikipedia.org/wiki/Amarnath_Temple",
+  "facts": [
+   {
+    "text": "A cave shrine at about 3,888 m, open to pilgrims only for a short season in summer.",
+    "source": "https://en.wikipedia.org/wiki/Amarnath_Temple"
+   },
+   {
+    "text": "Its ice lingam is a natural stalagmite that grows and shrinks with the seasons.",
+    "source": "https://en.wikipedia.org/wiki/Amarnath_Temple"
+   },
+   {
+    "text": "The yatra traditionally closes on Shravan Purnima (Raksha Bandhan) when the Chhari Mubarak mace reaches the cave.",
+    "source": "https://www.dailyexcelsior.com/amarnath-yatra-concludes-on-raksha-bandhan-with-chhari-mubarak-prayers/"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Amarnath%20Cave%20Temple%2C%20Near%20Pahalgam%2C%20Jammu%20and%20Kashmir"
+ },
+ {
+  "region": "jammu-kashmir",
+  "name": "Kheer Bhawani (Ragnya Devi) Temple",
+  "town": "Tulmulla",
+  "state": "Jammu and Kashmir",
+  "deity": "Goddess Kheer Bhawani (Ragnya / Rajna Devi)",
+  "lat": 34.2211,
+  "lon": 74.73,
+  "wiki": "https://en.wikipedia.org/wiki/Kheer_Bhawani_Temple",
+  "facts": [
+   {
+    "text": "Built over a sacred spring about 25 km north-east of Srinagar.",
+    "source": "https://en.wikipedia.org/wiki/Kheer_Bhawani_Temple"
+   },
+   {
+    "text": "Named after kheer, the milk-and-rice pudding offered to the goddess.",
+    "source": "https://en.wikipedia.org/wiki/Kheer_Bhawani_Temple"
+   },
+   {
+    "text": "Kashmiri Hindus widely regard her as their protective family goddess (kuladevi).",
+    "source": "https://en.wikipedia.org/wiki/Kheer_Bhawani_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Kheer%20Bhawani%20%28Ragnya%20Devi%29%20Temple%2C%20Tulmulla%2C%20Jammu%20and%20Kashmir"
+ },
+ {
+  "region": "jammu-kashmir",
+  "name": "Shankaracharya Temple (Jyeshteshwara Temple)",
+  "town": "Srinagar",
+  "state": "Jammu and Kashmir",
+  "deity": "Shiva",
+  "lat": 34.0789,
+  "lon": 74.8436,
+  "wiki": "https://en.wikipedia.org/wiki/Shankaracharya_Temple",
+  "facts": [
+   {
+    "text": "Sits atop the Zabarwan range, about 300 m above Srinagar.",
+    "source": "https://en.wikipedia.org/wiki/Shankaracharya_Temple"
+   },
+   {
+    "text": "A Monument of National Importance protected by the Archaeological Survey of India.",
+    "source": "https://en.wikipedia.org/wiki/Shankaracharya_Temple"
+   },
+   {
+    "text": "Tradition links it with Adi Shankara, after whom the temple and hill are named.",
+    "source": "https://en.wikipedia.org/wiki/Shankaracharya_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Shankaracharya%20Temple%20%28Jyeshteshwara%20Temple%29%2C%20Srinagar%2C%20Jammu%20and%20Kashmir"
+ },
+ {
+  "region": "jammu-kashmir",
+  "name": "Raghunath Temple",
+  "town": "Jammu",
+  "state": "Jammu and Kashmir",
+  "deity": "Rama (Raghunath)",
+  "lat": 32.7304,
+  "lon": 74.8623,
+  "wiki": "https://en.wikipedia.org/wiki/Raghunath_Temple",
+  "facts": [
+   {
+    "text": "Begun by Maharaja Gulab Singh in 1835 and completed by his son Ranbir Singh in 1860.",
+    "source": "https://en.wikipedia.org/wiki/Raghunath_Temple"
+   },
+   {
+    "text": "A complex of seven shrines whose towers have gold-plated spires.",
+    "source": "https://en.wikipedia.org/wiki/Raghunath_Temple"
+   },
+   {
+    "text": "Its library preserves over 6,000 manuscripts, including Sanskrit works in the Sharada script.",
+    "source": "https://en.wikipedia.org/wiki/Raghunath_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Raghunath%20Temple%2C%20Jammu%2C%20Jammu%20and%20Kashmir"
+ },
+ {
+  "region": "jharkhand",
+  "name": "Baidyanath Temple (Baba Baidyanath Dham)",
+  "town": "Deoghar",
+  "state": "Jharkhand",
+  "deity": "Shiva as Baidyanath",
+  "lat": 24.4925,
+  "lon": 86.7,
+  "wiki": "https://en.wikipedia.org/wiki/Baidyanath_Temple",
+  "facts": [
+   {
+    "text": "One of the twelve Jyotirlingas of Shiva.",
+    "source": "https://en.wikipedia.org/wiki/Baidyanath_Temple"
+   },
+   {
+    "text": "Also revered as a Shakti Peetha, where the goddess is worshipped as Jayadurga.",
+    "source": "https://en.wikipedia.org/wiki/Baidyanath_Temple"
+   },
+   {
+    "text": "In Shravan, pilgrims carry Ganga water from Sultanganj in Bihar to offer at the shrine.",
+    "source": "https://en.wikipedia.org/wiki/Baidyanath_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Baidyanath%20Temple%20%28Baba%20Baidyanath%20Dham%29%2C%20Deoghar%2C%20Jharkhand"
+ },
+ {
+  "region": "jharkhand",
+  "name": "Chhinnamastika (Chhinnamasta) Temple",
+  "town": "Rajrappa",
+  "state": "Jharkhand",
+  "deity": "Chhinnamasta (one of the ten Mahavidyas)",
+  "lat": 23.6322,
+  "lon": 85.6939,
+  "wiki": "https://en.wikipedia.org/wiki/Chhinnamasta_Temple,_Rajrappa",
+  "facts": [
+   {
+    "text": "Stands where the Bhairavi (Bhera) river meets the Damodar, near the Rajrappa falls.",
+    "source": "https://en.wikipedia.org/wiki/Chhinnamasta_Temple,_Rajrappa"
+   },
+   {
+    "text": "The goddess is worshipped as a natural rock covered with an eight-metal (ashtadhatu) sheath.",
+    "source": "https://en.wikipedia.org/wiki/Chhinnamasta_Temple,_Rajrappa"
+   },
+   {
+    "text": "Shrines to other Mahavidyas and deities surround the main temple.",
+    "source": "https://en.wikipedia.org/wiki/Chhinnamasta_Temple,_Rajrappa"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Chhinnamastika%20%28Chhinnamasta%29%20Temple%2C%20Rajrappa%2C%20Jharkhand"
+ },
+ {
+  "region": "jharkhand",
+  "name": "Baba Basukinath Temple",
+  "town": "Basukinath",
+  "state": "Jharkhand",
+  "deity": "Shiva as Basukinath",
+  "lat": 24.39,
+  "lon": 87.08,
+  "wiki": "https://en.wikipedia.org/wiki/Basukinath",
+  "facts": [
+   {
+    "text": "Pilgrims on the Shravan kanwar pilgrimage often visit both Basukinath and Baidyanath in Deoghar.",
+    "source": "https://en.wikipedia.org/wiki/Basukinath"
+   },
+   {
+    "text": "Shravani Mela in July-August is the temple's busiest period.",
+    "source": "https://en.wikipedia.org/wiki/Basukinath"
+   },
+   {
+    "text": "Devotees traditionally greet one another with 'Bam Basuki'.",
+    "source": "https://en.wikipedia.org/wiki/Basukinath"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Baba%20Basukinath%20Temple%2C%20Basukinath%2C%20Jharkhand"
+ },
+ {
+  "region": "jharkhand",
+  "name": "Jagannath Temple, Ranchi",
+  "town": "Jagannathpur, Ranchi",
+  "state": "Jharkhand",
+  "deity": "Jagannath",
+  "lat": 23.3169,
+  "lon": 85.2817,
+  "wiki": "https://en.wikipedia.org/wiki/Jagannath_Temple,_Ranchi",
+  "facts": [
+   {
+    "text": "Built in 1691 by Thakur Ani Nath Shahdeo of Barkagarh; rebuilt after it collapsed in 1990.",
+    "source": "https://en.wikipedia.org/wiki/Jagannath_Temple,_Ranchi"
+   },
+   {
+    "text": "Its hilltop shrine is in Kalinga style, a smaller version of the Puri temple.",
+    "source": "https://en.wikipedia.org/wiki/Jagannath_Temple,_Ranchi"
+   },
+   {
+    "text": "A Rath Yatra and fair are held here in Ashadha, as at Puri.",
+    "source": "https://en.wikipedia.org/wiki/Jagannath_Temple,_Ranchi"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Jagannath%20Temple%2C%20Ranchi%2C%20Jagannathpur%2C%20Ranchi%2C%20Jharkhand"
+ },
+ {
+  "region": "jharkhand",
+  "name": "Pahari Mandir",
+  "town": "Ranchi",
+  "state": "Jharkhand",
+  "deity": "Shiva",
+  "lat": 23.375,
+  "lon": 85.311,
+  "wiki": "https://en.wikipedia.org/wiki/Pahari_Mandir",
+  "facts": [
+   {
+    "text": "A hilltop Shiva temple in Ranchi, crowded with devotees in Sawan and on Shivaratri.",
+    "source": "https://en.wikipedia.org/wiki/Pahari_Mandir"
+   },
+   {
+    "text": "The national flag is hoisted here every Independence Day and Republic Day, alongside religious flags.",
+    "source": "https://en.wikipedia.org/wiki/Pahari_Mandir"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Pahari%20Mandir%2C%20Ranchi%2C%20Jharkhand"
+ },
+ {
+  "region": "karnataka",
+  "name": "Chamundeshwari Temple",
+  "town": "Chamundi Hills, Mysuru",
+  "state": "Karnataka",
+  "deity": "Chamundeshwari (Durga)",
+  "lat": 12.2725,
+  "lon": 76.6706,
+  "wiki": "https://en.wikipedia.org/wiki/Chamundeshwari_Temple",
+  "facts": [
+   {
+    "text": "The temple crowns Chamundi Hills, about 13 km from Mysuru, and the goddess is the Mysore royal family's tutelary deity.",
+    "source": "https://en.wikipedia.org/wiki/Chamundeshwari_Temple"
+   },
+   {
+    "text": "A stairway of 1,000 steps leads up the hill; a large granite Nandi installed in 1664 stands partway up.",
+    "source": "https://en.wikipedia.org/wiki/Chamundeshwari_Temple"
+   },
+   {
+    "text": "Dasara is its greatest festival, when the goddess is adorned in nine forms over Navaratri.",
+    "source": "https://en.wikipedia.org/wiki/Chamundeshwari_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Chamundeshwari%20Temple%2C%20Chamundi%20Hills%2C%20Mysuru%2C%20Karnataka"
+ },
+ {
+  "region": "karnataka",
+  "name": "Udupi Sri Krishna Matha",
+  "town": "Udupi",
+  "state": "Karnataka",
+  "deity": "Krishna",
+  "lat": 13.3322,
+  "lon": 74.7461,
+  "wiki": "https://en.wikipedia.org/wiki/Udupi_Sri_Krishna_Matha",
+  "facts": [
+   {
+    "text": "Founded by the Dvaita philosopher Madhvacharya in the 13th century.",
+    "source": "https://en.wikipedia.org/wiki/Udupi_Sri_Krishna_Matha"
+   },
+   {
+    "text": "Devotees view Krishna through a silver-plated window with nine openings, the Navagraha Kindi.",
+    "source": "https://en.wikipedia.org/wiki/Udupi_Sri_Krishna_Matha"
+   },
+   {
+    "text": "Eight monasteries, the Ashta Mathas, take turns running the temple in two-year cycles called Paryaya.",
+    "source": "https://en.wikipedia.org/wiki/Udupi_Sri_Krishna_Matha"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Udupi%20Sri%20Krishna%20Matha%2C%20Udupi%2C%20Karnataka"
+ },
+ {
+  "region": "karnataka",
+  "name": "Kukke Subramanya Temple",
+  "town": "Subramanya",
+  "state": "Karnataka",
+  "deity": "Subrahmanya (Kartikeya), lord of serpents",
+  "lat": 12.6634,
+  "lon": 75.6158,
+  "wiki": "https://en.wikipedia.org/wiki/Kukke_Subramanya_Temple",
+  "facts": [
+   {
+    "text": "Lord Subrahmanya is worshipped here as lord of serpents, beside the Kumaradhara river at the foot of Kumara Parvatha.",
+    "source": "https://en.wikipedia.org/wiki/Kukke_Subramanya_Temple"
+   },
+   {
+    "text": "Devotees perform rites such as Sarpa Samskara and Ashlesha Bali here for relief from Sarpa Dosha.",
+    "source": "https://en.wikipedia.org/wiki/Kukke_Subramanya_Temple"
+   },
+   {
+    "text": "It is counted among the seven sacred places of the Parashurama Kshetra on the coast.",
+    "source": "https://en.wikipedia.org/wiki/Kukke_Subramanya_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Kukke%20Subramanya%20Temple%2C%20Subramanya%2C%20Karnataka"
+ },
+ {
+  "region": "karnataka",
+  "name": "Dharmasthala Manjunatha Temple",
+  "town": "Dharmasthala",
+  "state": "Karnataka",
+  "deity": "Shiva as Manjunatha",
+  "lat": 12.9504,
+  "lon": 75.3808,
+  "wiki": "https://en.wikipedia.org/wiki/Dharmasthala_Temple",
+  "facts": [
+   {
+    "text": "Shiva is worshipped here as Manjunatha, alongside the goddess Ammanavaru and the Jain Tirthankara Chandraprabha.",
+    "source": "https://en.wikipedia.org/wiki/Dharmasthala_Temple"
+   },
+   {
+    "text": "Unusually, the Shiva temple is served by Vaishnava Madhva priests and administered by the Jain Heggade family.",
+    "source": "https://en.wikipedia.org/wiki/Dharmasthala_Temple"
+   },
+   {
+    "text": "Laksha Deepotsava, the festival of lamps, and Maha Shivaratri are major celebrations.",
+    "source": "https://en.wikipedia.org/wiki/Dharmasthala_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Dharmasthala%20Manjunatha%20Temple%2C%20Dharmasthala%2C%20Karnataka"
+ },
+ {
+  "region": "karnataka",
+  "name": "Sringeri Sharadamba Temple",
+  "town": "Sringeri",
+  "state": "Karnataka",
+  "deity": "Sharadamba (Saraswati)",
+  "lat": 13.4181,
+  "lon": 75.2519,
+  "wiki": "https://en.wikipedia.org/wiki/Sringeri_Sharada_Peetham",
+  "facts": [
+   {
+    "text": "The goddess Sharadamba is the presiding deity of the Sringeri Sharada Peetham, on the bank of the Tunga river.",
+    "source": "https://en.wikipedia.org/wiki/Sringeri_Sharada_Peetham"
+   },
+   {
+    "text": "According to tradition, Adi Shankara installed the original sandalwood image; a gold image replaced it in the Vijayanagara period.",
+    "source": "https://en.wikipedia.org/wiki/Sringeri_Sharada_Peetham"
+   },
+   {
+    "text": "The nearby Vidyashankara temple, begun in the 14th century, blends Hoysala and Vijayanagara styles.",
+    "source": "https://en.wikipedia.org/wiki/Sringeri_Sharada_Peetham"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Sringeri%20Sharadamba%20Temple%2C%20Sringeri%2C%20Karnataka"
+ },
+ {
+  "region": "kerala",
+  "name": "Sabarimala Sree Dharma Sastha Temple",
+  "town": "Sabarimala",
+  "state": "Kerala",
+  "deity": "Ayyappa (Dharma Sastha)",
+  "lat": 9.4346,
+  "lon": 77.0814,
+  "wiki": "https://en.wikipedia.org/wiki/Sabarimala_Temple",
+  "facts": [
+   {
+    "text": "The hilltop shrine is surrounded by 18 hills inside the Periyar Tiger Reserve.",
+    "source": "https://en.wikipedia.org/wiki/Sabarimala_Temple"
+   },
+   {
+    "text": "It opens only for the Mandala-Makaravilakku season, Vishu and the first days of each Malayalam month.",
+    "source": "https://en.wikipedia.org/wiki/Sabarimala_Temple"
+   },
+   {
+    "text": "Ayyappa is worshipped here as an eternal celibate (brahmachari).",
+    "source": "https://en.wikipedia.org/wiki/Sabarimala_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Sabarimala%20Sree%20Dharma%20Sastha%20Temple%2C%20Sabarimala%2C%20Kerala"
+ },
+ {
+  "region": "kerala",
+  "name": "Guruvayur Temple (Guruvayur Sree Krishna Temple)",
+  "town": "Guruvayur",
+  "state": "Kerala",
+  "deity": "Guruvayurappan (Krishna-Vishnu)",
+  "lat": 10.5945,
+  "lon": 76.039,
+  "wiki": "https://en.wikipedia.org/wiki/Guruvayur_Temple",
+  "facts": [
+   {
+    "text": "According to tradition, the name joins Guru (Brihaspati) and Vayu, who are said to have installed the idol here.",
+    "source": "https://en.wikipedia.org/wiki/Guruvayur_Temple"
+   },
+   {
+    "text": "It is built in the traditional Kerala style, with copper-sheeted sloping roofs and an east-facing sanctum.",
+    "source": "https://en.wikipedia.org/wiki/Guruvayur_Temple"
+   },
+   {
+    "text": "Murals on the sanctum walls were damaged in a 1970 fire and restored in the 1980s.",
+    "source": "https://en.wikipedia.org/wiki/Guruvayur_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Guruvayur%20Temple%20%28Guruvayur%20Sree%20Krishna%20Temple%29%2C%20Guruvayur%2C%20Kerala"
+ },
+ {
+  "region": "kerala",
+  "name": "Padmanabhaswamy Temple",
+  "town": "Thiruvananthapuram",
+  "state": "Kerala",
+  "deity": "Vishnu as Anantha Padmanabhaswamy (reclining on Shesha)",
+  "lat": 8.4828,
+  "lon": 76.9436,
+  "wiki": "https://en.wikipedia.org/wiki/Padmanabhaswamy_Temple",
+  "facts": [
+   {
+    "text": "It is one of the 108 Divya Desams revered in the Sri Vaishnava tradition.",
+    "source": "https://en.wikipedia.org/wiki/Padmanabhaswamy_Temple"
+   },
+   {
+    "text": "Vishnu is shown in yogic sleep on the serpent Shesha.",
+    "source": "https://en.wikipedia.org/wiki/Padmanabhaswamy_Temple"
+   },
+   {
+    "text": "Padmanabhaswamy is the tutelary deity of the former Travancore royal family.",
+    "source": "https://en.wikipedia.org/wiki/Padmanabhaswamy_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Padmanabhaswamy%20Temple%2C%20Thiruvananthapuram%2C%20Kerala"
+ },
+ {
+  "region": "kerala",
+  "name": "Attukal Bhagavathy Temple",
+  "town": "Attukal, Thiruvananthapuram",
+  "state": "Kerala",
+  "deity": "Attukal Bhagavathy (Bhadrakali, identified with Kannagi)",
+  "lat": 8.4699,
+  "lon": 76.9555,
+  "wiki": "https://en.wikipedia.org/wiki/Attukal_Temple",
+  "facts": [
+   {
+    "text": "The goddess is identified with Bhadrakali and also with Kannagi, heroine of the Tamil epic Silappatikaram.",
+    "source": "https://en.wikipedia.org/wiki/Attukal_Temple"
+   },
+   {
+    "text": "Its Attukal Pongala festival is listed by Guinness World Records as a huge gathering of women for a religious activity.",
+    "source": "https://en.wikipedia.org/wiki/Attukal_Temple"
+   },
+   {
+    "text": "The temple is about two kilometres from the Padmanabhaswamy Temple.",
+    "source": "https://en.wikipedia.org/wiki/Attukal_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Attukal%20Bhagavathy%20Temple%2C%20Attukal%2C%20Thiruvananthapuram%2C%20Kerala"
+ },
+ {
+  "region": "kerala",
+  "name": "Vadakkunnathan (Vadakkumnathan) Temple",
+  "town": "Thrissur",
+  "state": "Kerala",
+  "deity": "Shiva (Vadakkunnathan)",
+  "lat": 10.5244,
+  "lon": 76.2144,
+  "wiki": "https://en.wikipedia.org/wiki/Vadakkunnathan_Temple",
+  "facts": [
+   {
+    "text": "It is a classic example of Kerala temple architecture, with a tower on each of its four sides.",
+    "source": "https://en.wikipedia.org/wiki/Vadakkunnathan_Temple"
+   },
+   {
+    "text": "Its Mahabharata murals and the temple are protected as a National Monument.",
+    "source": "https://en.wikipedia.org/wiki/Vadakkunnathan_Temple"
+   },
+   {
+    "text": "The Thekkinkadu Maidan around the temple is the main venue of the Thrissur Pooram festival.",
+    "source": "https://en.wikipedia.org/wiki/Vadakkunnathan_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Vadakkunnathan%20%28Vadakkumnathan%29%20Temple%2C%20Thrissur%2C%20Kerala"
+ },
+ {
+  "region": "madhya-pradesh",
+  "name": "Mahakaleshwar Jyotirlinga Temple",
+  "town": "Ujjain",
+  "state": "Madhya Pradesh",
+  "deity": "Shiva (Mahakaleshwar)",
+  "lat": 23.1828,
+  "lon": 75.7683,
+  "wiki": "https://en.wikipedia.org/wiki/Mahakaleshwar_Jyotirlinga",
+  "facts": [
+   {
+    "text": "One of the twelve Jyotirlinga shrines of Shiva, standing beside the Shipra river.",
+    "source": "https://en.wikipedia.org/wiki/Mahakaleshwar_Jyotirlinga"
+   },
+   {
+    "text": "The lingam faces south (Dakshinamurti), a feature unique among the twelve Jyotirlingas.",
+    "source": "https://en.wikipedia.org/wiki/Mahakaleshwar_Jyotirlinga"
+   },
+   {
+    "text": "The lingam is believed by devotees to be swayambhu, or self-manifested.",
+    "source": "https://en.wikipedia.org/wiki/Mahakaleshwar_Jyotirlinga"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Mahakaleshwar%20Jyotirlinga%20Temple%2C%20Ujjain%2C%20Madhya%20Pradesh"
+ },
+ {
+  "region": "madhya-pradesh",
+  "name": "Omkareshwar Temple",
+  "town": "Omkareshwar (Mandhata island)",
+  "state": "Madhya Pradesh",
+  "deity": "Shiva (Omkareshwar)",
+  "lat": 22.2456,
+  "lon": 76.1511,
+  "wiki": "https://en.wikipedia.org/wiki/Omkareshwar_Temple",
+  "facts": [
+   {
+    "text": "One of the twelve Jyotirlinga shrines of Shiva.",
+    "source": "https://en.wikipedia.org/wiki/Omkareshwar_Temple"
+   },
+   {
+    "text": "Located on Mandhata island in the Narmada, whose shape is said to resemble the Om symbol.",
+    "source": "https://en.wikipedia.org/wiki/Omkareshwar_Temple"
+   },
+   {
+    "text": "A second major Shiva shrine, Mamleshwar (Amaleshwar), stands on the river's southern bank.",
+    "source": "https://en.wikipedia.org/wiki/Omkareshwar_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Omkareshwar%20Temple%2C%20Omkareshwar%20%28Mandhata%20island%29%2C%20Madhya%20Pradesh"
+ },
+ {
+  "region": "madhya-pradesh",
+  "name": "Ram Raja Temple",
+  "town": "Orchha",
+  "state": "Madhya Pradesh",
+  "deity": "Rama worshipped as king (Raja Ram), with Sita and Lakshmana",
+  "lat": 25.3509,
+  "lon": 78.6393,
+  "wiki": "https://en.wikipedia.org/wiki/Ram_Raja_Temple",
+  "facts": [
+   {
+    "text": "Rama is worshipped here as a reigning king, in a palace rather than a conventional temple.",
+    "source": "https://en.wikipedia.org/wiki/Ram_Raja_Temple"
+   },
+   {
+    "text": "Police guards give the deity a daily armed guard of honour, as for a king.",
+    "source": "https://en.wikipedia.org/wiki/Ram_Raja_Temple"
+   },
+   {
+    "text": "According to tradition, Queen Ganesh Kunwari of Orchha brought the idol from Ayodhya in the 16th century.",
+    "source": "https://en.wikipedia.org/wiki/Ram_Raja_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Ram%20Raja%20Temple%2C%20Orchha%2C%20Madhya%20Pradesh"
+ },
+ {
+  "region": "madhya-pradesh",
+  "name": "Kandariya Mahadeva Temple",
+  "town": "Khajuraho",
+  "state": "Madhya Pradesh",
+  "deity": "Shiva",
+  "lat": 24.853,
+  "lon": 79.9197,
+  "wiki": "https://en.wikipedia.org/wiki/Kandariya_Mahadeva_Temple",
+  "facts": [
+   {
+    "text": "The largest and most ornate of the medieval Hindu temples at Khajuraho.",
+    "source": "https://en.wikipedia.org/wiki/Kandariya_Mahadeva_Temple"
+   },
+   {
+    "text": "Built by the Chandela ruler Vidyadhara in the early 11th century CE.",
+    "source": "https://en.wikipedia.org/wiki/Kandariya_Mahadeva_Temple"
+   },
+   {
+    "text": "Part of the Khajuraho group inscribed as a UNESCO World Heritage Site in 1986.",
+    "source": "https://en.wikipedia.org/wiki/Kandariya_Mahadeva_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Kandariya%20Mahadeva%20Temple%2C%20Khajuraho%2C%20Madhya%20Pradesh"
+ },
+ {
+  "region": "madhya-pradesh",
+  "name": "Maa Sharda Temple, Maihar",
+  "town": "Maihar",
+  "state": "Madhya Pradesh",
+  "deity": "Goddess Sharda (regarded as a form of Saraswati)",
+  "lat": 24.2612,
+  "lon": 80.7232,
+  "wiki": "https://en.wikipedia.org/wiki/Maa_Sharda_Mandir,_Maihar",
+  "facts": [
+   {
+    "text": "The shrine sits atop Trikut hill and is revered as a Shakta pitha.",
+    "source": "https://en.wikipedia.org/wiki/Maa_Sharda_Mandir,_Maihar"
+   },
+   {
+    "text": "According to tradition, Sati's necklace fell at Maihar.",
+    "source": "https://en.wikipedia.org/wiki/Maa_Sharda_Mandir,_Maihar"
+   },
+   {
+    "text": "Local legend links the temple to the warrior brothers Alha and Udal, said to be the goddess's first devotees.",
+    "source": "https://en.wikipedia.org/wiki/Maa_Sharda_Mandir,_Maihar"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Maa%20Sharda%20Temple%2C%20Maihar%2C%20Maihar%2C%20Madhya%20Pradesh"
+ },
+ {
+  "region": "maharashtra",
+  "name": "Shree Siddhivinayak Ganapati Mandir",
+  "town": "Mumbai (Prabhadevi)",
+  "state": "Maharashtra",
+  "deity": "Ganesha (Siddhivinayak)",
+  "lat": 19.0169,
+  "lon": 72.8304,
+  "wiki": "https://en.wikipedia.org/wiki/Siddhivinayak_Temple,_Mumbai",
+  "facts": [
+   {
+    "text": "Originally built on 19 November 1801 by Laxman Vithu and Deubai Patil.",
+    "source": "https://en.wikipedia.org/wiki/Siddhivinayak_Temple,_Mumbai"
+   },
+   {
+    "text": "The inner roof of the sanctum is gold-plated, and the wooden doors are carved with images of the Ashtavinayaka.",
+    "source": "https://en.wikipedia.org/wiki/Siddhivinayak_Temple,_Mumbai"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Shree%20Siddhivinayak%20Ganapati%20Mandir%2C%20Mumbai%20%28Prabhadevi%29%2C%20Maharashtra"
+ },
+ {
+  "region": "maharashtra",
+  "name": "Vithoba Temple (Shri Vitthal-Rukmini Mandir)",
+  "town": "Pandharpur",
+  "state": "Maharashtra",
+  "deity": "Vithoba (Vitthal, form of Vishnu/Krishna) with Rukmini (Rakhumai)",
+  "lat": 17.6667,
+  "lon": 75.3333,
+  "wiki": "https://en.wikipedia.org/wiki/Vithoba_Temple",
+  "facts": [
+   {
+    "text": "The main focus of the Warkari Wari, when pilgrims walk in groups (dindis) to Pandharpur for Ashadhi and Kartiki Ekadashi.",
+    "source": "https://en.wikipedia.org/wiki/Vithoba_Temple"
+   },
+   {
+    "text": "Stands on the bank of the Chandrabhaga, as the Bhima river is called at Pandharpur.",
+    "source": "https://en.wikipedia.org/wiki/Vithoba_Temple"
+   },
+   {
+    "text": "Devotees touch the temple's first step, called the Namdev Payari after the saint Namdev, before darshan.",
+    "source": "https://en.wikipedia.org/wiki/Vithoba_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Vithoba%20Temple%20%28Shri%20Vitthal-Rukmini%20Mandir%29%2C%20Pandharpur%2C%20Maharashtra"
+ },
+ {
+  "region": "maharashtra",
+  "name": "Trimbakeshwar Shiva Temple",
+  "town": "Trimbak",
+  "state": "Maharashtra",
+  "deity": "Shiva (Trimbakeshwar)",
+  "lat": 19.9322,
+  "lon": 73.5308,
+  "wiki": "https://en.wikipedia.org/wiki/Trimbakeshwar_Temple",
+  "facts": [
+   {
+    "text": "One of the twelve Jyotirlingas of Shiva.",
+    "source": "https://en.wikipedia.org/wiki/Trimbakeshwar_Temple"
+   },
+   {
+    "text": "The linga is unusual in having three faces, representing Brahma, Vishnu and Shiva.",
+    "source": "https://en.wikipedia.org/wiki/Trimbakeshwar_Temple"
+   },
+   {
+    "text": "Built of black stone by the Peshwas in the 18th century; the Godavari river rises near Trimbak.",
+    "source": "https://en.wikipedia.org/wiki/Trimbakeshwar_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Trimbakeshwar%20Shiva%20Temple%2C%20Trimbak%2C%20Maharashtra"
+ },
+ {
+  "region": "maharashtra",
+  "name": "Shri Mahalakshmi (Ambabai) Temple",
+  "town": "Kolhapur",
+  "state": "Maharashtra",
+  "deity": "Mahalakshmi (Ambabai)",
+  "lat": 16.7,
+  "lon": 74.2333,
+  "wiki": "https://en.wikipedia.org/wiki/Mahalakshmi_Temple,_Kolhapur",
+  "facts": [
+   {
+    "text": "Locally called Ambabai Mandir; the goddess is worshipped as Mahalakshmi, consort of Vishnu.",
+    "source": "https://en.wikipedia.org/wiki/Mahalakshmi_Temple,_Kolhapur"
+   },
+   {
+    "text": "Traditionally dated to the 7th century CE, in the Chalukya period, and built in the Hemadpanti style.",
+    "source": "https://en.wikipedia.org/wiki/Mahalakshmi_Temple,_Kolhapur"
+   },
+   {
+    "text": "Navratri and Kirnotsav are among its main festivals.",
+    "source": "https://en.wikipedia.org/wiki/Mahalakshmi_Temple,_Kolhapur"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Shri%20Mahalakshmi%20%28Ambabai%29%20Temple%2C%20Kolhapur%2C%20Maharashtra"
+ },
+ {
+  "region": "maharashtra",
+  "name": "Grishneshwar (Ghrishneshwar) Temple",
+  "town": "Verul (Ellora)",
+  "state": "Maharashtra",
+  "deity": "Shiva (Ghrishneshwar)",
+  "lat": 20.025,
+  "lon": 75.1699,
+  "wiki": "https://en.wikipedia.org/wiki/Ghrishneshwar_Temple",
+  "facts": [
+   {
+    "text": "One of the twelve Jyotirlingas of Shiva.",
+    "source": "https://en.wikipedia.org/wiki/Ghrishneshwar_Temple"
+   },
+   {
+    "text": "Located about 1.5 km from the Ellora Caves.",
+    "source": "https://en.wikipedia.org/wiki/Ghrishneshwar_Temple"
+   },
+   {
+    "text": "First restored by Maloji Bhosale in the 16th century; the present black-stone structure dates from the 18th century.",
+    "source": "https://en.wikipedia.org/wiki/Ghrishneshwar_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Grishneshwar%20%28Ghrishneshwar%29%20Temple%2C%20Verul%20%28Ellora%29%2C%20Maharashtra"
+ },
+ {
+  "region": "manipur",
+  "name": "Shree Govindajee Temple",
+  "town": "Imphal",
+  "state": "Manipur",
+  "deity": "Govindaji (Krishna) with Radha",
+  "lat": 24.7978,
+  "lon": 93.9486,
+  "wiki": "https://en.wikipedia.org/wiki/Shree_Govindajee_Temple",
+  "facts": [
+   {
+    "text": "First built for Maharaja Nara Singh in 1846, beside the old Manipur royal palace.",
+    "source": "https://en.wikipedia.org/wiki/Shree_Govindajee_Temple"
+   },
+   {
+    "text": "The temple is crowned by twin gold-plated domes and has a large raised congregation hall.",
+    "source": "https://en.wikipedia.org/wiki/Shree_Govindajee_Temple"
+   },
+   {
+    "text": "Kang (Rath Yatra) and Janmashtami draw large crowds, and Raas Leela is performed here.",
+    "source": "https://en.wikipedia.org/wiki/Shree_Govindajee_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Shree%20Govindajee%20Temple%2C%20Imphal%2C%20Manipur"
+ },
+ {
+  "region": "meghalaya",
+  "name": "Nartiang Durga Temple (Jaintiashwari Temple)",
+  "town": "Nartiang",
+  "state": "Meghalaya",
+  "deity": "Goddess Durga, worshipped as Jayanti / Jaintiashwari",
+  "lat": 25.567,
+  "lon": 92.209,
+  "wiki": "https://en.wikipedia.org/wiki/Nartiang_Durga_Temple",
+  "facts": [
+   {
+    "text": "Many devotees regard it as a Shakti Peetha, where according to tradition Sati's left thigh fell.",
+    "source": "https://en.wikipedia.org/wiki/Nartiang_Durga_Temple"
+   },
+   {
+    "text": "Worship blends Hindu and Khasi-Jaintia customs; at Durga Puja the goddess is represented by a decorated plantain trunk.",
+    "source": "https://en.wikipedia.org/wiki/Nartiang_Durga_Temple"
+   },
+   {
+    "text": "The temple is linked to the Jaintia kings, who made Nartiang a summer capital.",
+    "source": "https://en.wikipedia.org/wiki/Nartiang_Durga_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Nartiang%20Durga%20Temple%20%28Jaintiashwari%20Temple%29%2C%20Nartiang%2C%20Meghalaya"
+ },
+ {
+  "region": "meghalaya",
+  "name": "Mahadev Khola Dham",
+  "town": "Shillong (near Laban)",
+  "state": "Meghalaya",
+  "deity": "Shiva",
+  "lat": null,
+  "lon": null,
+  "wiki": null,
+  "facts": [
+   {
+    "text": "The 2nd Battalion, 8th Gorkha Rifles built the temple in 1927 and renovated it again in 2024.",
+    "source": "https://theshillongtimes.com/2024/12/27/mahadev-khola-temple-in-shillong-gets-major-renovation/"
+   },
+   {
+    "text": "A Maha Shivaratri mela is held at the temple every year.",
+    "source": "https://theshillongtimes.com/2024/12/27/mahadev-khola-temple-in-shillong-gets-major-renovation/"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Mahadev%20Khola%20Dham%2C%20Shillong%20%28near%20Laban%29%2C%20Meghalaya"
+ },
+ {
+  "region": "odisha",
+  "name": "Shree Jagannath Temple",
+  "town": "Puri",
+  "state": "Odisha",
+  "deity": "Jagannath, with Balabhadra and Subhadra",
+  "lat": 19.8047,
+  "lon": 85.8183,
+  "wiki": "https://en.wikipedia.org/wiki/Jagannath_Temple,_Puri",
+  "facts": [
+   {
+    "text": "One of the four Char Dham pilgrimage sites, with Badrinath, Dwarka and Rameswaram.",
+    "source": "https://en.wikipedia.org/wiki/Jagannath_Temple,_Puri"
+   },
+   {
+    "text": "The wooden images are ceremonially replaced every 12 or 19 years in the Nabakalebara rite.",
+    "source": "https://en.wikipedia.org/wiki/Jagannath_Temple,_Puri"
+   },
+   {
+    "text": "The present temple was begun in the 12th century by Anantavarman Chodaganga of the Eastern Ganga dynasty.",
+    "source": "https://en.wikipedia.org/wiki/Jagannath_Temple,_Puri"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Shree%20Jagannath%20Temple%2C%20Puri%2C%20Odisha"
+ },
+ {
+  "region": "odisha",
+  "name": "Lingaraja Temple",
+  "town": "Bhubaneswar",
+  "state": "Odisha",
+  "deity": "Shiva as Lingaraja",
+  "lat": 20.2383,
+  "lon": 85.8336,
+  "wiki": "https://en.wikipedia.org/wiki/Lingaraja_Temple",
+  "facts": [
+   {
+    "text": "The largest temple in Bhubaneswar, with a central tower about 55 m (180 ft) tall.",
+    "source": "https://en.wikipedia.org/wiki/Lingaraja_Temple"
+   },
+   {
+    "text": "Considered a high point of Kalinga architecture; attributed to Somavamsi kings of the 11th century.",
+    "source": "https://en.wikipedia.org/wiki/Lingaraja_Temple"
+   },
+   {
+    "text": "Shivaratri in Phalguna is its main festival; Chandan Yatra is held on the Bindusagar tank.",
+    "source": "https://en.wikipedia.org/wiki/Lingaraja_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Lingaraja%20Temple%2C%20Bhubaneswar%2C%20Odisha"
+ },
+ {
+  "region": "odisha",
+  "name": "Samaleswari Temple",
+  "town": "Sambalpur",
+  "state": "Odisha",
+  "deity": "Samaleswari (Samalei Maa)",
+  "lat": 21.474,
+  "lon": 83.9591,
+  "wiki": "https://en.wikipedia.org/wiki/Samleswari_Temple",
+  "facts": [
+   {
+    "text": "Stands on the banks of the Mahanadi and is revered as the presiding goddess of western Odisha.",
+    "source": "https://en.wikipedia.org/wiki/Samleswari_Temple"
+   },
+   {
+    "text": "At Nuakhai, farmers offer the first harvest of the season to the goddess.",
+    "source": "https://en.wikipedia.org/wiki/Samleswari_Temple"
+   },
+   {
+    "text": "The goddess is dressed differently on each day of Navaratri, a custom called Beeja.",
+    "source": "https://en.wikipedia.org/wiki/Samleswari_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Samaleswari%20Temple%2C%20Sambalpur%2C%20Odisha"
+ },
+ {
+  "region": "odisha",
+  "name": "Maa Tarini Temple",
+  "town": "Ghatgaon",
+  "state": "Odisha",
+  "deity": "Tarini (form of Shakti)",
+  "lat": 21.3833,
+  "lon": 85.8833,
+  "wiki": "https://en.wikipedia.org/wiki/Maa_Tarini_Temple,_Ghatgaon",
+  "facts": [
+   {
+    "text": "One of Odisha's most important Shakti shrines, in Kendujhar district.",
+    "source": "https://odishatourism.gov.in/en/places/maa-tarini-temple"
+   },
+   {
+    "text": "Pilgrims offer coconuts to the goddess as a sign of faith.",
+    "source": "https://odishatourism.gov.in/en/places/maa-tarini-temple"
+   },
+   {
+    "text": "Navratri is the busiest festival time at the shrine.",
+    "source": "https://odishatourism.gov.in/en/places/maa-tarini-temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Maa%20Tarini%20Temple%2C%20Ghatgaon%2C%20Odisha"
+ },
+ {
+  "region": "odisha",
+  "name": "Biraja (Viraja) Temple",
+  "town": "Jajpur",
+  "state": "Odisha",
+  "deity": "Durga as Biraja/Viraja (Girija)",
+  "lat": 20.8338,
+  "lon": 86.3381,
+  "wiki": "https://en.wikipedia.org/wiki/Biraja_Temple",
+  "facts": [
+   {
+    "text": "The present temple dates from the 11th century; Jajpur is called Biraja Kshetra after it.",
+    "source": "https://en.wikipedia.org/wiki/Biraja_Temple"
+   },
+   {
+    "text": "The two-armed goddess is shown spearing Mahishasura while pulling his tail.",
+    "source": "https://en.wikipedia.org/wiki/Biraja_Temple"
+   },
+   {
+    "text": "According to tradition it is a Shakti Peetha where Sati's navel fell; Sharadiya Durga Puja is the chief festival.",
+    "source": "https://en.wikipedia.org/wiki/Biraja_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Biraja%20%28Viraja%29%20Temple%2C%20Jajpur%2C%20Odisha"
+ },
+ {
+  "region": "puducherry",
+  "name": "Arulmigu Manakula Vinayagar Temple",
+  "town": "Puducherry (White Town)",
+  "state": "Puducherry",
+  "deity": "Ganesha as Manakula Vinayagar",
+  "lat": 11.9358,
+  "lon": 79.8336,
+  "wiki": "https://en.wikipedia.org/wiki/Manakula_Vinayagar_Temple",
+  "facts": [
+   {
+    "text": "A Ganesha temple that predates French rule in Puducherry, about 400 m from the sea.",
+    "source": "https://en.wikipedia.org/wiki/Manakula_Vinayagar_Temple"
+   },
+   {
+    "text": "Its golden chariot goes out around the temple streets once a year, on Vijayadashami.",
+    "source": "https://en.wikipedia.org/wiki/Manakula_Vinayagar_Temple"
+   },
+   {
+    "text": "The poet Subramania Bharathi wrote verses in praise of Manakula Vinayagar.",
+    "source": "https://en.wikipedia.org/wiki/Manakula_Vinayagar_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Arulmigu%20Manakula%20Vinayagar%20Temple%2C%20Puducherry%20%28White%20Town%29%2C%20Puducherry"
+ },
+ {
+  "region": "puducherry",
+  "name": "Varadaraja Perumal Temple",
+  "town": "Puducherry (Mahatma Gandhi Road)",
+  "state": "Puducherry",
+  "deity": "Vishnu as Varadaraja, with Perundevi Thayar",
+  "lat": 11.9408,
+  "lon": 79.83,
+  "wiki": "https://en.wikipedia.org/wiki/Varadharaja_Perumal_Temple,_Puducherry",
+  "facts": [
+   {
+    "text": "Entered through a five-tiered rajagopuram; the goddess Perundevi Thayar has her own shrine.",
+    "source": "https://en.wikipedia.org/wiki/Varadharaja_Perumal_Temple,_Puducherry"
+   },
+   {
+    "text": "A ten-day Brahmotsavam is held in the Tamil month of Chithirai (April-May).",
+    "source": "https://en.wikipedia.org/wiki/Varadharaja_Perumal_Temple,_Puducherry"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Varadaraja%20Perumal%20Temple%2C%20Puducherry%20%28Mahatma%20Gandhi%20Road%29%2C%20Puducherry"
+ },
+ {
+  "region": "puducherry",
+  "name": "Dharbaranyeswarar Temple (Thirunallar Saneeswaran Temple)",
+  "town": "Thirunallar",
+  "state": "Puducherry",
+  "deity": "Shiva as Dharbaranyeswarar; famed shrine of Shani (Saneeswaran)",
+  "lat": 10.9256,
+  "lon": 79.7922,
+  "wiki": "https://en.wikipedia.org/wiki/Tirunallar_Dharbaranyeswarar_Temple",
+  "facts": [
+   {
+    "text": "Counted among the nine Navagraha temples of the region; it is the shrine for Shani (Saturn).",
+    "source": "https://en.wikipedia.org/wiki/Tirunallar_Dharbaranyeswarar_Temple"
+   },
+   {
+    "text": "Sanipeyarchi, when Saturn changes sign about every two and a half years, is its biggest Shani festival.",
+    "source": "https://en.wikipedia.org/wiki/Tirunallar_Dharbaranyeswarar_Temple"
+   },
+   {
+    "text": "A Paadal Petra Sthalam praised in the Tevaram hymns of Sambandar and Appar.",
+    "source": "https://en.wikipedia.org/wiki/Tirunallar_Dharbaranyeswarar_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Dharbaranyeswarar%20Temple%20%28Thirunallar%20Saneeswaran%20Temple%29%2C%20Thirunallar%2C%20Puducherry"
+ },
+ {
+  "region": "punjab",
+  "name": "Durgiana Temple (Shri Durgiana Mandir)",
+  "town": "Amritsar",
+  "state": "Punjab",
+  "deity": "Durga, with Lakshmi and Vishnu (Lakshmi Narayan)",
+  "lat": 31.6272,
+  "lon": 74.8674,
+  "wiki": "https://en.wikipedia.org/wiki/Durgiana_Temple",
+  "facts": [
+   {
+    "text": "Rebuilt in 1921 by Guru Harsai Mal Kapoor, its architecture resembles the Sikh Golden Temple.",
+    "source": "https://en.wikipedia.org/wiki/Durgiana_Temple"
+   },
+   {
+    "text": "The temple stands in the middle of a sacred tank, about 160 by 130 metres.",
+    "source": "https://en.wikipedia.org/wiki/Durgiana_Temple"
+   },
+   {
+    "text": "It is sometimes called the Silver Temple for its ornate silver doors.",
+    "source": "https://en.wikipedia.org/wiki/Durgiana_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Durgiana%20Temple%20%28Shri%20Durgiana%20Mandir%29%2C%20Amritsar%2C%20Punjab"
+ },
+ {
+  "region": "punjab",
+  "name": "Bhagwan Valmiki Tirath Sthal (Ram Tirath)",
+  "town": "Ram Tirath, about 11 km west of Amritsar",
+  "state": "Punjab",
+  "deity": "Sage Valmiki (Rama-Sita shrines in complex)",
+  "lat": 31.6742,
+  "lon": 74.7558,
+  "wiki": "https://en.wikipedia.org/wiki/Bhagwan_Valmiki_Tirath_Sthal",
+  "facts": [
+   {
+    "text": "According to tradition, this was Sage Valmiki's ashram, where he sheltered Sita.",
+    "source": "https://en.wikipedia.org/wiki/Bhagwan_Valmiki_Tirath_Sthal"
+   },
+   {
+    "text": "Tradition also holds it as the birthplace of Lava and Kusha, the twin sons of Rama.",
+    "source": "https://en.wikipedia.org/wiki/Bhagwan_Valmiki_Tirath_Sthal"
+   },
+   {
+    "text": "Since December 2016, an 8-foot gold-plated image of Valmiki has stood in the main shrine.",
+    "source": "https://en.wikipedia.org/wiki/Bhagwan_Valmiki_Tirath_Sthal"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Bhagwan%20Valmiki%20Tirath%20Sthal%20%28Ram%20Tirath%29%2C%20Ram%20Tirath%2C%20about%2011%20km%20west%20of%20Amritsar%2C%20Punjab"
+ },
+ {
+  "region": "punjab",
+  "name": "Devi Talab Mandir",
+  "town": "Jalandhar",
+  "state": "Punjab",
+  "deity": "Durga",
+  "lat": 31.3436,
+  "lon": 75.5831,
+  "wiki": "https://en.wikipedia.org/wiki/Devi_Talab_Mandir",
+  "facts": [
+   {
+    "text": "Dedicated to Goddess Durga, the temple is regarded as one of the 51 Shakti Peethas.",
+    "source": "https://en.wikipedia.org/wiki/Devi_Talab_Mandir"
+   },
+   {
+    "text": "An ancient sacred tank, from which it takes its name, is a central feature.",
+    "source": "https://en.wikipedia.org/wiki/Devi_Talab_Mandir"
+   },
+   {
+    "text": "The complex includes a model of the Amarnath cave shrine of Shiva.",
+    "source": "https://en.wikipedia.org/wiki/Devi_Talab_Mandir"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Devi%20Talab%20Mandir%2C%20Jalandhar%2C%20Punjab"
+ },
+ {
+  "region": "punjab",
+  "name": "Shri Kali Devi Temple",
+  "town": "Patiala (Mall Road, opposite Baradari Gardens)",
+  "state": "Punjab",
+  "deity": "Kali",
+  "lat": 30.3362,
+  "lon": 76.3942,
+  "wiki": "https://en.wikipedia.org/wiki/Shri_Kali_Devi_Temple,_Patiala",
+  "facts": [
+   {
+    "text": "Built in 1936 by Maharaja Bhupinder Singh of Patiala.",
+    "source": "https://en.wikipedia.org/wiki/Shri_Kali_Devi_Temple,_Patiala"
+   },
+   {
+    "text": "The Maharaja brought a six-foot image of Kali and a sacred flame (pawan jyot) from Bengal.",
+    "source": "https://en.wikipedia.org/wiki/Shri_Kali_Devi_Temple,_Patiala"
+   },
+   {
+    "text": "Crowds peak during the nine days of Navratri.",
+    "source": "https://en.wikipedia.org/wiki/Shri_Kali_Devi_Temple,_Patiala"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Shri%20Kali%20Devi%20Temple%2C%20Patiala%20%28Mall%20Road%2C%20opposite%20Baradari%20Gardens%29%2C%20Punjab"
+ },
+ {
+  "region": "rajasthan",
+  "name": "Shrinathji Temple",
+  "town": "Nathdwara",
+  "state": "Rajasthan",
+  "deity": "Shrinathji (child Krishna lifting Govardhan)",
+  "lat": 24.9289,
+  "lon": 73.815,
+  "wiki": "https://en.wikipedia.org/wiki/Shrinathji_Temple",
+  "facts": [
+   {
+    "text": "The image was moved from the Mathura area in 1672; tradition says the cart stuck at Sihad, now Nathdwara, so the temple was built there.",
+    "source": "https://en.wikipedia.org/wiki/Shrinathji_Temple"
+   },
+   {
+    "text": "Built like a household, called Nanda Bhavan, the deity is served as a living child in Pushtimarg seva.",
+    "source": "https://en.wikipedia.org/wiki/Shrinathji_Temple"
+   },
+   {
+    "text": "Worship is led by male descendants of Vallabhacharya, founder of the Pushtimarg tradition.",
+    "source": "https://en.wikipedia.org/wiki/Shrinathji_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Shrinathji%20Temple%2C%20Nathdwara%2C%20Rajasthan"
+ },
+ {
+  "region": "rajasthan",
+  "name": "Brahma Temple, Pushkar (Jagatpita Brahma Mandir)",
+  "town": "Pushkar",
+  "state": "Rajasthan",
+  "deity": "Brahma (with consort Gayatri)",
+  "lat": 26.4872,
+  "lon": 74.5542,
+  "wiki": "https://en.wikipedia.org/wiki/Brahma_Temple,_Pushkar",
+  "facts": [
+   {
+    "text": "It is among the very few temples in India dedicated to Brahma, and the most prominent of them.",
+    "source": "https://en.wikipedia.org/wiki/Brahma_Temple,_Pushkar"
+   },
+   {
+    "text": "The present structure dates to the 14th century and is known for its red spire and hamsa (swan) motif.",
+    "source": "https://en.wikipedia.org/wiki/Brahma_Temple,_Pushkar"
+   },
+   {
+    "text": "At Kartik Purnima, pilgrims bathe in the sacred Pushkar Lake beside the temple.",
+    "source": "https://en.wikipedia.org/wiki/Brahma_Temple,_Pushkar"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Brahma%20Temple%2C%20Pushkar%20%28Jagatpita%20Brahma%20Mandir%29%2C%20Pushkar%2C%20Rajasthan"
+ },
+ {
+  "region": "rajasthan",
+  "name": "Khatu Shyam Temple",
+  "town": "Khatu",
+  "state": "Rajasthan",
+  "deity": "Khatu Shyam (Barbarika)",
+  "lat": 27.3645,
+  "lon": 75.4033,
+  "wiki": "https://en.wikipedia.org/wiki/Khatu_Shyam_Temple",
+  "facts": [
+   {
+    "text": "Khatu Shyam is revered as a manifestation of Barbarika, a warrior from the Mahabharata.",
+    "source": "https://en.wikipedia.org/wiki/Khatu_Shyam_Temple"
+   },
+   {
+    "text": "The present white Makrana-marble temple dates from a 1720 renovation.",
+    "source": "https://en.wikipedia.org/wiki/Khatu_Shyam_Temple"
+   },
+   {
+    "text": "At the Phalguna Mela, many pilgrims walk about 17 km from Ringas carrying triangular flags called nishan.",
+    "source": "https://en.wikipedia.org/wiki/Khatu_Shyam_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Khatu%20Shyam%20Temple%2C%20Khatu%2C%20Rajasthan"
+ },
+ {
+  "region": "rajasthan",
+  "name": "Salasar Balaji Temple",
+  "town": "Salasar",
+  "state": "Rajasthan",
+  "deity": "Hanuman (Balaji)",
+  "lat": 27.7258,
+  "lon": 74.7243,
+  "wiki": "https://en.wikipedia.org/wiki/Salasar_Balaji_Temple",
+  "facts": [
+   {
+    "text": "According to tradition, a farmer at Asota found the Balaji idol while ploughing, and it was then brought to Salasar.",
+    "source": "https://en.wikipedia.org/wiki/Salasar_Balaji_Temple"
+   },
+   {
+    "text": "Offering churma to the deity is a ritual traced to that first offering by the farmer.",
+    "source": "https://en.wikipedia.org/wiki/Salasar_Balaji_Temple"
+   },
+   {
+    "text": "Two large fairs are held each year, in Chaitra and in Ashwin.",
+    "source": "https://en.wikipedia.org/wiki/Salasar_Balaji_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Salasar%20Balaji%20Temple%2C%20Salasar%2C%20Rajasthan"
+ },
+ {
+  "region": "rajasthan",
+  "name": "Karni Mata Temple",
+  "town": "Deshnoke",
+  "state": "Rajasthan",
+  "deity": "Karni Mata",
+  "lat": 27.7906,
+  "lon": 73.3408,
+  "wiki": "https://en.wikipedia.org/wiki/Karni_Mata_Temple",
+  "facts": [
+   {
+    "text": "Known as the 'Temple of Rats', it shelters thousands of rats (kaba) considered holy and fed by devotees.",
+    "source": "https://en.wikipedia.org/wiki/Karni_Mata_Temple"
+   },
+   {
+    "text": "White rats are especially revered as forms of Karni Mata and her family.",
+    "source": "https://en.wikipedia.org/wiki/Karni_Mata_Temple"
+   },
+   {
+    "text": "Its present form, with marble facade and silver doors, was built under Maharaja Ganga Singh of Bikaner in the early 20th century.",
+    "source": "https://en.wikipedia.org/wiki/Karni_Mata_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Karni%20Mata%20Temple%2C%20Deshnoke%2C%20Rajasthan"
+ },
+ {
+  "region": "sikkim",
+  "name": "Kirateshwar Mahadev Temple",
+  "town": "Legship",
+  "state": "Sikkim",
+  "deity": "Shiva as Kirateshwar (the hunter form)",
+  "lat": null,
+  "lon": null,
+  "wiki": "https://en.wikipedia.org/wiki/Kirateshwar_Mahadev_Temple",
+  "facts": [
+   {
+    "text": "Stands on the banks of the Rangeet river at Legship.",
+    "source": "https://en.wikipedia.org/wiki/Kirateshwar_Mahadev_Temple"
+   },
+   {
+    "text": "According to tradition, Shiva appeared here as a hunter (Kirata) to bless Arjuna after his penance.",
+    "source": "https://en.wikipedia.org/wiki/Kirateshwar_Mahadev_Temple"
+   },
+   {
+    "text": "Its main festivals are Bala Chaturdashi (November-December) and Maha Shivaratri.",
+    "source": "https://en.wikipedia.org/wiki/Kirateshwar_Mahadev_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Kirateshwar%20Mahadev%20Temple%2C%20Legship%2C%20Sikkim"
+ },
+ {
+  "region": "sikkim",
+  "name": "Siddhesvara Dham (Char Dham)",
+  "town": "Solophok hill, Namchi",
+  "state": "Sikkim",
+  "deity": "Shiva",
+  "lat": 27.1531,
+  "lon": 88.3411,
+  "wiki": null,
+  "facts": [
+   {
+    "text": "On Solophok hill about 5 km from Namchi, centred on a 108-foot seated Shiva statue.",
+    "source": "https://namchi.nic.in/tourist-place/char-dham-at-solophok/"
+   },
+   {
+    "text": "Has replicas of the twelve Jyotirlingas and of the four Char Dham shrines.",
+    "source": "https://en.wikipedia.org/wiki/Namchi"
+   },
+   {
+    "text": "Also features an 18-foot statue of Kirateshwar, Shiva's hunter form.",
+    "source": "https://en.wikipedia.org/wiki/Namchi"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Siddhesvara%20Dham%20%28Char%20Dham%29%2C%20Solophok%20hill%2C%20Namchi%2C%20Sikkim"
+ },
+ {
+  "region": "sikkim",
+  "name": "Thakurbari Temple",
+  "town": "Gangtok",
+  "state": "Sikkim",
+  "deity": "Multiple deities (main Hindu temple complex)",
+  "lat": 27.3301,
+  "lon": 88.6132,
+  "wiki": "https://en.wikipedia.org/wiki/Thakurbari_Temple,_Gangtok",
+  "facts": [
+   {
+    "text": "One of Sikkim's oldest Hindu temples, in the heart of Gangtok.",
+    "source": "https://en.wikipedia.org/wiki/Thakurbari_Temple,_Gangtok"
+   },
+   {
+    "text": "Built on land donated by the Chogyal (king) of Sikkim.",
+    "source": "https://en.wikipedia.org/wiki/Thakurbari_Temple,_Gangtok"
+   },
+   {
+    "text": "Houses many major Hindu deities and is a gathering place for Gangtok's Hindu community.",
+    "source": "https://en.wikipedia.org/wiki/Thakurbari_Temple,_Gangtok"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Thakurbari%20Temple%2C%20Gangtok%2C%20Sikkim"
+ },
+ {
+  "region": "tamil-nadu",
+  "name": "Meenakshi Sundareswarar Temple",
+  "town": "Madurai",
+  "state": "Tamil Nadu",
+  "deity": "Meenakshi (Parvati) and Sundareswarar (Shiva)",
+  "lat": 9.9197,
+  "lon": 78.1194,
+  "wiki": "https://en.wikipedia.org/wiki/Meenakshi_Temple",
+  "facts": [
+   {
+    "text": "The tallest of its gopurams, the southern tower from the 16th century, rises about 52 m.",
+    "source": "https://en.wikipedia.org/wiki/Meenakshi_Temple"
+   },
+   {
+    "text": "The Madurai Nayaks greatly expanded the complex in the 16th and 17th centuries.",
+    "source": "https://en.wikipedia.org/wiki/Meenakshi_Temple"
+   },
+   {
+    "text": "Tamil Nadu's state emblem is based on the temple's western gopuram.",
+    "source": "https://en.wikipedia.org/wiki/Meenakshi_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Meenakshi%20Sundareswarar%20Temple%2C%20Madurai%2C%20Tamil%20Nadu"
+ },
+ {
+  "region": "tamil-nadu",
+  "name": "Brihadisvara Temple (Thanjai Periya Kovil)",
+  "town": "Thanjavur",
+  "state": "Tamil Nadu",
+  "deity": "Shiva",
+  "lat": 10.7828,
+  "lon": 79.1317,
+  "wiki": "https://en.wikipedia.org/wiki/Brihadisvara_Temple",
+  "facts": [
+   {
+    "text": "Chola emperor Rajaraja I built it between 1003 and 1010 CE; he called it Rajarajesvaram.",
+    "source": "https://en.wikipedia.org/wiki/Brihadisvara_Temple"
+   },
+   {
+    "text": "It is part of the UNESCO World Heritage Site 'Great Living Chola Temples'.",
+    "source": "https://en.wikipedia.org/wiki/Brihadisvara_Temple"
+   },
+   {
+    "text": "Its granite vimana is one of the tallest in South India, and it houses one of India's largest Shiva lingas.",
+    "source": "https://en.wikipedia.org/wiki/Brihadisvara_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Brihadisvara%20Temple%20%28Thanjai%20Periya%20Kovil%29%2C%20Thanjavur%2C%20Tamil%20Nadu"
+ },
+ {
+  "region": "tamil-nadu",
+  "name": "Ramanathaswamy Temple",
+  "town": "Rameswaram",
+  "state": "Tamil Nadu",
+  "deity": "Shiva (Ramanathaswamy)",
+  "lat": 9.2881,
+  "lon": 79.3173,
+  "wiki": "https://en.wikipedia.org/wiki/Ramanathaswamy_Temple",
+  "facts": [
+   {
+    "text": "It is one of the twelve Jyotirlinga shrines and one of the Char Dham pilgrimage sites.",
+    "source": "https://en.wikipedia.org/wiki/Ramanathaswamy_Temple"
+   },
+   {
+    "text": "According to tradition, Rama established and worshipped the lingam here before crossing to Lanka.",
+    "source": "https://en.wikipedia.org/wiki/Ramanathaswamy_Temple"
+   },
+   {
+    "text": "The temple is known for having the longest corridor of any Hindu temple in India.",
+    "source": "https://en.wikipedia.org/wiki/Ramanathaswamy_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Ramanathaswamy%20Temple%2C%20Rameswaram%2C%20Tamil%20Nadu"
+ },
+ {
+  "region": "tamil-nadu",
+  "name": "Arunachalesvara (Annamalaiyar) Temple",
+  "town": "Tiruvannamalai",
+  "state": "Tamil Nadu",
+  "deity": "Shiva as Annamalaiyar, with Unnamulai Amman",
+  "lat": 12.2316,
+  "lon": 79.0672,
+  "wiki": "https://en.wikipedia.org/wiki/Arunachalesvara_Temple",
+  "facts": [
+   {
+    "text": "It is one of the Pancha Bhuta Sthalams, where Shiva is worshipped as the element of fire (Agni Lingam).",
+    "source": "https://en.wikipedia.org/wiki/Arunachalesvara_Temple"
+   },
+   {
+    "text": "During Karthigai Deepam, a great beacon is lit on top of Arunachala hill.",
+    "source": "https://en.wikipedia.org/wiki/Arunachalesvara_Temple"
+   },
+   {
+    "text": "Its eastern gopuram, about 66 m tall with 11 storeys, is the tallest of the temple's four great towers.",
+    "source": "https://en.wikipedia.org/wiki/Arunachalesvara_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Arunachalesvara%20%28Annamalaiyar%29%20Temple%2C%20Tiruvannamalai%2C%20Tamil%20Nadu"
+ },
+ {
+  "region": "tamil-nadu",
+  "name": "Ranganathaswamy Temple, Srirangam",
+  "town": "Srirangam",
+  "state": "Tamil Nadu",
+  "deity": "Ranganatha (Vishnu) with Ranganayaki",
+  "lat": 10.8625,
+  "lon": 78.6897,
+  "wiki": "https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangam",
+  "facts": [
+   {
+    "text": "It is honoured as the first and foremost of the 108 Divya Desams of Vishnu.",
+    "source": "https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangam"
+   },
+   {
+    "text": "The temple stands on an island between the Kaveri and Kollidam rivers.",
+    "source": "https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangam"
+   },
+   {
+    "text": "Its rajagopuram, about 73 m tall, was completed in 1987.",
+    "source": "https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangam"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Ranganathaswamy%20Temple%2C%20Srirangam%2C%20Srirangam%2C%20Tamil%20Nadu"
+ },
+ {
+  "region": "telangana",
+  "name": "Sri Lakshmi Narasimha Swamy Temple (Yadadri)",
+  "town": "Yadagirigutta",
+  "state": "Telangana",
+  "deity": "Narasimha (with Lakshmi)",
+  "lat": 17.5892,
+  "lon": 78.9446,
+  "wiki": "https://en.wikipedia.org/wiki/Sri_Lakshmi_Narasimha_Swamy_Temple,_Yadagirigutta",
+  "facts": [
+   {
+    "text": "Dedicated to Narasimha, the man-lion avatar of Vishnu, on a hillock in Yadagirigutta.",
+    "source": "https://en.wikipedia.org/wiki/Sri_Lakshmi_Narasimha_Swamy_Temple,_Yadagirigutta"
+   },
+   {
+    "text": "Also called Pancha Narasimha Kshetram and often described as Telangana's own Tirupati.",
+    "source": "https://en.wikipedia.org/wiki/Sri_Lakshmi_Narasimha_Swamy_Temple,_Yadagirigutta"
+   },
+   {
+    "text": "The temple was extensively rebuilt and expanded between 2016 and March 2022.",
+    "source": "https://en.wikipedia.org/wiki/Sri_Lakshmi_Narasimha_Swamy_Temple,_Yadagirigutta"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Sri%20Lakshmi%20Narasimha%20Swamy%20Temple%20%28Yadadri%29%2C%20Yadagirigutta%2C%20Telangana"
+ },
+ {
+  "region": "telangana",
+  "name": "Sri Sita Ramachandraswamy Temple",
+  "town": "Bhadrachalam",
+  "state": "Telangana",
+  "deity": "Rama (Vaikuntha Rama) with Sita and Lakshmana",
+  "lat": 17.6669,
+  "lon": 80.8828,
+  "wiki": "https://en.wikipedia.org/wiki/Sita_Ramachandraswamy_Temple,_Bhadrachalam",
+  "facts": [
+   {
+    "text": "Stands on the banks of the Godavari and is revered as 'Dakshina Ayodhya'.",
+    "source": "https://en.wikipedia.org/wiki/Sita_Ramachandraswamy_Temple,_Bhadrachalam"
+   },
+   {
+    "text": "Associated with the 17th-century saint-poet Kancherla Gopanna (Bhadrachala Ramadasu), who built or restored it.",
+    "source": "https://en.wikipedia.org/wiki/Sita_Ramachandraswamy_Temple,_Bhadrachalam"
+   },
+   {
+    "text": "By long tradition, the ruling government sends pearls and silk robes for Sita and Rama's wedding festival.",
+    "source": "https://en.wikipedia.org/wiki/Sita_Ramachandraswamy_Temple,_Bhadrachalam"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Sri%20Sita%20Ramachandraswamy%20Temple%2C%20Bhadrachalam%2C%20Telangana"
+ },
+ {
+  "region": "telangana",
+  "name": "Sri Ujjaini Mahakali Temple",
+  "town": "Secunderabad",
+  "state": "Telangana",
+  "deity": "Mahakali (Mahankali)",
+  "lat": 17.4367,
+  "lon": 78.4911,
+  "wiki": "https://en.wikipedia.org/wiki/Ujjaini_Mahakali_Temple",
+  "facts": [
+   {
+    "text": "Built in 1815 in Secunderabad.",
+    "source": "https://en.wikipedia.org/wiki/Ujjaini_Mahakali_Temple"
+   },
+   {
+    "text": "According to tradition, it was founded after a devotee prayed at Ujjain's Mahakali temple during an 1813 cholera epidemic.",
+    "source": "https://en.wikipedia.org/wiki/Ujjaini_Mahakali_Temple"
+   },
+   {
+    "text": "A focal point of the Bonalu festival, especially the Lashkar Bonalu celebrations in Ashada.",
+    "source": "https://en.wikipedia.org/wiki/Ujjaini_Mahakali_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Sri%20Ujjaini%20Mahakali%20Temple%2C%20Secunderabad%2C%20Telangana"
+ },
+ {
+  "region": "telangana",
+  "name": "Sri Raja Rajeshwara Swamy Temple",
+  "town": "Vemulawada",
+  "state": "Telangana",
+  "deity": "Shiva as Raja Rajeshwara (Rajanna)",
+  "lat": 18.4667,
+  "lon": 78.8833,
+  "wiki": "https://en.wikipedia.org/wiki/Raja_Rajeswara_Temple,_Vemulawada",
+  "facts": [
+   {
+    "text": "Vemulawada was the capital of the Vemulawada Chalukyas, who ruled from about 750 to 973 CE.",
+    "source": "https://en.wikipedia.org/wiki/Raja_Rajeswara_Temple,_Vemulawada"
+   },
+   {
+    "text": "Pilgrims bathe in the Dharma Gundam tank before darshan.",
+    "source": "https://en.wikipedia.org/wiki/Raja_Rajeswara_Temple,_Vemulawada"
+   },
+   {
+    "text": "A distinctive vow, 'Kode Mokku', involves devotees circling the temple with a bull.",
+    "source": "https://en.wikipedia.org/wiki/Raja_Rajeswara_Temple,_Vemulawada"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Sri%20Raja%20Rajeshwara%20Swamy%20Temple%2C%20Vemulawada%2C%20Telangana"
+ },
+ {
+  "region": "telangana",
+  "name": "Jagadamba (Jagadambika) Mahankali Temple, Golconda Fort",
+  "town": "Golconda, Hyderabad",
+  "state": "Telangana",
+  "deity": "Goddess Jagadamba (Mahankali)",
+  "lat": null,
+  "lon": null,
+  "wiki": null,
+  "facts": [
+   {
+    "text": "Located inside Golconda Fort, next to the Ibrahim mosque and the royal palace.",
+    "source": "https://en.wikipedia.org/wiki/Golconda"
+   },
+   {
+    "text": "The city's Ashada Bonalu festival begins each year with the first bonam offered here.",
+    "source": "https://www.siasat.com/golconda-bonalu-2026-begins-with-first-bonam-3507763/"
+   },
+   {
+    "text": "Draws very large crowds of devotees during Bonalu.",
+    "source": "https://en.wikipedia.org/wiki/Golconda"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Jagadamba%20%28Jagadambika%29%20Mahankali%20Temple%2C%20Golconda%20Fort%2C%20Golconda%2C%20Hyderabad%2C%20Telangana"
+ },
+ {
+  "region": "tripura",
+  "name": "Tripura Sundari Temple (Matabari)",
+  "town": "Matabari, Udaipur",
+  "state": "Tripura",
+  "deity": "Goddess Tripura Sundari (Tripureshwari)",
+  "lat": 23.5089,
+  "lon": 91.4981,
+  "wiki": "https://en.wikipedia.org/wiki/Tripura_Sundari_Temple",
+  "facts": [
+   {
+    "text": "Maharaja Dhanya Manikya built the main shrine around 1501 CE in the Bengali ek-ratna style.",
+    "source": "https://en.wikipedia.org/wiki/Tripura_Sundari_Temple"
+   },
+   {
+    "text": "The temple stands on a hillock shaped like a tortoise's back, so it is also called Kurma Peetha.",
+    "source": "https://en.wikipedia.org/wiki/Tripura_Sundari_Temple"
+   },
+   {
+    "text": "A large fair is held near the temple every year at Diwali.",
+    "source": "https://en.wikipedia.org/wiki/Tripura_Sundari_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Tripura%20Sundari%20Temple%20%28Matabari%29%2C%20Matabari%2C%20Udaipur%2C%20Tripura"
+ },
+ {
+  "region": "tripura",
+  "name": "Chaturdasha Devata Temple (Temple of Fourteen Gods)",
+  "town": "Old Agartala (Puran Agartala)",
+  "state": "Tripura",
+  "deity": "The fourteen deities (Chaturdasha Devata)",
+  "lat": 23.8414,
+  "lon": 91.3452,
+  "wiki": "https://en.wikipedia.org/wiki/Chaturdasha_Temple",
+  "facts": [
+   {
+    "text": "King Krishna Manikya built it in 1760 to honour the fourteen deities of the Tripura royal family.",
+    "source": "https://en.wikipedia.org/wiki/Chaturdasha_Temple"
+   },
+   {
+    "text": "Its dome copies the roofs of Tripura village huts and is topped by a stupa-like finial.",
+    "source": "https://en.wikipedia.org/wiki/Chaturdasha_Temple"
+   },
+   {
+    "text": "The week-long Kharchi Puja is held here each year, in July or August.",
+    "source": "https://en.wikipedia.org/wiki/Kharchi_puja"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Chaturdasha%20Devata%20Temple%20%28Temple%20of%20Fourteen%20Gods%29%2C%20Old%20Agartala%20%28Puran%20Agartala%29%2C%20Tripura"
+ },
+ {
+  "region": "tripura",
+  "name": "Unakoti",
+  "town": "Near Kailashahar",
+  "state": "Tripura",
+  "deity": "Shiva (Unakotiswara Kal Bhairava), with Ganesha, Durga and others",
+  "lat": 24.3167,
+  "lon": 92.0667,
+  "wiki": "https://en.wikipedia.org/wiki/Unakoti",
+  "facts": [
+   {
+    "text": "Its rock-cut carvings are dated on stylistic grounds to the 7th to 9th centuries CE.",
+    "source": "https://en.wikipedia.org/wiki/Unakoti"
+   },
+   {
+    "text": "The central Shiva head, Unakotiswara Kal Bhairava, is about 30 feet tall.",
+    "source": "https://en.wikipedia.org/wiki/Unakoti"
+   },
+   {
+    "text": "Unakoti was added to UNESCO's World Heritage tentative list in 2022, and the Ashokastami Mela is held here each April.",
+    "source": "https://en.wikipedia.org/wiki/Unakoti"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Unakoti%2C%20Near%20Kailashahar%2C%20Tripura"
+ },
+ {
+  "region": "tripura",
+  "name": "Bhubaneswari Temple",
+  "town": "Rajnagar, Udaipur (east bank area of the Gomati)",
+  "state": "Tripura",
+  "deity": "Goddess Bhuvaneshwari",
+  "lat": 23.529,
+  "lon": 91.505,
+  "wiki": "https://en.wikipedia.org/wiki/Bhubaneswari_Temple",
+  "facts": [
+   {
+    "text": "Maharaja Govinda Manikya built it in the 17th century, next to his palace, which is now in ruins.",
+    "source": "https://tripuratourism.gov.in/single-tour.php?id=42"
+   },
+   {
+    "text": "It is built in the Bengal char-chala style, with a curved roof and a single arched entrance.",
+    "source": "https://en.wikipedia.org/wiki/Bhubaneswari_Temple"
+   },
+   {
+    "text": "The temple appears in Rabindranath Tagore's works Rajarshi and Bisarjan.",
+    "source": "https://tripuratourism.gov.in/single-tour.php?id=42"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Bhubaneswari%20Temple%2C%20Rajnagar%2C%20Udaipur%20%28east%20bank%20area%20of%20the%20Gomati%29%2C%20Tripura"
+ },
+ {
+  "region": "uttar-pradesh",
+  "name": "Shri Kashi Vishwanath Temple",
+  "town": "Varanasi",
+  "state": "Uttar Pradesh",
+  "deity": "Shiva (Vishwanath / Vishweshwara)",
+  "lat": 25.3108,
+  "lon": 83.0106,
+  "wiki": "https://en.wikipedia.org/wiki/Kashi_Vishwanath_Temple",
+  "facts": [
+   {
+    "text": "One of the twelve Jyotirlingas of Shiva.",
+    "source": "https://en.wikipedia.org/wiki/Kashi_Vishwanath_Temple"
+   },
+   {
+    "text": "The present temple was built in 1780 by the Maratha queen Ahilyabai Holkar.",
+    "source": "https://en.wikipedia.org/wiki/Kashi_Vishwanath_Temple"
+   },
+   {
+    "text": "Maharaja Ranjit Singh donated about a tonne of gold to plate its spire and domes; the Kashi Vishwanath Corridor to the Ganga opened in December 2021.",
+    "source": "https://en.wikipedia.org/wiki/Kashi_Vishwanath_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Shri%20Kashi%20Vishwanath%20Temple%2C%20Varanasi%2C%20Uttar%20Pradesh"
+ },
+ {
+  "region": "uttar-pradesh",
+  "name": "Ram Mandir (Shri Ram Janmabhoomi Mandir)",
+  "town": "Ayodhya",
+  "state": "Uttar Pradesh",
+  "deity": "Rama as the child Ram Lalla",
+  "lat": 26.7956,
+  "lon": 82.1943,
+  "wiki": "https://en.wikipedia.org/wiki/Ram_Mandir",
+  "facts": [
+   {
+    "text": "The consecration (prana pratishtha) of Ram Lalla took place on 22 January 2024.",
+    "source": "https://en.wikipedia.org/wiki/Ram_Mandir"
+   },
+   {
+    "text": "Designed in the Nagara style (Maru-Gurjara), with Chandrakant Sompura as chief architect.",
+    "source": "https://en.wikipedia.org/wiki/Ram_Mandir"
+   },
+   {
+    "text": "Managed by the Shri Ram Janmabhoomi Teerth Kshetra trust.",
+    "source": "https://en.wikipedia.org/wiki/Ram_Mandir"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Ram%20Mandir%20%28Shri%20Ram%20Janmabhoomi%20Mandir%29%2C%20Ayodhya%2C%20Uttar%20Pradesh"
+ },
+ {
+  "region": "uttar-pradesh",
+  "name": "Shri Krishna Janmasthan Temple Complex",
+  "town": "Mathura",
+  "state": "Uttar Pradesh",
+  "deity": "Krishna (Keshavdeva); Radha-Krishna",
+  "lat": 27.5047,
+  "lon": 77.6698,
+  "wiki": "https://en.wikipedia.org/wiki/Krishna_Janmasthan_Temple_Complex",
+  "facts": [
+   {
+    "text": "Its Garbha Griha shrine marks the prison cell where, according to tradition, Krishna was born.",
+    "source": "https://en.wikipedia.org/wiki/Krishna_Janmasthan_Temple_Complex"
+   },
+   {
+    "text": "Madan Mohan Malaviya acquired the site in 1944 with support from industrialist Jugal Kishore Birla.",
+    "source": "https://en.wikipedia.org/wiki/Krishna_Janmasthan_Temple_Complex"
+   },
+   {
+    "text": "Janmashtami, Radhashtami, Diwali and Holi are its major festivals.",
+    "source": "https://en.wikipedia.org/wiki/Krishna_Janmasthan_Temple_Complex"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Shri%20Krishna%20Janmasthan%20Temple%20Complex%2C%20Mathura%2C%20Uttar%20Pradesh"
+ },
+ {
+  "region": "uttar-pradesh",
+  "name": "Shri Banke Bihari Temple",
+  "town": "Vrindavan",
+  "state": "Uttar Pradesh",
+  "deity": "Banke Bihari (Krishna; seen as the united form of Radha and Krishna)",
+  "lat": 27.5798,
+  "lon": 77.6905,
+  "wiki": "https://en.wikipedia.org/wiki/Banke_Bihari_Temple",
+  "facts": [
+   {
+    "text": "The image was first worshipped by the saint-musician Swami Haridas, who called it Kunj Bihari.",
+    "source": "https://en.wikipedia.org/wiki/Banke_Bihari_Temple"
+   },
+   {
+    "text": "The present Rajasthani-style temple was built by the Goswamis around 1862-1864.",
+    "source": "https://en.wikipedia.org/wiki/Banke_Bihari_Temple"
+   },
+   {
+    "text": "A curtain is drawn across the deity every few minutes during darshan, and no bells hang in the temple.",
+    "source": "https://en.wikipedia.org/wiki/Banke_Bihari_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Shri%20Banke%20Bihari%20Temple%2C%20Vrindavan%2C%20Uttar%20Pradesh"
+ },
+ {
+  "region": "uttar-pradesh",
+  "name": "Maa Vindhyavasini Temple (Vindhyavasini Dham)",
+  "town": "Vindhyachal",
+  "state": "Uttar Pradesh",
+  "deity": "Vindhyavasini (form of Durga)",
+  "lat": null,
+  "lon": null,
+  "wiki": "https://en.wikipedia.org/wiki/Maa_Vindhyavasini_Dhaam,_Vindhyachal",
+  "facts": [
+   {
+    "text": "Considered one of the Shakti Peetha temples of India.",
+    "source": "https://en.wikipedia.org/wiki/Maa_Vindhyavasini_Dhaam,_Vindhyachal"
+   },
+   {
+    "text": "Stands on the bank of the Ganga at Vindhyachal, about 8 km from Mirzapur.",
+    "source": "https://en.wikipedia.org/wiki/Vindhyachal"
+   },
+   {
+    "text": "Pilgrims make the Trikona Parikrama linking it with the Kali Khoh and Ashtabhuja temples nearby.",
+    "source": "https://en.wikipedia.org/wiki/Maa_Vindhyavasini_Dhaam,_Vindhyachal"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Maa%20Vindhyavasini%20Temple%20%28Vindhyavasini%20Dham%29%2C%20Vindhyachal%2C%20Uttar%20Pradesh"
+ },
+ {
+  "region": "uttarakhand",
+  "name": "Kedarnath Temple",
+  "town": "Kedarnath",
+  "state": "Uttarakhand",
+  "deity": "Shiva as Kedarnath",
+  "lat": 30.7352,
+  "lon": 79.0669,
+  "wiki": "https://en.wikipedia.org/wiki/Kedarnath_Temple",
+  "facts": [
+   {
+    "text": "One of the twelve Jyotirlingas, and the highest of them in altitude.",
+    "source": "https://en.wikipedia.org/wiki/Kedarnath_Temple"
+   },
+   {
+    "text": "Open roughly from Akshaya Tritiya to Kartik Purnima; in winter the deity is worshipped at Ukhimath.",
+    "source": "https://en.wikipedia.org/wiki/Kedarnath_Temple"
+   },
+   {
+    "text": "First of the Panch Kedar shrines, reached by a trek of about 17 km from Gaurikund.",
+    "source": "https://en.wikipedia.org/wiki/Kedarnath_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Kedarnath%20Temple%2C%20Kedarnath%2C%20Uttarakhand"
+ },
+ {
+  "region": "uttarakhand",
+  "name": "Badrinath Temple (Badarinarayana)",
+  "town": "Badrinath",
+  "state": "Uttarakhand",
+  "deity": "Vishnu as Badrinarayan",
+  "lat": 30.7447,
+  "lon": 79.4912,
+  "wiki": "https://en.wikipedia.org/wiki/Badrinath_Temple",
+  "facts": [
+   {
+    "text": "One of the 108 Divya Desams and one of the four Char Dham sites.",
+    "source": "https://en.wikipedia.org/wiki/Badrinath_Temple"
+   },
+   {
+    "text": "Its chief priest, the Rawal, is traditionally a Nambudiri Brahmin from Kerala.",
+    "source": "https://en.wikipedia.org/wiki/Badrinath_Temple"
+   },
+   {
+    "text": "Stands on the Alaknanda; in winter worship moves to the Narasimha temple at Jyotirmath.",
+    "source": "https://en.wikipedia.org/wiki/Badrinath_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Badrinath%20Temple%20%28Badarinarayana%29%2C%20Badrinath%2C%20Uttarakhand"
+ },
+ {
+  "region": "uttarakhand",
+  "name": "Gangotri Temple",
+  "town": "Gangotri",
+  "state": "Uttarakhand",
+  "deity": "Ganga",
+  "lat": 30.994,
+  "lon": 78.941,
+  "wiki": "https://en.wikipedia.org/wiki/Gangotri",
+  "facts": [
+   {
+    "text": "Gorkha general Amar Singh Thapa is credited with building the original temple; Jaipur's royal house later restored it.",
+    "source": "https://en.wikipedia.org/wiki/Gangotri"
+   },
+   {
+    "text": "Closes at Diwali and reopens on Akshaya Tritiya; in winter the goddess is kept at Mukhba village.",
+    "source": "https://en.wikipedia.org/wiki/Gangotri"
+   },
+   {
+    "text": "Stands on the Bhagirathi river; the glacier source of the Ganga is at Gomukh upstream.",
+    "source": "https://en.wikipedia.org/wiki/Gangotri"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Gangotri%20Temple%2C%20Gangotri%2C%20Uttarakhand"
+ },
+ {
+  "region": "uttarakhand",
+  "name": "Yamunotri Temple",
+  "town": "Yamunotri",
+  "state": "Uttarakhand",
+  "deity": "Yamuna",
+  "lat": 31.0167,
+  "lon": 78.45,
+  "wiki": "https://en.wikipedia.org/wiki/Yamunotri_Temple",
+  "facts": [
+   {
+    "text": "Stands at about 3,291 m in the western Garhwal Himalaya and has a black marble image of Yamuna.",
+    "source": "https://en.wikipedia.org/wiki/Yamunotri_Temple"
+   },
+   {
+    "text": "Opens on Akshaya Tritiya and closes on Yama Dwitiya, just after Diwali.",
+    "source": "https://en.wikipedia.org/wiki/Yamunotri_Temple"
+   },
+   {
+    "text": "A nearby hot spring is said to be hot enough to cook rice and potatoes.",
+    "source": "https://en.wikipedia.org/wiki/Yamunotri_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Yamunotri%20Temple%2C%20Yamunotri%2C%20Uttarakhand"
+ },
+ {
+  "region": "uttarakhand",
+  "name": "Har Ki Pauri",
+  "town": "Haridwar",
+  "state": "Uttarakhand",
+  "deity": "Ganga (sacred ghat)",
+  "lat": 29.9567,
+  "lon": 78.1708,
+  "wiki": "https://en.wikipedia.org/wiki/Har_Ki_Pauri",
+  "facts": [
+   {
+    "text": "The evening Ganga Aarti is held daily at Brahmakund, the most sacred part of the ghat.",
+    "source": "https://en.wikipedia.org/wiki/Har_Ki_Pauri"
+   },
+   {
+    "text": "A main bathing site of the Kumbh and Ardh Kumbh Melas in Haridwar.",
+    "source": "https://en.wikipedia.org/wiki/Har_Ki_Pauri"
+   },
+   {
+    "text": "By tradition, it is where the Ganga leaves the mountains and enters the plains.",
+    "source": "https://en.wikipedia.org/wiki/Har_Ki_Pauri"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Har%20Ki%20Pauri%2C%20Haridwar%2C%20Uttarakhand"
+ },
+ {
+  "region": "west-bengal",
+  "name": "Dakshineswar Kali Temple",
+  "town": "Dakshineswar",
+  "state": "West Bengal",
+  "deity": "Bhavatarini (Kali)",
+  "lat": 22.655,
+  "lon": 88.3578,
+  "wiki": "https://en.wikipedia.org/wiki/Dakshineswar_Kali_Temple",
+  "facts": [
+   {
+    "text": "Built by Rani Rashmoni, the goddess was installed on 31 May 1855.",
+    "source": "https://en.wikipedia.org/wiki/Dakshineswar_Kali_Temple"
+   },
+   {
+    "text": "The mystic Ramakrishna served here as priest, bringing the temple wide fame.",
+    "source": "https://en.wikipedia.org/wiki/Dakshineswar_Kali_Temple"
+   },
+   {
+    "text": "The nine-spired navaratna temple stands by the Hooghly, with twelve Shiva shrines along the riverfront.",
+    "source": "https://en.wikipedia.org/wiki/Dakshineswar_Kali_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Dakshineswar%20Kali%20Temple%2C%20Dakshineswar%2C%20West%20Bengal"
+ },
+ {
+  "region": "west-bengal",
+  "name": "Kalighat Temple",
+  "town": "Kalighat, Kolkata",
+  "state": "West Bengal",
+  "deity": "Kali",
+  "lat": 22.52,
+  "lon": 88.3419,
+  "wiki": "https://en.wikipedia.org/wiki/Kalighat_Temple",
+  "facts": [
+   {
+    "text": "It is one of the 51 Shakti Peethas; tradition holds that the toes of Sati's right foot fell here.",
+    "source": "https://en.wikipedia.org/wiki/Kalighat_Temple"
+   },
+   {
+    "text": "The present temple was completed in 1809 with patronage of the Sabarna Roy Choudhury family.",
+    "source": "https://en.wikipedia.org/wiki/Kalighat_Temple"
+   },
+   {
+    "text": "It is built in the ath-chala style of Bengal architecture, with curved, hut-like roofs.",
+    "source": "https://en.wikipedia.org/wiki/Kalighat_Temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Kalighat%20Temple%2C%20Kalighat%2C%20Kolkata%2C%20West%20Bengal"
+ },
+ {
+  "region": "west-bengal",
+  "name": "Tarapith Temple",
+  "town": "Tarapith, near Rampurhat",
+  "state": "West Bengal",
+  "deity": "Tara",
+  "lat": 24.1133,
+  "lon": 87.797,
+  "wiki": "https://en.wikipedia.org/wiki/Tarapith_temple",
+  "facts": [
+   {
+    "text": "Dedicated to Tara, second of the ten Mahavidyas; tradition holds Sati's third eye fell here, making it a Shakti Peetha.",
+    "source": "https://en.wikipedia.org/wiki/Tarapith_temple"
+   },
+   {
+    "text": "The 19th-century saint Bamakhepa worshipped here and lived in the adjoining cremation ground.",
+    "source": "https://en.wikipedia.org/wiki/Tarapith"
+   },
+   {
+    "text": "The temple stands near the Dwaraka river and is a major centre of Tantric worship.",
+    "source": "https://en.wikipedia.org/wiki/Tarapith_temple"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Tarapith%20Temple%2C%20Tarapith%2C%20near%20Rampurhat%2C%20West%20Bengal"
+ },
+ {
+  "region": "west-bengal",
+  "name": "Sri Mayapur Chandrodaya Mandir (ISKCON Mayapur)",
+  "town": "Mayapur",
+  "state": "West Bengal",
+  "deity": "Radha Madhava, Pancha Tattva and Narasimha",
+  "lat": 23.425,
+  "lon": 88.3904,
+  "wiki": "https://en.wikipedia.org/wiki/Temple_of_the_Vedic_Planetarium",
+  "facts": [
+   {
+    "text": "Mayapur is ISKCON's world headquarters and is revered as the birthplace of Chaitanya Mahaprabhu.",
+    "source": "https://en.wikipedia.org/wiki/Mayapur"
+   },
+   {
+    "text": "Mayapur lies where the Jalangi river meets the Bhagirathi, a branch of the Ganges.",
+    "source": "https://en.wikipedia.org/wiki/Mayapur"
+   },
+   {
+    "text": "The huge Temple of the Vedic Planetarium has been under construction in the same complex since 2009.",
+    "source": "https://en.wikipedia.org/wiki/Temple_of_the_Vedic_Planetarium"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Sri%20Mayapur%20Chandrodaya%20Mandir%20%28ISKCON%20Mayapur%29%2C%20Mayapur%2C%20West%20Bengal"
+ },
+ {
+  "region": "west-bengal",
+  "name": "Belur Math",
+  "town": "Belur",
+  "state": "West Bengal",
+  "deity": "Sri Ramakrishna",
+  "lat": 22.6325,
+  "lon": 88.3564,
+  "wiki": "https://en.wikipedia.org/wiki/Belur_Math",
+  "facts": [
+   {
+    "text": "Headquarters of the Ramakrishna Math and Mission, established by Swami Vivekananda in 1898.",
+    "source": "https://en.wikipedia.org/wiki/Belur_Math"
+   },
+   {
+    "text": "The Sri Ramakrishna temple, consecrated on Makar Sankranti in 1938, blends Hindu, Buddhist and Christian motifs.",
+    "source": "https://en.wikipedia.org/wiki/Belur_Math"
+   },
+   {
+    "text": "The riverside campus also has temples to Sarada Devi and Swami Vivekananda.",
+    "source": "https://en.wikipedia.org/wiki/Belur_Math"
+   }
+  ],
+  "maps": "https://www.google.com/maps/search/?api=1&query=Belur%20Math%2C%20Belur%2C%20West%20Bengal"
+ }
+]

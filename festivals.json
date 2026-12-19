@@ -65,7 +65,7 @@
     "diwali",
     "rongali-bihu"
    ],
-   "about": "Largely home to indigenous faiths and Buddhism, Arunachal also holds Hindu pilgrim sites such as Parshuram Kund, where devotees bathe at Makar Sankranti, and the ancient Malinithan temple ruins."
+   "about": "Largely home to indigenous faiths and Buddhism, Arunachal also holds Hindu pilgrim sites such as Parshuram Kund, where devotees bathe at Makar Sankranti, and the medieval Malinithan temple ruins."
   },
   {
    "id": "assam",
@@ -343,7 +343,7 @@
     "holi",
     "makar-sankranti"
    ],
-   "about": "Deoghar's Baidyanath, one of the twelve Jyotirlingas, anchors the Shravan pilgrimage when kanwariyas carry Ganga water barefoot; Rajrappa's Chhinnamasta shrine draws Shakta devotees."
+   "about": "Deoghar's Baidyanath, one of the twelve Jyotirlingas, anchors the Shravan pilgrimage when kanwariyas, many of them barefoot, carry Ganga water; Rajrappa's Chhinnamasta shrine draws Shakta devotees."
   },
   {
    "id": "karnataka",
@@ -518,7 +518,7 @@
     "kartik-purnima",
     "durga-puja"
    ],
-   "about": "Meitei Vaishnavism centres on Shree Govindajee in Imphal. Rath Yatra (Kang), Holi (Yaoshang) and the Raas Leela dance-drama, staged on autumn full moons, are its devotional high points."
+   "about": "Meitei Vaishnavism centres on Shree Govindajee in Imphal. Rath Yatra (Kang), Holi (Yaoshang) and the Raas Leela dance-drama, staged on full-moon nights such as Kartik and Basanta Purnima, are its devotional high points."
   },
   {
    "id": "meghalaya",
@@ -647,7 +647,7 @@
     "karva-chauth",
     "krishna-janmashtami"
    ],
-   "about": "Punjab's Hindu traditions run alongside Sikh ones; Lohri bonfires and Baisakhi's harvest are shared by all, Amritsar's Durgiana Temple is the chief Hindu shrine, and Ram Tirath recalls Valmiki's ashram."
+   "about": "Punjab's Hindu traditions run alongside Sikh ones; Lohri bonfires and Baisakhi's harvest are shared by all, Amritsar's Durgiana Temple is one of Punjab's most prominent Hindu shrines, and Ram Tirath recalls Valmiki's ashram."
   },
   {
    "id": "rajasthan",
@@ -890,7 +890,7 @@
     "diwali",
     "baisakhi"
    ],
-   "about": "Called Dev Bhoomi, Uttarakhand holds the Char Dham shrines that open each spring and close for winter. Haridwar's evening Ganga aarti is iconic, and its Ardh Kumbh runs January to April 2027."
+   "about": "Called Dev Bhoomi, Uttarakhand holds the Char Dham shrines that open each spring and close for winter. Haridwar's evening Ganga aarti is iconic, and its 2027 Ardh Kumbh is expected from January to April."
   },
   {
    "id": "west-bengal",
@@ -1088,7 +1088,7 @@
     "holi",
     "maha-shivaratri"
    ],
-   "about": "Predominantly Buddhist and Muslim, Ladakh has a small Hindu presence, largely service personnel; the Sindhu Darshan festival in June honours the Indus, and Diwali and Holi are marked locally."
+   "about": "Predominantly Buddhist and Muslim, Ladakh has a Hindu minority (about 12% in 2011), largely service personnel and workers from other states; the Sindhu Darshan festival in June honours the Indus, and Diwali and Holi are marked locally."
   },
   {
    "id": "lakshadweep",
