@@ -47,6 +47,7 @@ section{padding:96px 0}
 /* Live store buttons (shown once STORES has a link). Swap for the official Apple / Google badge artwork at launch. */
 .store{display:inline-flex;flex-direction:column;justify-content:center;min-width:150px;min-height:52px;padding:6px 18px;border-radius:12px;background:var(--ink);color:#fff;
   font:600 18px/1.15 var(--sans);text-decoration:none}
+.stores .store{color:#fff}  /* beats the ink link colour on saffron, haldi and marigold bands */
 .store small{font:500 12px var(--sans);opacity:.85}
 .store[aria-disabled]{cursor:default}
 html[data-os=ios] .store[data-store=ios]{order:-1}   /* the visitor's own store first */
@@ -173,6 +174,7 @@ html[data-os=ios] .android-only,html:not([data-os=ios]) .ios-only{display:none!i
 .feat li{display:flex;gap:12px;align-items:flex-start}
 .feat li .i{width:26px;height:26px;margin-top:2px;padding:4px;border-radius:50%;background:var(--haldi);color:var(--ink);stroke-width:3}
 .feat p{color:var(--muted)}
+.feat p.eyebrow{color:var(--haldi)}
 .feat h3{color:var(--rani)}
 .shot{display:grid;place-items:end center;padding:48px 24px 0;border-radius:var(--arch);background:var(--rani);overflow:hidden}
 .feat:nth-child(2) .shot{background:var(--peacock)}
