@@ -32,6 +32,9 @@ Then open http://localhost:8000.
 
 ## Design notes
 
+- All colours, type, spacing, corner shapes and motion are defined once in `tokens.css`, which every page links first. `pages.css` holds the shared pieces (header, buttons, section grounds, long-text pages, footer); each page keeps only its own layout in a short `<style>` block.
+- The look is deliberately quiet: stone neutrals, night-indigo text, saffron (the logo colour) only for things you can act on, marigold only as a small accent on dark sections. The temple arch is the one recurring shape. Headings are set in Spectral, reading text in Mukta, scripture in Tiro.
+- When you change a stylesheet, bump the `?v=` number on its `<link>` tags so returning visitors don't mix a cached old stylesheet with new pages.
 - iPhone visitors see "on your Lock Screen" and an iPhone mockup. Everyone else sees "on your Home Screen" and an Android mockup. This is set by the `data-os` attribute on `<html>`.
 - The colours match the apps (Android `Design.kt`, iOS `Content.swift`). If you change the brand colours, change all three.
 - "This hour's verse" uses the same rotation code as the apps, so the website and the widgets show the same verse at the same hour.

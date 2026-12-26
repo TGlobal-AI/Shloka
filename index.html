@@ -21,10 +21,10 @@
 <link rel="icon" type="image/png" sizes="32x32" href="img/icon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png">
 <link rel="apple-touch-icon" href="img/icon-180.png">
-<meta name="theme-color" content="#2B1B6B">
+<meta name="theme-color" content="#F7F6F3">
 <meta name="color-scheme" content="light">
 <link rel="preconnect" href="https://thumb.wikimedia.org" crossorigin><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Yatra+One&family=Mukta:wght@400;500;600;700&family=Tiro+Devanagari+Sanskrit&family=Tiro+Gurmukhi&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;1,400&family=Mukta:wght@400;500;600;700&family=Tiro+Devanagari+Sanskrit&family=Tiro+Gurmukhi&display=swap" rel="stylesheet">
 <!-- Paste Meta / TikTok / GA pixel snippets here if you want this page tracked too. -->
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"MobileApplication","name":"Shloka: Bhagavad Gita Widget","operatingSystem":"iOS 17 or later, iPadOS 17 or later, Android 8 or later","applicationCategory":"LifestyleApplication","description":"A shloka, mantra or story from the Bhagavad Gita, Vedas and Upanishads every hour, on your Lock Screen and Home Screen.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"TGlobal","url":"https://tglobal.in"}}
@@ -32,280 +32,289 @@
 <script>{const d=document.documentElement,u=navigator.userAgent;d.classList.add('js');
   // Which phone is this? Android sees the Home Screen widget, iPhone the Lock Screen; computers get the Android story (most of our audience).
   d.dataset.os=/android/i.test(u)?'android':/iphone|ipad|ipod/i.test(u)||(/macintosh/i.test(u)&&navigator.maxTouchPoints>1)?'ios':'other';}</script>
-<link rel="stylesheet" href="pages.css">
+<link rel="stylesheet" href="tokens.css?v=2">
+<link rel="stylesheet" href="pages.css?v=2">
 <style>
-/* Home page only. Palette, type, header, bands, arches and footer live in pages.css. */
-section{padding:96px 0}
-.i{width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.fine{font-size:16px;margin-top:24px;opacity:.9}
-.sec-head{max-width:46em;margin-bottom:8px}
+/* Home page only. Tokens are in tokens.css; header, type, buttons, grounds and footer are in pages.css.
+   The live verse card is the one bold element. Everything around it stays quiet. */
+section{padding:var(--section) 0}
+.i{width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.fine{margin-top:var(--s-6);font-size:var(--step--1);color:var(--muted)}
+.sec-head{max-width:44em}
 .mandala{position:absolute;pointer-events:none;color:currentColor}
 .mandala svg{display:block;width:100%;height:100%}
 
-/* Stores */
-.stores{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:22px}
-/* Live store buttons (shown once STORES has a link). Swap for the official Apple / Google badge artwork at launch. */
-.store{display:inline-flex;flex-direction:column;justify-content:center;min-width:150px;min-height:52px;padding:6px 18px;border-radius:12px;background:var(--ink);color:#fff;
-  font:600 18px/1.15 var(--sans);text-decoration:none}
-.stores .store{color:#fff}  /* beats the ink link colour on saffron, haldi and marigold bands */
-.store small{font:500 12px var(--sans);opacity:.85}
-.store[aria-disabled]{cursor:default}
+/* Stores. "Coming soon" badges are outlined and quiet; live ones turn solid ink. Swap for the official Apple / Google badge artwork at launch. */
+.stores{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:var(--s-5)}
+.store{display:inline-flex;flex-direction:column;justify-content:center;min-width:148px;min-height:52px;padding:6px 18px;border-radius:var(--r-md);background:var(--ink);
+  font:600 17px/1.15 var(--font-body);text-decoration:none;transition:background-color var(--dur-1) var(--ease)}
+.stores .store{color:#fff}
+.stores .store[aria-disabled]{cursor:default;background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+.bg-ink .stores .store[aria-disabled]{color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.25)}
+.stores a.store:not([aria-disabled]):hover{background:var(--ink-2)}
+.store small{font:500 12px var(--font-body);opacity:.72}
 html[data-os=ios] .store[data-store=ios]{order:-1}   /* the visitor's own store first */
 html[data-os=ios] .android-only,html:not([data-os=ios]) .ios-only{display:none!important}
 
-/* Hero: rani pink with rangoli dots; the evening aarti framed in a temple arch, the phone standing in front of it */
-.hero{padding:88px 0 40px}
-.hero-in{display:grid;gap:56px;align-items:center}
-.hero h1{color:var(--ink);font-size:clamp(46px,6.6vw,100px);line-height:1.02}
-.hero h1 .hl{display:block;color:var(--indigo)}
-.hero .lead{margin:24px 0 32px}
-.cta-note{margin-top:14px;font-size:17px;color:#3A2440}
-.stats{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
-.stats div{display:flex;flex-direction:column-reverse;padding:10px 20px;border-radius:16px;background:var(--indigo)}
-.stats div:nth-child(2){background:var(--peacock)}.stats div:nth-child(3){background:var(--sindoor)}
-.stats dd{font:400 clamp(30px,3vw,42px)/1.1 var(--display);color:var(--haldi);font-variant-numeric:tabular-nums}
-.stats dt{font-size:15px;color:#fff}
-.hero-art{position:relative;display:grid;justify-items:end;padding-bottom:40px}
-.hero-art .arch{position:relative;width:min(100%,520px);aspect-ratio:4/5;border-width:12px;box-shadow:16px 16px 0 var(--indigo)}
+/* Hero: the headline on the left; on the right the evening aarti in a temple arch, the phone standing in front of it */
+.hero{padding:clamp(48px,7vw,112px) 0 var(--s-6)}
+.hero-in{display:grid;gap:var(--s-7);align-items:center}
+.hero h1{font-size:clamp(40px,3.4vw + 18px,68px)}
+.hero h1 .hl{display:block}
+.hero .lead{margin:var(--s-5) 0 var(--s-6)}
+.cta-note{margin-top:var(--s-3);font-size:var(--step--1);color:var(--muted)}
+.stats{display:flex;flex-wrap:wrap;gap:var(--s-5) 0;margin-top:var(--s-7);padding-top:var(--s-5);border-top:1px solid var(--line)}
+.stats div{display:flex;flex-direction:column-reverse;padding-right:clamp(20px,3vw,40px);margin-right:clamp(20px,3vw,40px);border-right:1px solid var(--line)}
+.stats div:last-child{border:0;margin:0;padding:0}
+.stats dd{font:500 var(--step-3)/1 var(--font-display);letter-spacing:-.02em;font-variant-numeric:lining-nums tabular-nums}
+.stats dt{margin-top:var(--s-2);font-size:14px;color:var(--muted)}
+.hero-art{position:relative;display:grid;justify-items:end;padding-bottom:var(--s-6)}
+.hero-art .arch{position:relative;width:min(100%,500px);aspect-ratio:4/5}
 .hero-art video{position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease}
 .hero-art video.on{opacity:1}
-.stage{position:absolute;left:0;bottom:0;width:min(250px,48%)}
-.hero-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 20px;padding-top:24px}
-.vid-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;background:var(--indigo);color:#fff;font-size:16px}
-.vid-btn .i{width:16px;height:16px}
+.stage{position:absolute;left:0;bottom:0;width:min(240px,46%)}
+.hero-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 20px;padding-top:var(--s-4)}
+.vid-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:var(--r-pill);color:var(--muted);font-size:15px;box-shadow:inset 0 0 0 1px var(--line);transition:color var(--dur-1),box-shadow var(--dur-1)}
+.vid-btn:hover{color:var(--ink);box-shadow:inset 0 0 0 1px var(--line-strong)}
+.vid-btn .i{width:14px;height:14px}
+/* The page's one orchestrated moment: the hero settles in on load */
+@media (prefers-reduced-motion:no-preference){
+  .hero-copy,.hero-art{animation:settle .9s var(--ease) both}
+  .hero-art{animation-delay:.12s}
+  .stage{animation:settle 1s var(--ease) .35s both}
+}
+@keyframes settle{from{opacity:0;transform:translateY(14px)}}
 
 /* Phone mockup: a live Lock Screen (real time + this hour's verse) or the Android Home Screen */
-.phone{position:relative;width:100%;aspect-ratio:9/19.5;padding:8px;border-radius:44px;background:var(--ink);box-shadow:0 30px 60px -20px rgba(31,15,46,.7),0 0 0 3px var(--haldi)}
-.screen{position:relative;height:100%;overflow:hidden;border-radius:36px;color:#fff;text-align:center;background:var(--indigo)}
-.screen .mandala{left:50%;bottom:-28%;width:150%;aspect-ratio:1;translate:-50% 0;color:var(--haldi);opacity:.18}
+.phone{position:relative;width:100%;aspect-ratio:9/19.5;padding:7px;border-radius:42px;background:#14121F;box-shadow:var(--shadow-2)}
+.screen{position:relative;height:100%;overflow:hidden;border-radius:35px;color:#fff;text-align:center;background:var(--ink)}
+.screen .mandala{left:50%;bottom:-28%;width:150%;aspect-ratio:1;translate:-50% 0;color:var(--marigold);opacity:.14}
 .island{position:absolute;top:10px;left:50%;width:31%;height:20px;translate:-50% 0;border-radius:20px;background:#000;z-index:2}
 .sb{display:flex;justify-content:space-between;align-items:center;padding:12px 20px 0;font:600 11px system-ui,sans-serif}
 .sb svg{width:38px}
 .lk-date{margin-top:22px;font:600 13px system-ui,sans-serif;opacity:.9}
-.lk-time{font:600 60px/1 system-ui,sans-serif;letter-spacing:-.02em;margin-top:2px;font-variant-numeric:tabular-nums}
-.lk-widget{margin:14px 10px 0;padding:10px 12px;border-radius:18px;background:rgba(255,255,255,.16);text-align:left}
-.lk-widget b{display:block;font:600 11px var(--sans);opacity:.85;margin-bottom:2px}
-.lk-widget p{font:500 12px/1.35 var(--sans)}
-.lk-widget small{display:block;margin-top:4px;font:600 10px system-ui,sans-serif;opacity:.8}
+.lk-time{font:600 58px/1 system-ui,sans-serif;letter-spacing:-.02em;margin-top:2px;font-variant-numeric:tabular-nums}
+.lk-widget{margin:14px 10px 0;padding:10px 12px;border-radius:18px;background:rgba(255,255,255,.12);text-align:left}
+.lk-widget b{display:block;font:600 11px var(--font-body);opacity:.85;margin-bottom:2px}
+.lk-widget p{font:500 12px/1.35 var(--font-body)}
+.lk-widget small{display:block;margin-top:4px;font:600 10px system-ui,sans-serif;opacity:.75}
 .lk-foot{position:absolute;inset:auto 20px 18px;display:flex;justify-content:space-between}
-.lk-foot span{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.18)}
+.lk-foot span{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.14)}
 .home{display:none}
-.droid{border-radius:40px}
-.droid .screen{border-radius:32px;text-align:left}
-.droid .screen .mandala{left:auto;right:-55%;bottom:auto;top:-18%;width:120%;opacity:.14}
+.droid{border-radius:38px}
+.droid .screen{border-radius:31px;text-align:left}
+.droid .screen .mandala{left:auto;right:-55%;bottom:auto;top:-18%;width:120%;opacity:.1}
 .cam{position:absolute;top:11px;left:50%;width:10px;height:10px;translate:-50% 0;border-radius:50%;background:#000;z-index:2}
 .ad-clock{padding:16px 14px 0}
 .ad-clock b{display:block;font:500 42px/1 system-ui,sans-serif;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.ad-clock span{display:block;margin-top:4px;font:500 11px system-ui,sans-serif;opacity:.85}
-.ad-w{position:relative;overflow:hidden;margin:12px 8px 0;padding:10px 11px;border-radius:20px;background:var(--rani)}
-.ad-w .mandala{right:-50px!important;top:-50px!important;left:auto!important;width:120px!important;height:120px;opacity:.22!important}
+.ad-clock span{display:block;margin-top:4px;font:500 11px system-ui,sans-serif;opacity:.8}
+.ad-w{position:relative;overflow:hidden;margin:12px 8px 0;padding:10px 11px;border-radius:20px;background:var(--saffron)}
+.ad-w .mandala{right:-50px!important;top:-50px!important;left:auto!important;width:120px!important;height:120px;color:#fff;opacity:.16!important}
 .ad-w>:not(.mandala){position:relative}
-.ad-w b{display:block;font:600 10.5px var(--sans);opacity:.9;margin-bottom:4px}
+.ad-w b{display:block;font:600 10.5px var(--font-body);opacity:.9;margin-bottom:4px}
 .ad-w .s{font-size:12px;line-height:1.4;overflow-wrap:anywhere}
-.ad-w p{margin-top:4px;font:500 11px/1.35 var(--sans)}
+.ad-w p{margin-top:4px;font:500 11px/1.35 var(--font-body)}
 .ad-w small{display:block;margin-top:4px;font-size:9.5px;font-weight:600;opacity:.9}
-.ad-story{margin:8px 8px 0;padding:9px 11px;border-radius:18px;background:var(--haldi);color:var(--ink)}
-.ad-story b{display:block;font:600 10px var(--sans);opacity:.8}
-.ad-story p{margin-top:1px;font:400 14px/1.25 var(--display)}
-.ad-story small{display:block;margin-top:2px;font-size:9.5px;line-height:1.3;font-weight:600}
+.ad-story{margin:8px 8px 0;padding:9px 11px;border-radius:18px;background:#F3EFE8;color:var(--ink)}
+.ad-story b{display:block;font:600 10px var(--font-body);opacity:.7}
+.ad-story p{margin-top:1px;font:500 14px/1.25 var(--font-display)}
+.ad-story small{display:block;margin-top:2px;font-size:9.5px;line-height:1.3;font-weight:600;opacity:.85}
 .ad-apps{position:absolute;inset:auto 16px 52px;display:flex;justify-content:space-between}
-.ad-apps i{width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.18)}
-.ad-apps i:first-child{background:var(--marigold)}
+.ad-apps i{width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.14)}
+.ad-apps i:first-child{background:var(--saffron)}
 .ad-dock{position:absolute;inset:auto 12px 14px}
-.ad-dock span{display:block;height:28px;border-radius:999px;background:rgba(255,255,255,.16)}
+.ad-dock span{display:block;height:28px;border-radius:999px;background:rgba(255,255,255,.12)}
 
-/* Trust strip */
-.trust{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 36px;padding:22px var(--pad);list-style:none;font-size:18px;font-weight:600}
-.trust li{display:flex;align-items:center;gap:8px}
-.trust .i{width:24px;height:24px;color:var(--rani)}
+/* At a glance: one hairline-ruled line of facts */
+.trust{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 40px;padding:22px var(--pad);border-block:1px solid var(--line);list-style:none;font-size:16px;font-weight:500;color:var(--muted)}
+.trust li{display:flex;align-items:center;gap:10px}
+.trust .i{width:20px;height:20px;color:var(--saffron)}
 
-/* This hour: on marigold, the app's verse card */
-.hour{display:grid;gap:44px;align-items:center}
-#now h2{color:var(--ink)}
-#now .lead{color:#3A2440}
-.verse{--a:#C2410C;--b:#7C2D12;--i:#FFFFFF;position:relative;overflow:hidden;border-radius:32px;padding:clamp(28px,4vw,52px);background:linear-gradient(135deg,var(--a),var(--b));color:var(--i);
-  box-shadow:14px 14px 0 var(--ink);transition:background .4s,color .4s}
-.verse .mandala{right:-110px;top:-110px;width:320px;height:320px;opacity:.18}
+/* This hour: the verse card, in the style the visitor picks */
+.hour{display:grid;gap:var(--s-7);align-items:center}
+.verse{--a:#C2410C;--b:#7C2D12;--i:#FFFFFF;position:relative;overflow:hidden;border-radius:var(--r-lg);padding:clamp(28px,4.5vw,64px);background:linear-gradient(150deg,var(--a),var(--b));color:var(--i);
+  box-shadow:var(--shadow-2);transition:background .5s var(--ease),color .5s var(--ease)}
+.verse .mandala{right:-120px;top:-120px;width:340px;height:340px;opacity:.12}
 .verse>:not(.mandala){position:relative}
-.verse .tag{display:inline-block;margin-bottom:18px;padding:4px 14px;border-radius:999px;background:color-mix(in srgb,var(--i) 16%,transparent);font:600 15px var(--sans)}
-.verse .vt{color:inherit;font-size:clamp(24px,2.4vw,32px);margin-bottom:10px}
-.verse .s{font-size:clamp(21px,2.2vw,28px);line-height:1.7}
-.verse .tr{margin:10px 0 14px;font-style:italic;font-size:17px;opacity:.9}
+.verse .tag{display:inline-block;margin-bottom:var(--s-5);font:500 15px var(--font-body);opacity:.8}
+.verse .vt{color:inherit;font-size:var(--step-2);margin-bottom:10px}
+.verse .s{font-size:clamp(22px,2.2vw,30px);line-height:1.7}
+.verse .tr{margin:var(--s-3) 0 var(--s-5);font:italic 400 17px/1.55 var(--font-display);opacity:.82}
 /* QA: verse never cut. Long Sanskrit compounds (Yoga Sutra 2.41 is one 57-letter word) wrap instead of running off the card. */
 .verse .s,.verse .tr{overflow-wrap:anywhere}
-.verse hr{width:64px;height:4px;margin-bottom:16px;border:0;border-radius:4px;background:currentColor;opacity:.5}
-.verse .m{font:500 clamp(21px,2.1vw,26px)/1.45 var(--sans)}
-.verse .ls{display:flex;gap:10px;margin-top:16px;padding:12px 16px;border-radius:16px;background:color-mix(in srgb,var(--i) 14%,transparent);font-weight:600;line-height:1.45}
-.verse .r{margin-top:14px;font-size:16px;font-weight:700;opacity:.92}
-.verse.swap .body{animation:fade .5s var(--ease)}
+.verse hr{width:40px;height:1px;margin-bottom:var(--s-5);border:0;background:currentColor;opacity:.5}
+.verse .m{font:400 clamp(21px,2vw,27px)/1.45 var(--font-display)}
+.verse .ls{margin-top:var(--s-4);padding-left:var(--s-4);border-left:2px solid color-mix(in srgb,var(--i) 45%,transparent);font-weight:500;line-height:1.5}
+.verse .r{margin-top:var(--s-5);font-size:15px;font-weight:600;opacity:.85}
+.verse.swap .body{animation:fade .6s var(--ease)}
 @keyframes fade{from{opacity:0}}
-.swatches{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
-.sw{display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 16px 6px 6px;border-radius:999px;background:#fff;font-size:16px;font-weight:600;box-shadow:0 3px 0 var(--ink)}
-.sw span{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,var(--a),var(--b));color:var(--i);font:16px 'Tiro Devanagari Sanskrit',serif}
-.sw[aria-pressed=true]{background:var(--ink);color:#fff;box-shadow:0 3px 0 var(--rani)}
-.fest{display:flex;align-items:center;gap:14px;margin-top:24px;padding:14px 18px;border-radius:20px;background:var(--indigo);color:#fff}
-.fest .d{display:grid;place-items:center;flex:none;width:60px;height:60px;border-radius:50%;background:var(--haldi);color:var(--ink);font:600 13px/1.1 var(--sans);text-align:center}
-.fest .d b{display:block;font:400 22px/1 var(--display)}
-.fest small{display:block;font-size:15px;color:var(--haldi)}
-.fest strong{font:400 24px/1.2 var(--display)}
+.swatches{display:flex;flex-wrap:wrap;gap:8px;margin-top:var(--s-6)}
+.sw{display:flex;align-items:center;gap:10px;min-height:44px;padding:5px 16px 5px 5px;border-radius:var(--r-pill);background:var(--surface);font-size:15px;font-weight:500;color:var(--muted);
+  box-shadow:inset 0 0 0 1px var(--line);transition:box-shadow var(--dur-1) var(--ease),color var(--dur-1) var(--ease)}
+.sw:hover{color:var(--ink);box-shadow:inset 0 0 0 1px var(--line-strong)}
+.sw span{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,var(--a),var(--b));color:var(--i);font:15px var(--font-deva)}
+.sw[aria-pressed=true]{color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.fest{display:flex;align-items:center;gap:var(--s-4);margin-top:var(--s-6);padding-top:var(--s-5);border-top:1px solid var(--line)}
+.fest .d{display:grid;place-items:center;flex:none;width:60px;height:60px;border-radius:50%;background:var(--saffron-wash);color:var(--saffron-deep);font:600 12px/1.1 var(--font-body);text-align:center}
+.fest .d b{display:block;font:500 22px/1 var(--font-display)}
+.fest small{display:block;font-size:14px;color:var(--muted)}
+.fest strong{font:500 22px/1.25 var(--font-display)}
+.fest #f-w{font-size:15px;color:var(--muted)}
 
-/* Words to live by: night indigo, the Ganga at Gangotri washed into it */
-.words{position:relative;isolation:isolate;overflow:hidden;padding:128px 0 56px}
-.words>img{position:absolute;inset:0;z-index:-1;width:100%;height:100%;object-fit:cover;mix-blend-mode:luminosity;opacity:.32}
-.q-stage{display:grid;max-width:1000px}
-.q{grid-area:1/1;align-self:center;opacity:0;transition:opacity .7s var(--ease)}
+/* Words to live by: dusk, the Ganga at Gangotri washed into it */
+.words{position:relative;isolation:isolate;overflow:hidden}
+.words>img{position:absolute;inset:0;z-index:-1;width:100%;height:100%;object-fit:cover;mix-blend-mode:luminosity;opacity:.12}
+.q-stage{display:grid;max-width:980px}
+.q{grid-area:1/1;align-self:center;opacity:0;transition:opacity .9s var(--ease)}
 .q.on{opacity:1}
-.q-orig{font-size:clamp(22px,2.7vw,30px);line-height:1.6;color:var(--marigold)}
-.q blockquote{margin-top:20px;font:400 clamp(30px,4vw,54px)/1.2 var(--display);color:#fff}
-.q figcaption{margin-top:22px;display:inline-block;padding:2px 14px;border-radius:999px;background:var(--rani);font-size:17px;font-weight:600}
-.q-ctrl{display:flex;align-items:center;gap:2px;margin:40px 0 0 -12px}
-.q-dot{display:grid;place-items:center;width:44px;height:44px}
-.q-dot::before{content:'';width:12px;height:12px;border-radius:50%;background:rgba(255,255,255,.4);transition:background-color .3s,scale .3s}
-.q-dot[aria-current=true]::before{background:var(--haldi);scale:1.4}
-.q-pause{display:grid;place-items:center;width:44px;height:44px;margin-left:8px;border-radius:50%;background:var(--rani);color:#fff}
-.q-pause .i{width:18px;height:18px}
-.words .credit{margin-top:88px}
+.q-orig{font-size:clamp(20px,2.4vw,28px);line-height:1.65;color:var(--marigold)}
+.q blockquote{margin-top:var(--s-5);font:300 clamp(28px,3.6vw,48px)/1.22 var(--font-display);letter-spacing:-.012em;color:#fff;text-wrap:pretty}
+.q figcaption{display:flex;align-items:center;gap:12px;margin-top:var(--s-5);font-size:15px;color:var(--on-ink-muted)}
+.q figcaption::before{content:'';width:28px;height:1px;background:var(--marigold)}
+.q-ctrl{display:flex;align-items:center;gap:0;margin:var(--s-7) 0 0 -14px}
+.q-dot{display:grid;place-items:center;width:40px;height:44px}
+.q-dot::before{content:'';width:18px;height:2px;border-radius:2px;background:rgba(255,255,255,.28);transition:background-color var(--dur-2),width var(--dur-2) var(--ease)}
+.q-dot:hover::before{background:rgba(255,255,255,.6)}
+.q-dot[aria-current=true]::before{width:28px;background:var(--marigold)}
+.q-pause{display:grid;place-items:center;width:44px;height:44px;margin-left:12px;border-radius:50%;color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.3);transition:box-shadow var(--dur-1)}
+.q-pause:hover{box-shadow:inset 0 0 0 1px #fff}
+.q-pause .i{width:16px;height:16px}
+.words .credit{margin-top:var(--s-8)}
 
-/* Features: pale pink, each app screen standing in its own coloured arch */
-#features{padding-bottom:64px}
-.feats{display:grid;gap:24px;margin-top:48px}
-.feat{display:grid;gap:32px;align-items:center;padding:32px;border-radius:40px;background:#fff}
-.feat ul{display:grid;gap:10px;margin-top:20px;list-style:none}
-.feat li{display:flex;gap:12px;align-items:flex-start}
-.feat li .i{width:26px;height:26px;margin-top:2px;padding:4px;border-radius:50%;background:var(--haldi);color:var(--ink);stroke-width:3}
+/* Features: each app screen standing in a stone arch */
+.feats{display:grid;gap:var(--s-6);max-width:var(--wrap);margin:var(--s-7) auto 0;padding-inline:var(--pad)}   /* sits outside .wrap so phones can swipe edge to edge */
+.feat{display:grid;gap:var(--s-5);align-items:start}
+.feat ul{display:grid;gap:8px;margin-top:var(--s-4);list-style:none;font-size:16px}
+.feat li{display:flex;gap:10px;align-items:flex-start}
+.feat li .i{width:18px;height:18px;margin-top:4px;color:var(--saffron);stroke-width:2.25}
 .feat p{color:var(--muted)}
-.feat p.eyebrow{color:var(--haldi)}
-.feat h3{color:var(--rani)}
-.shot{display:grid;place-items:end center;padding:48px 24px 0;border-radius:var(--arch);background:var(--rani);overflow:hidden}
-.feat:nth-child(2) .shot{background:var(--peacock)}
-.feat:nth-child(3) .shot{background:var(--marigold)}
-.feat:nth-child(4) .shot{background:var(--indigo)}
-.feat:nth-child(2) h3{color:var(--peacock)}.feat:nth-child(3) h3{color:#B4540A}.feat:nth-child(4) h3{color:var(--indigo)}
-.device{position:relative;width:min(280px,70vw);margin-bottom:-90px;padding:9px;border-radius:50px;background:var(--ink);box-shadow:0 0 0 3px var(--haldi)}
-.device img{width:100%;border-radius:41px}
-.device::before{content:'';position:absolute;top:19px;left:50%;width:30%;height:24px;translate:-50% 0;border-radius:20px;background:#000;z-index:1}
-.card-shot{width:min(320px,74vw);margin-bottom:32px;border-radius:12px;rotate:3deg;box-shadow:10px 10px 0 var(--haldi)}
+.feat h3{margin-bottom:var(--s-2)}
+.feat .eyebrow{color:var(--saffron-deep)}
+.shot{display:grid;place-items:end center;padding:40px 24px 0;border-radius:var(--r-arch);background:var(--stone);overflow:hidden}
+.device{position:relative;width:min(280px,70vw);margin-bottom:-90px;padding:8px;border-radius:48px;background:#14121F;box-shadow:var(--shadow-1)}
+.device img{width:100%;border-radius:40px}
+.device::before{content:'';position:absolute;top:18px;left:50%;width:30%;height:22px;translate:-50% 0;border-radius:20px;background:#000;z-index:1}
+.card-shot{width:min(300px,74vw);margin-bottom:32px;border-radius:var(--r-sm);box-shadow:var(--shadow-1)}
+.feat .shot img{transition:transform .7s var(--ease)}
+.feat:hover .shot img{transform:translateY(-6px)}
 
-/* Library: peacock band, four traditions in four colours */
-.trads{display:grid;gap:18px;margin-top:40px}
-.trad{position:relative;overflow:hidden;padding:30px;border-radius:28px;background:var(--a);color:var(--t,#fff)}
-.trad .mandala{right:-60px;top:-60px;width:180px;height:180px;opacity:.22}
-.trad h3{color:inherit;font-size:32px;margin:0}
-.trad .n{font:400 clamp(44px,4.6vw,64px)/1 var(--display);font-variant-numeric:tabular-nums;margin:12px 0 4px}
-.trad .u{font-size:17px;opacity:.92}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px;list-style:none}
-.chips li{padding:2px 12px;border-radius:999px;background:color-mix(in srgb,currentColor 16%,transparent);font-size:15px;font-weight:600}
+/* Library: four traditions on one shelf, each under a hairline */
+.trads{display:grid;gap:var(--s-6) var(--s-5);margin-top:var(--s-7)}
+.trad{padding-top:var(--s-5);border-top:1px solid var(--line-strong)}
+.trad h3{margin:0;font-size:var(--step-2)}
+.trad .n{margin:var(--s-3) 0 2px;font:500 var(--step-4)/1 var(--font-display);letter-spacing:-.02em;color:var(--saffron);font-variant-numeric:lining-nums tabular-nums}
+.trad .u{font-size:15px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:var(--s-4);list-style:none}
+.chips li{padding:2px 12px;border-radius:var(--r-pill);box-shadow:inset 0 0 0 1px var(--line);background:var(--paper);font-size:14px;color:var(--ink)}
 
-/* Temples: rani band, photos in temple arches, side by side across the page */
-#temples h2{color:var(--ink)}
-.t-head{display:grid;gap:16px 56px;align-items:end}
-.mosaic{display:grid;grid-template-columns:repeat(2,1fr);gap:28px 18px;max-width:1320px;margin:48px auto 0;padding:0 var(--pad);list-style:none}
+/* Temples: photos in temple arches, side by side across the page */
+.t-head{display:grid;gap:var(--s-4) var(--s-8);align-items:end}
+.t-head h2{margin:0}
+.mosaic{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--s-6) var(--s-4);max-width:var(--wrap);margin:var(--s-7) auto 0;padding:0 var(--pad);list-style:none}
 .tile{position:relative}
-.tile .arch{aspect-ratio:3/4;border-width:6px}
-.tile:nth-child(4n+2) .arch{border-color:var(--marigold)}.tile:nth-child(4n+3) .arch{border-color:#fff}.tile:nth-child(4n) .arch{border-color:var(--peacock)}
-.tile img{transition:scale .6s var(--ease)}
-.tile:hover img{scale:1.05}
-.tile h3{margin:14px 0 0;font-size:clamp(21px,1.9vw,28px);color:var(--ink)}
+.tile .arch{aspect-ratio:3/4}
+.tile img{transition:transform .8s var(--ease)}
+.tile:hover img{transform:scale(1.04)}
+.tile h3{margin:var(--s-3) 0 0;font-size:clamp(19px,1.5vw,22px)}
 .tile h3 a{color:inherit;text-decoration:none}
 .tile h3 a::before{content:'';position:absolute;inset:0}   /* the whole tile opens the Temples page */
-.tile .town{font-size:16px;color:#3A2440}
-.tile .credit{position:relative;z-index:1;margin-top:4px;font-size:13px}
-.t-more{display:flex;justify-content:center;padding-top:56px}
+.tile:hover h3 a{color:var(--saffron-deep)}
+.tile .town{font-size:15px;color:var(--muted)}
+.tile .credit{position:relative;z-index:1;margin-top:2px;font-size:12px}
+.t-more{display:flex;justify-content:center;padding-top:var(--s-7)}
 
-/* Steps: turmeric band, three numbered steps (it is a real sequence) */
-.steps{display:grid;gap:18px;margin-top:40px;list-style:none;counter-reset:s}
-.steps li{padding:28px;border-radius:28px;background:#fff;counter-increment:s;box-shadow:8px 8px 0 var(--ink)}
-.steps li::before{content:counter(s);display:grid;place-items:center;width:64px;height:64px;margin-bottom:14px;border-radius:50%;background:var(--rani);color:#fff;font:400 34px/1 var(--display)}
-.steps li:nth-child(2)::before{background:var(--peacock)}.steps li:nth-child(3)::before{background:var(--indigo)}
-.steps h3{font-size:28px;margin-bottom:6px;color:var(--ink)}
+/* Steps: three numbered steps (it is a real sequence) */
+.steps{display:grid;gap:var(--s-6);margin-top:var(--s-7);list-style:none;counter-reset:s}
+.steps li{padding-top:var(--s-5);border-top:1px solid var(--line-strong);counter-increment:s}
+.steps li::before{content:counter(s);display:block;margin-bottom:var(--s-4);font:500 var(--step-3)/1 var(--font-display);color:var(--saffron)}
+.steps h3{margin-bottom:6px}
 .steps p{color:var(--muted)}
 
-/* FAQ: pale teal */
-.faq-grid{display:grid;gap:20px}
-.faq-grid h2{color:var(--peacock)}
-.faq{padding:12px 32px 28px;border-radius:32px;background:#fff}
-.faq-toggle{margin-top:20px}
-.faq-grid .about-links{margin-top:24px}
-.about-links{display:flex;flex-wrap:wrap;gap:12px}
+/* FAQ */
+.faq-grid{display:grid;gap:var(--s-6)}
+.faq-toggle{margin-top:var(--s-5)}
+.faq-grid .about-links{margin-top:var(--s-5)}
+.about-links{display:flex;flex-wrap:wrap;gap:var(--s-3)}
 summary::after{display:none}
-summary .i{flex:none;width:32px;height:32px;padding:5px;border-radius:50%;background:var(--peacock);color:#fff;transition:transform .2s var(--ease)}
-details{border-color:var(--peacock)}
+summary .i{flex:none;width:20px;height:20px;color:var(--muted);transition:transform var(--dur-2) var(--ease)}
 details[open] summary .i{transform:rotate(180deg)}
 
-/* Made by TGlobal, on marigold */
-.about{display:grid;gap:28px;align-items:center}
-.about h2{color:var(--ink)}
-.about .lead{margin-top:4px}
-.made .tg{height:.82em}
+/* Made by TGlobal */
+#about{padding:var(--s-8) 0}
+.about{display:grid;gap:var(--s-5);align-items:center}
+.about h2{margin-bottom:var(--s-2)}
 
-/* Closing: sindoor, Badrinath in an arch, a row of diyas with living flames */
-.cta{position:relative;overflow:hidden;padding:120px 0 64px}
-.cta-in{display:grid;gap:48px;align-items:center}
-.cta h2{color:#fff;font-size:clamp(46px,6.4vw,96px);line-height:1.02}
-.cta .lead{margin:20px 0 32px}
-.cta .arch{aspect-ratio:4/5;width:min(100%,440px);justify-self:end;box-shadow:16px 16px 0 var(--indigo)}
-.diyas{display:flex;align-items:flex-end;gap:clamp(14px,4vw,40px);margin-top:56px}
-.diya{width:clamp(50px,7vw,76px);height:auto;overflow:visible}
-.diya:nth-child(2){--fd:-.5s;--fs:2.1s}.diya:nth-child(3){--fd:-1.1s;--fs:1.7s;width:clamp(60px,9vw,92px)}.diya:nth-child(4){--fd:-.2s;--fs:2.3s}.diya:nth-child(5){--fd:-.8s;--fs:1.9s}
+/* Closing: dusk, Badrinath in an arch, a row of diyas with living flames */
+.cta{position:relative;overflow:hidden}
+.cta-in{display:grid;gap:var(--s-7);align-items:center}
+.cta h2{font-size:var(--step-5);line-height:1.04;letter-spacing:-.022em}
+.cta .lead{margin:var(--s-5) 0 var(--s-6)}
+.cta .arch{aspect-ratio:4/5;width:min(100%,420px);justify-self:end;background:var(--ink-2)}
+.cta figure{justify-self:end}
+.diyas{display:flex;align-items:flex-end;gap:clamp(14px,3vw,32px);margin-top:var(--s-8)}
+.diya{width:clamp(40px,5vw,58px);height:auto;overflow:visible}
+.diya:nth-child(2){--fd:-.5s;--fs:2.1s}.diya:nth-child(3){--fd:-1.1s;--fs:1.7s;width:clamp(48px,6.4vw,70px)}.diya:nth-child(4){--fd:-.2s;--fs:2.3s}.diya:nth-child(5){--fd:-.8s;--fs:1.9s}
 .flame{transform-box:fill-box;transform-origin:50% 100%;animation:flicker var(--fs,2s) ease-in-out var(--fd,0s) infinite alternate}
-@keyframes flicker{0%{transform:scaleY(1) skewX(0)}30%{transform:scaleY(1.08) skewX(2.5deg)}60%{transform:scaleY(.94) skewX(-2deg)}100%{transform:scaleY(1.04) skewX(1deg)}}
+@keyframes flicker{0%{transform:scaleY(1) skewX(0)}30%{transform:scaleY(1.06) skewX(2deg)}60%{transform:scaleY(.95) skewX(-1.5deg)}100%{transform:scaleY(1.03) skewX(1deg)}}
 .halo{transform-box:fill-box;transform-origin:center;animation:halo var(--fs,2s) ease-in-out var(--fd,0s) infinite alternate}
-@keyframes halo{to{opacity:.6;transform:scale(1.14)}}
+@keyframes halo{to{opacity:.6;transform:scale(1.12)}}
 .idle .flame,.idle .halo{animation-play-state:paused}
-.cta .credit{margin-top:14px}
+.cta .credit{margin-top:var(--s-3)}
 
 /* Phone-only bar that keeps the main action in reach once the hero has scrolled away */
-.dock{position:fixed;inset:auto 0 0;z-index:5;padding:12px 16px calc(14px + env(safe-area-inset-bottom));background:var(--indigo);translate:0 110%;transition:translate .3s var(--ease)}
+.dock{position:fixed;inset:auto 0 0;z-index:5;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:var(--paper);border-top:1px solid var(--line);translate:0 110%;transition:translate var(--dur-2) var(--ease)}
 .dock.on{translate:0 0}
-.dock .btn{width:100%;box-shadow:none}
+.dock .btn{width:100%}
 .feat-dots{display:none}
 
 @media (max-width:899px){
-  .hero-art{justify-items:center;padding-bottom:0}
-  .hero-art .arch{width:min(88%,420px)}
-  .stage{width:min(170px,40%);left:0}
-  /* Phones: the four features become one swipeable row of cards */
-  .feats{grid-auto-flow:column;grid-auto-columns:86%;gap:14px;margin:32px calc(-1 * var(--pad)) 0;padding:4px var(--pad) 12px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none}
+  .hero-art{justify-items:end;padding:var(--s-6) 0 0}
+  .hero-art .arch{width:min(76%,420px)}
+  /* The phone keeps its desktop layout and is scaled down as a whole, so the widget text never re-wraps or clips */
+  .stage{width:240px;left:0;scale:.85;transform-origin:0 100%}
+  /* Phones: the four features become one swipeable row */
+  .feats{grid-auto-flow:column;grid-auto-columns:84%;gap:var(--s-4);margin-top:var(--s-6);padding:4px var(--pad) 12px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-padding-inline:var(--pad);scrollbar-width:none}
   .feats::-webkit-scrollbar{display:none}
-  .feat{display:flex;flex-direction:column;align-self:start;gap:20px;padding:16px 16px 24px;border-radius:32px;scroll-snap-align:center}
+  .feat{display:flex;flex-direction:column;gap:var(--s-4);scroll-snap-align:start}
   .feat .shot{order:-1;height:300px;padding-top:28px}
-  .feat .device{width:min(190px,50vw);margin-bottom:-160px;border-radius:34px;padding:7px}.feat .device img{border-radius:28px}.feat .device::before{top:14px;height:16px}
+  .feat .device{width:min(190px,50vw);margin-bottom:-160px;border-radius:34px;padding:6px}.feat .device img{border-radius:28px}.feat .device::before{top:13px;height:16px}
   .feat .card-shot{width:min(200px,54vw);margin-bottom:24px}
   .feat ul{display:none}
-  .feat h3{font-size:26px}
-  .feat-dots{display:flex;justify-content:center;gap:8px;margin-top:16px}
-  .feat-dots i{width:12px;height:12px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 2px var(--rani);transition:background-color .3s}
-  .feat-dots i.on{background:var(--rani)}
-  .cta .arch{justify-self:center;width:min(80%,360px)}
+  .feat-dots{display:flex;justify-content:center;gap:6px;margin-top:var(--s-4)}
+  .feat-dots i{width:18px;height:2px;border-radius:2px;background:var(--line-strong);transition:background-color var(--dur-2),width var(--dur-2) var(--ease)}
+  .feat-dots i.on{width:28px;background:var(--saffron)}
+  .cta figure{justify-self:center;width:min(80%,360px)}
+  .cta .arch{width:100%}
 }
-@media (max-width:759px){
-  .steps li{display:grid;grid-template-columns:64px 1fr;gap:2px 16px;padding:20px}
+@media (max-width:519px){
+  .stage{scale:.68}
+  .steps{gap:var(--s-5)}
+  .steps li{display:grid;grid-template-columns:36px 1fr;column-gap:var(--s-3)}
   .steps li::before{grid-row:span 2;margin:0}
-  .steps h3{margin:10px 0 0}
-  .faq{padding:4px 20px 20px}
+  .stats div{padding-right:18px;margin-right:18px}
+  .trust{justify-content:flex-start;gap:10px 24px}
 }
-@media (max-width:379px){.btn.lg{padding-inline:22px;font-size:18px}}
+@media (max-width:379px){.btn.lg{padding-inline:22px;font-size:17px}}
 @media (min-width:640px){.trads{grid-template-columns:repeat(2,1fr)}}
-@media (min-width:760px){.dock{display:none}.steps{grid-template-columns:repeat(3,1fr)}.mosaic{grid-template-columns:repeat(4,1fr);gap:40px 28px}}
-@media (min-width:900px){section{padding:96px 0}
-  .hero{padding-top:112px}
-  .hero-in{grid-template-columns:1.1fr .9fr;gap:48px}
-  .faq-grid{grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}.faq-grid>.sec-head{position:sticky;top:130px}
-  .hour{grid-template-columns:.8fr 1.2fr;gap:72px}
+@media (min-width:760px){.dock{display:none}.steps{grid-template-columns:repeat(3,1fr);gap:var(--s-7)}.mosaic{grid-template-columns:repeat(4,1fr);gap:var(--s-7) var(--s-5)}}
+@media (min-width:900px){
+  .hero-in{grid-template-columns:1.15fr .85fr;gap:var(--s-8)}
+  .faq-grid{grid-template-columns:.8fr 1.2fr;gap:var(--s-8);align-items:start}.faq-grid>.sec-head{position:sticky;top:calc(var(--header-h) + 48px)}
+  .hour{grid-template-columns:.75fr 1.25fr;gap:var(--s-8)}
   /* Desktop: the four features side by side (two across, four on wide screens), screen on top */
-  .feats{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .feat{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:24px;padding:16px 16px 32px}
-  .feat>div{padding:0 16px}
+  .feats{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s-7) var(--s-5)}
+  .feat{display:flex;flex-direction:column;gap:var(--s-5)}
+  .feat>div{padding:0 4px}
   .feat .shot{order:-1;height:400px;padding-top:40px}
   .feat .device{width:240px;margin-bottom:-200px}
   .feat .card-shot{width:230px;margin-bottom:28px}
   .t-head{grid-template-columns:1fr 1fr}
   .cta-in{grid-template-columns:1.2fr .8fr}
-  .about{grid-template-columns:1fr auto;gap:48px}}
+  .about{grid-template-columns:1fr auto;gap:var(--s-7)}}
 @media (min-width:1100px){.trads{grid-template-columns:1.4fr 1fr 1fr 1fr}}
-@media (min-width:1200px){.feats{grid-template-columns:repeat(4,minmax(0,1fr))}.feat ul{font-size:17px}}
-@media (hover:none){.tile:hover img{scale:none}}
-@media (prefers-reduced-motion:reduce){.hero-art video{display:none}.tile img{transition:none}}
+@media (min-width:1200px){.feats{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (hover:none){.tile:hover img,.feat:hover .shot img{transform:none}}
+@media (prefers-reduced-motion:reduce){.hero-art video{display:none}}
 </style>
 </head>
 <body>
@@ -341,10 +350,9 @@ details[open] summary .i{transform:rotate(180deg)}
 </div></header>
 
 <main id="main">
-<section class="hero b-rani dots sc" id="hero">
+<section class="hero bg-paper" id="hero">
   <div class="wrap hero-in">
     <div class="hero-copy">
-      <p class="eyebrow">Free, no ads, works offline</p>
       <h1>The Gita's wisdom, <span class="hl"><span class="ios-only">on your Lock Screen</span><span class="android-only">on your Home Screen</span></span></h1>
       <p class="lead">A new verse every hour, in Sanskrit with a plain-English meaning, as a widget on your phone. The Bhagavad Gita, Vedas and Upanishads, plus Jain, Buddhist and Sikh scriptures.</p>
       <div id="hero-cta">
@@ -402,7 +410,7 @@ details[open] summary .i{transform:rotate(180deg)}
   </div>
 </section>
 
-<div class="b-haldi sc">
+<div class="bg-paper">
   <ul class="trust" aria-label="At a glance">
     <li><svg class="i" aria-hidden="true"><use href="#i-gift"/></svg>Free, no ads</li>
     <li><svg class="i" aria-hidden="true"><use href="#i-user-x"/></svg>No account</li>
@@ -412,10 +420,9 @@ details[open] summary .i{transform:rotate(180deg)}
   </ul>
 </div>
 
-<section class="b-teal sc" id="now">
+<section class="bg-stone" id="now">
   <div class="wrap hour">
-    <div class="rv">
-      <p class="eyebrow">Right now</p>
+    <div>
       <h2>This hour's verse</h2>
       <p class="lead">The same verse the Shloka widget is showing this hour. The next one arrives <b id="v-next">on the hour</b>.</p>
       <div class="swatches" role="group" aria-label="Card style, as in the app">
@@ -429,7 +436,7 @@ details[open] summary .i{transform:rotate(180deg)}
         <span><small>Coming up</small><strong id="f-n"></strong><br><span id="f-w"></span></span>
       </div>
     </div>
-    <article class="verse rv" style="--d:.1s" id="verse" aria-live="polite">
+    <article class="verse" id="verse" aria-live="polite">
       <span class="mandala"></span>
       <span class="tag" id="v-tag">This hour</span>
       <div class="body">
@@ -446,11 +453,11 @@ details[open] summary .i{transform:rotate(180deg)}
 </section>
 
 <!-- Words to live by: verbatim from scriptures.json (original script + the app's meaning). -->
-<section class="words b-indigo sc" id="words" aria-roledescription="carousel" aria-label="Words to live by">
+<section class="words bg-ink" id="words" aria-roledescription="carousel" aria-label="Words to live by">
   <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Gangotri_%28ganga_river%29.jpg/1920px-Gangotri_%28ganga_river%29.jpg" alt="" loading="lazy" decoding="async">
   <div class="wrap">
-    <p class="eyebrow rv">Words to live by</p>
-    <div class="q-stage rv" id="quotes">
+    <p class="eyebrow">Words to live by</p>
+    <div class="q-stage" id="quotes">
       <figure class="q on" aria-roledescription="slide" aria-label="1 of 5">
         <p class="q-orig deva" lang="sa">उद्धरेदात्मनाऽऽत्मानं नात्मानमवसादयेत्।<br>आत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः</p>
         <blockquote>Raise yourself up by your own self, and do not let yourself sink down. For the self alone is one's friend, and the self alone is one's enemy.</blockquote>
@@ -477,7 +484,7 @@ details[open] summary .i{transform:rotate(180deg)}
         <figcaption>Bhagavad Gita 2.47, Hindu</figcaption>
       </figure>
     </div>
-    <div class="q-ctrl rv">
+    <div class="q-ctrl">
       <button class="q-dot" aria-label="Verse 1" aria-current="true"></button><button class="q-dot" aria-label="Verse 2"></button><button class="q-dot" aria-label="Verse 3"></button><button class="q-dot" aria-label="Verse 4"></button><button class="q-dot" aria-label="Verse 5"></button>
       <button class="q-pause" id="q-pause" aria-label="Pause the verses"><svg class="i" aria-hidden="true"><use href="#i-pause"/></svg></button>
     </div>
@@ -485,17 +492,16 @@ details[open] summary .i{transform:rotate(180deg)}
   </div>
 </section>
 
-<section class="b-pink sc" id="features">
+<section class="bg-paper" id="features">
   <div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow">Inside the app</p>
       <h2>Small moments of wisdom, all day</h2>
       <p class="lead">You don't have to open anything. The verse is already there when you look at your phone, and the whole library is a tap away.</p>
     </div>
   </div>
     <div class="feats">
       <div class="feat">
-        <div class="rv">
+        <div>
           <p class="eyebrow">Today</p>
           <h3>A fresh verse every hour</h3>
           <p>Your Lock Screen and Home Screen widgets change on the hour. Open the app for the full verse, a story and a mantra for the day.</p>
@@ -505,10 +511,10 @@ details[open] summary .i{transform:rotate(180deg)}
             <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Morning prayer and evening aarti reminders, at your hours</li>
           </ul>
         </div>
-        <figure class="shot rv" style="--d:.1s"><div class="device"><picture><source type="image/webp" srcset="img/phone-today.webp"><img src="img/phone-today.jpg" width="600" height="1304" loading="lazy" alt="Today screen: this hour's verse, the next festival and the story of the day"></picture></div></figure>
+        <figure class="shot"><div class="device"><picture><source type="image/webp" srcset="img/phone-today.webp"><img src="img/phone-today.jpg" width="600" height="1304" loading="lazy" alt="Today screen: this hour's verse, the next festival and the story of the day"></picture></div></figure>
       </div>
       <div class="feat">
-        <div class="rv">
+        <div>
           <p class="eyebrow">Read</p>
           <h3>Whole books, not just a verse a day</h3>
           <p>Read the Bhagavad Gita chapter by chapter, all 701 verses, and fifteen more texts. Save any verse to come back to.</p>
@@ -518,10 +524,10 @@ details[open] summary .i{transform:rotate(180deg)}
             <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Hide the original script if you only want the meaning</li>
           </ul>
         </div>
-        <figure class="shot rv" style="--d:.1s"><div class="device"><picture><source type="image/webp" srcset="img/phone-gita.webp"><img src="img/phone-gita.jpg" width="600" height="1304" loading="lazy" alt="Bhagavad Gita chapter 2, with Sanskrit, transliteration and meaning for each verse"></picture></div></figure>
+        <figure class="shot"><div class="device"><picture><source type="image/webp" srcset="img/phone-gita.webp"><img src="img/phone-gita.jpg" width="600" height="1304" loading="lazy" alt="Bhagavad Gita chapter 2, with Sanskrit, transliteration and meaning for each verse"></picture></div></figure>
       </div>
       <div class="feat">
-        <div class="rv">
+        <div>
           <p class="eyebrow">Festivals</p>
           <h3>Right dates for where you live</h3>
           <p>62 festivals with their stories: the main ones celebrated everywhere, and regional ones from 36 states and regions of India. Plus a month-by-month Hindu calendar with every Ekadashi, Purnima, Amavasya, Pradosh and vrat. On the day, the morning reminder tells the story.</p>
@@ -530,10 +536,10 @@ details[open] summary .i{transform:rotate(180deg)}
             <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>How each one is celebrated, with a mantra for the day</li>
           </ul>
         </div>
-        <figure class="shot rv" style="--d:.1s"><div class="device"><picture><source type="image/webp" srcset="img/phone-festivals.webp"><img src="img/phone-festivals.jpg" width="600" height="1304" loading="lazy" alt="Festival calendar listing upcoming festivals with their dates"></picture></div></figure>
+        <figure class="shot"><div class="device"><picture><source type="image/webp" srcset="img/phone-festivals.webp"><img src="img/phone-festivals.jpg" width="600" height="1304" loading="lazy" alt="Festival calendar listing upcoming festivals with their dates"></picture></div></figure>
       </div>
       <div class="feat">
-        <div class="rv">
+        <div>
           <p class="eyebrow">Share</p>
           <h3>Send a verse as a picture</h3>
           <p>Turn any verse into a clean image card, sized for WhatsApp status and Instagram, in the card style you like.</p>
@@ -542,36 +548,35 @@ details[open] summary .i{transform:rotate(180deg)}
             <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Four styles: Saffron, Temple Night, Lotus and Sandalwood</li>
           </ul>
         </div>
-        <figure class="shot rv" style="--d:.1s"><picture><source type="image/webp" srcset="img/share-gita.webp"><img class="card-shot" src="img/share-gita.jpg" width="640" height="800" loading="lazy" alt="Shared image card of Bhagavad Gita 2.47 in the Saffron style"></picture></figure>
+        <figure class="shot"><picture><source type="image/webp" srcset="img/share-gita.webp"><img class="card-shot" src="img/share-gita.jpg" width="640" height="800" loading="lazy" alt="Shared image card of Bhagavad Gita 2.47 in the Saffron style"></picture></figure>
       </div>
     </div>
     <div class="feat-dots" id="feat-dots" aria-hidden="true"></div>
 </section>
 
-<section class="b-peacock dots sc" id="library">
+<section class="bg-stone" id="library">
   <div class="wrap">
-    <div class="sec-head rv">
-      <p class="eyebrow">The library</p>
+    <div class="sec-head">
       <h2>2,142 verses from 16 sacred texts</h2>
       <p class="lead">Every verse has the original script, a transliteration and a plain-English meaning. Four traditions, each on its own shelf.</p>
     </div>
-    <div class="trads stagger">
-      <div class="trad rv" style="--a:#FFB366;--t:#1F0F2E"><span class="mandala"></span><h3>Hindu</h3><p class="n">1,267</p><p class="u">verses in 11 texts</p>
+    <div class="trads">
+      <div class="trad"><h3>Hindu</h3><p class="n">1,267</p><p class="u">verses in 11 texts</p>
         <ul class="chips"><li>Bhagavad Gita</li><li>Rig Veda</li><li>Yajur Veda</li><li>Sama Veda</li><li>Atharva Veda</li><li>Upanishads</li><li>Yoga Sutras</li><li>Hanuman Chalisa</li><li>Bhaja Govindam</li><li>Aditya Hridayam</li><li>Narada Bhakti Sutras</li></ul></div>
-      <div class="trad rv" style="--a:#FFC914;--t:#1F0F2E"><span class="mandala"></span><h3>Jain</h3><p class="n">411</p><p class="u">verses in 3 texts</p>
+      <div class="trad"><h3>Jain</h3><p class="n">411</p><p class="u">verses in 3 texts</p>
         <ul class="chips"><li>Namokar Mantra</li><li>Bhaktamara Stotra</li><li>Tattvartha Sutra</li></ul></div>
-      <div class="trad rv" style="--a:#C8241A"><span class="mandala"></span><h3>Buddhist</h3><p class="n">423</p><p class="u">verses in 1 text</p>
+      <div class="trad"><h3>Buddhist</h3><p class="n">423</p><p class="u">verses in 1 text</p>
         <ul class="chips"><li>Dhammapada</li></ul></div>
-      <div class="trad rv" style="--a:#2B1B6B"><span class="mandala"></span><h3>Sikh</h3><p class="n">41</p><p class="u">verses in 1 text</p>
+      <div class="trad"><h3>Sikh</h3><p class="n">41</p><p class="u">verses in 1 text</p>
         <ul class="chips"><li>Japji Sahib</li></ul></div>
     </div>
-    <p class="fine rv">Original texts from public-domain editions. Meanings are written fresh in plain English.</p>
+    <p class="fine">Original texts from public-domain editions. Meanings are written fresh in plain English.</p>
   </div>
 </section>
 
-<section class="b-rani sc" id="temples">
+<section class="bg-paper" id="temples">
   <div class="wrap t-head">
-    <div><p class="eyebrow">Temples &amp; sacred places</p><h2>Temples of India, state by state</h2></div>
+    <div><h2>Temples of India, state by state</h2></div>
     <p class="lead">129 of India's best-known temples across 31 states and union territories, with checked facts, sources and a map link for each.</p>
   </div>
   <ul class="mosaic">
@@ -616,29 +621,28 @@ details[open] summary .i{transform:rotate(180deg)}
         <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Ranganathaswamy_temple_tiruchirappalli.jpg" rel="noopener">RUPESH MAURYA</a>, CC BY-SA 4.0</p></div>
     </li>
   </ul>
-  <p class="t-more wrap"><a class="btn lg" href="temples.html">See all 129 temples<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+  <p class="t-more wrap"><a class="btn lg ghost" href="temples.html">See all 129 temples<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
 </section>
 
-<section class="b-haldi sc" id="setup">
+<section class="bg-stone" id="setup">
   <div class="wrap">
-    <div class="sec-head"><p class="eyebrow">Getting started</p><h2>Set up in a minute</h2></div>
-    <ol class="steps stagger">
-      <li class="rv"><h3>Make it yours</h3><p>Pick your deities, your hours and a card style. <a href="start.html">Do it here first</a> and the app opens ready to go.</p></li>
-      <li class="rv"><h3>Get the app</h3><p>It's free on iPhone, iPad and Android. There is nothing to sign up for.</p></li>
-      <li class="rv"><h3>Add the widget</h3><p>Touch and hold your Lock Screen or Home Screen, add a widget and pick Shloka. <a href="support.html">Step-by-step help</a>.</p></li>
+    <div class="sec-head"><h2>Set up in a minute</h2></div>
+    <ol class="steps">
+      <li><h3>Make it yours</h3><p>Pick your deities, your hours and a card style. <a href="start.html">Do it here first</a> and the app opens ready to go.</p></li>
+      <li><h3>Get the app</h3><p>It's free on iPhone, iPad and Android. There is nothing to sign up for.</p></li>
+      <li><h3>Add the widget</h3><p>Touch and hold your Lock Screen or Home Screen, add a widget and pick Shloka. <a href="support.html">Step-by-step help</a>.</p></li>
     </ol>
   </div>
 </section>
 
-<section class="b-teal sc" id="faq">
+<section class="bg-paper" id="faq">
   <div class="wrap faq-grid">
-    <div class="sec-head rv">
-      <p class="eyebrow">Questions</p>
+    <div class="sec-head">
       <h2>Frequently asked</h2>
       <p class="lead">Step-by-step widget help and more answers are on the Help page, and the team reads every email.</p>
-      <p class="about-links"><a class="btn sm rani" href="support.html">Help &amp; FAQ</a><a class="btn sm ghost" href="mailto:support@tglobal.in">Write to us</a></p>
+      <p class="about-links"><a class="btn sm" href="support.html">Help &amp; FAQ</a><a class="btn sm ghost" href="mailto:support@tglobal.in">Write to us</a></p>
     </div>
-    <div class="faq rv">
+    <div class="faq">
       <details><summary>Does Shloka cost anything?<svg class="i" aria-hidden="true"><use href="#i-down"/></svg></summary><p>No. The app is free, with no subscriptions, in-app purchases or ads. If we ever add paid features, we will say so before anything is charged.</p></details>
       <details><summary>Where can I get Shloka?<svg class="i" aria-hidden="true"><use href="#i-down"/></svg></summary><p>On the App Store for iPhone and iPad, and on Google Play for Android. Until launch day the store buttons on this site read "coming soon". <a href="start.html">Set up your preferences now</a> and we will email your download link the day it goes live.</p></details>
       <details><summary>Which devices does it work on?<svg class="i" aria-hidden="true"><use href="#i-down"/></svg></summary><p>iPhone and iPad with iOS or iPadOS 17 or later, with Lock Screen and Home Screen widgets; on iPad it turns with the screen. Android 8 or later on phones, tablets, foldables and Chromebooks, with two Home Screen widgets: Shloka of the Hour and Story of the Day. On a laptop or desktop there is nothing to install: <a href="#now">this page</a> shows a fresh verse every hour in any browser.</p></details>
@@ -652,16 +656,15 @@ details[open] summary .i{transform:rotate(180deg)}
         <details><summary>Which festivals does it cover?<svg class="i" aria-hidden="true"><use href="#i-down"/></svg></summary><p>62 festivals, each with its date, its story and how it is celebrated: the main Hindu festivals, plus regional ones from 36 states and regions of India. The Hindu calendar adds every Ekadashi, Purnima, Amavasya, Pradosh, Sankashti and jayanti, month by month, through December 2028. Dates follow the Hindu lunar calendar as observed in India (Drik Panchang, New Delhi). In other time zones a festival can fall a day earlier or later, so check locally for the exact day.</p></details>
         <details><summary>Can I hide the Sanskrit?<svg class="i" aria-hidden="true"><use href="#i-down"/></svg></summary><p>Yes. Turn off "Show original script" in Settings and you will see the meaning only.</p></details>
       </div>
-      <button class="btn sm rani faq-toggle" id="faq-toggle" aria-expanded="false" aria-controls="faq-more">Show 6 more questions</button>
+      <button class="btn sm ghost faq-toggle" id="faq-toggle" aria-expanded="false" aria-controls="faq-more">Show 6 more questions</button>
     </div>
   </div>
 </section>
 
-<section class="b-marigold sc" id="about">
+<section class="bg-stone" id="about">
   <div class="wrap">
-    <div class="about rv">
+    <div class="about">
       <div>
-        <p class="eyebrow">Who's behind it</p>
         <h2 class="made">Made by <a href="https://tglobal.in" rel="noopener"><img class="tg" src="img/tglobal.svg" width="162" height="40" alt="TGlobal" loading="lazy"></a></h2>
         <p class="lead">Shloka is designed, built and published by TGlobal, a software company based in India. It is free, with no ads, no account and no tracking.</p>
       </div>
@@ -670,13 +673,13 @@ details[open] summary .i{transform:rotate(180deg)}
   </div>
 </section>
 
-<section class="cta b-sindoor dots" id="end">
+<section class="cta bg-ink" id="end">
   <div class="wrap cta-in">
     <div>
-    <h2 class="rv">Begin with one verse</h2>
-    <p class="lead rv">Light a small lamp in your day. Let the next thing you see on your phone be worth reading.</p>
+    <h2>Begin with one verse</h2>
+    <p class="lead">Light a small lamp in your day. Let the next thing you see on your phone be worth reading.</p>
     <a class="btn lg" href="start.html">Get Shloka free<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-    <div class="stores rv">
+    <div class="stores">
       <a class="store" data-store="android" aria-disabled="true"><small data-soon-label>Coming soon to</small>Google Play</a>
       <a class="store" data-store="ios" aria-disabled="true"><small data-soon-label>Coming soon to the</small>App Store</a>
     </div>
@@ -754,18 +757,8 @@ if ('IntersectionObserver' in window) {
   idle.observe(document.getElementById('end'));
 }
 
-// Scroll reveal for content below the fold, siblings in a .stagger group 70 ms apart (the app's Motion.stagger).
-const rv = document.querySelectorAll('.rv');
-if ('IntersectionObserver' in window) {
-  const reveal = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); reveal.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
-  document.querySelectorAll('.stagger').forEach(g => [...g.children].forEach((c, i) => c.style.setProperty('--d', i * .07 + 's')));
-  rv.forEach(el => reveal.observe(el));
-} else rv.forEach(el => el.classList.add('in'));
-
-// Header: transparent over the hero, paper once scrolled. The phone dock shows while neither the hero button nor the closing section/footer is on screen.
-const header = document.getElementById('top'), dock = document.getElementById('dock'), seen = new Set();
-const onScroll = () => header.classList.toggle('scrolled', scrollY > 24);
-addEventListener('scroll', onScroll, { passive: true }); onScroll();
+// The phone dock shows while neither the hero button nor the closing section/footer is on screen.
+const dock = document.getElementById('dock'), seen = new Set();
 if ('IntersectionObserver' in window) {
   const watch = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? seen.add(e.target) : seen.delete(e.target)); dock.inert = !dock.classList.toggle('on', seen.size === 0 && scrollY > 200); });
   ['hero-cta', 'end', 'foot'].forEach(id => watch.observe(document.getElementById(id)));
